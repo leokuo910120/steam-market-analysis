@@ -1,7 +1,9 @@
 # Steam 遊戲市場分析：獨立工作室該做什麼、定多少價？
 
 > v2 · 2026-12-14 · 資料：[FronkonGames Steam Games Dataset](https://huggingface.co/datasets/FronkonGames/steam-games-dataset)（MIT，2026-12-06 快照，155,369 款）
-> 互動式儀表板：`streamlit run app.py`
+> 🔗 **線上互動式儀表板：https://steam-market-analysis-bpfpvvtanxh4htqyaepazl.streamlit.app/**（本機執行：`streamlit run app.py`）
+>
+> [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://steam-market-analysis-bpfpvvtanxh4htqyaepazl.streamlit.app/)
 
 ![儀表板截圖](screenshots/dashboard_tags.png)
 
