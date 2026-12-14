@@ -1,0 +1,3665 @@
+tag_a,tag_b,n,success_rate,success_index
+Story Rich,Turn-Based,159,0.3459,5.852
+Deckbuilding,Turn-Based,150,0.2733,4.6242
+Co-op,Sandbox,267,0.2584,4.372
+Co-op,Story Rich,187,0.2567,4.3425
+Rogue-like,Turn-Based,209,0.2488,4.2092
+Anime,FPS,168,0.244,4.1287
+Card Game,Turn-Based,153,0.2418,4.0912
+Rogue-lite,Turn-Based,195,0.2359,3.9908
+Online Co-Op,Sandbox,241,0.2324,3.9311
+City Builder,Open World,159,0.2264,3.8304
+Turn-Based,Turn-Based Combat,337,0.2255,3.8153
+Co-op,Open World,334,0.2246,3.7989
+Roguelike Deckbuilder,Turn-Based Strategy,161,0.2236,3.7828
+Turn-Based,Turn-Based Strategy,305,0.2131,3.6054
+Base-Building,Co-op,184,0.212,3.5858
+Roguelike Deckbuilder,Turn-Based Combat,152,0.2105,3.5616
+Pixel Graphics,Turn-Based,157,0.2102,3.5559
+Action RPG,JRPG,257,0.2101,3.5547
+Fantasy,Turn-Based,257,0.2101,3.5547
+Cozy,Exploration,191,0.2094,3.543
+Online Co-Op,Open World,298,0.198,3.3495
+Rogue-lite,Roguelike Deckbuilder,288,0.1979,3.3483
+Comedy,Sandbox,198,0.197,3.3323
+Online Co-Op,Rogue-like,154,0.1948,3.2957
+Narrative,Story Rich,273,0.1941,3.2844
+Anime,Open World,171,0.193,3.2648
+Sandbox,War,151,0.1921,3.2491
+Metroidvania,Souls-like,167,0.1916,3.2417
+FMV,Story Rich,152,0.1908,3.2277
+Automation,Base-Building,215,0.1907,3.2262
+Anime,Psychological Horror,379,0.19,3.2139
+Comedy,Open World,216,0.1898,3.2112
+Co-op,Rogue-like,222,0.1892,3.2006
+Card Game,Roguelike Deckbuilder,288,0.1875,3.1721
+City Builder,Sandbox,418,0.1866,3.1569
+Comedy,Online Co-Op,177,0.1864,3.1541
+Card Battler,Roguelike Deckbuilder,231,0.1861,3.1492
+Colony Sim,Sandbox,231,0.1861,3.1492
+Dating Sim,Life Sim,151,0.1854,3.1371
+Tactical,Turn-Based,178,0.1854,3.1364
+Historical,Sandbox,157,0.1847,3.1249
+Rogue-like,Roguelike Deckbuilder,321,0.1838,3.1095
+Building,Online Co-Op,207,0.1836,3.1057
+Automation,Sandbox,273,0.1832,3.0985
+Agriculture,Sandbox,153,0.183,3.096
+Economy,Open World,170,0.1824,3.085
+Character Customization,JRPG,181,0.1823,3.0844
+Building,Character Customization,216,0.1806,3.0546
+FPS,Female Protagonist,211,0.1801,3.0468
+Card Game,Story Rich,167,0.1796,3.0391
+Rogue-lite,Story Rich,286,0.1783,3.0168
+Management,Open World,305,0.177,2.9953
+Base-Building,Sandbox,696,0.1767,2.9898
+Co-op,Rogue-lite,244,0.1762,2.9814
+Co-op,Comedy,273,0.1758,2.9745
+Deckbuilding,Roguelike Deckbuilder,330,0.1758,2.9734
+Open World Survival Craft,Sandbox,205,0.1756,2.9709
+Character Customization,Sandbox,348,0.1753,2.9655
+Base-Building,Rogue-lite,177,0.1751,2.963
+Character Customization,Online Co-Op,355,0.1746,2.9546
+Base-Building,Open World Survival Craft,189,0.1746,2.9539
+City Builder,Procedural Generation,161,0.1739,2.9422
+JRPG,Story Rich,794,0.1738,2.9404
+Farming Sim,Sandbox,213,0.1737,2.9388
+Base-Building,Colony Sim,330,0.1727,2.9221
+Online Co-Op,Rogue-lite,174,0.1724,2.9168
+Action-Adventure,JRPG,169,0.1716,2.903
+Turn-Based,Turn-Based Tactics,245,0.1714,2.9002
+JRPG,Visual Novel,257,0.1712,2.8964
+Base-Building,Online Co-Op,158,0.1709,2.891
+Story Rich,Word Game,246,0.1707,2.8884
+Hack and Slash,Story Rich,352,0.1705,2.8837
+Procedural Generation,Sandbox,323,0.1703,2.8807
+Female Protagonist,Metroidvania,159,0.1698,2.8728
+Co-op,Psychological Horror,283,0.1696,2.8694
+Anime,Hack and Slash,254,0.1693,2.864
+Isometric,Story Rich,237,0.1688,2.8553
+Open World,Story Rich,729,0.1687,2.8544
+Building,Co-op,250,0.168,2.8422
+JRPG,Lore-Rich,150,0.1667,2.8196
+Online Co-Op,Procedural Generation,168,0.1667,2.8196
+Action Roguelike,Co-op,229,0.1659,2.8073
+Character Customization,Co-op,386,0.1658,2.805
+Online Co-Op,Pixel Graphics,169,0.1657,2.8029
+Arcade,Fighting,157,0.1656,2.8017
+Anime,Character Customization,308,0.1656,2.8013
+Crafting,Story Rich,266,0.1654,2.7984
+Party-Based RPG,Story Rich,363,0.1653,2.7963
+FPS,Pixel Graphics,200,0.165,2.7914
+Building,Sandbox,1176,0.165,2.7908
+Base-Building,Character Customization,170,0.1647,2.7864
+Colony Sim,Survival,207,0.1643,2.7787
+Automation,Resource Management,256,0.1641,2.7756
+Drama,JRPG,269,0.1636,2.7672
+Anime,PvP,208,0.1635,2.7654
+Building,Life Sim,394,0.1624,2.7481
+Economy,Sandbox,505,0.1624,2.747
+Building,Open World,616,0.1623,2.7464
+Dating Sim,Story Rich,721,0.1623,2.7453
+Exploration,Open World Survival Craft,216,0.162,2.7413
+Crafting,Life Sim,321,0.162,2.7406
+Crafting,Online Co-Op,198,0.1616,2.7342
+Action RPG,Anime,391,0.1611,2.7259
+Agriculture,Crafting,174,0.1609,2.7224
+Base-Building,Economy,373,0.1609,2.7213
+RTS,Sandbox,162,0.1605,2.7152
+JRPG,Open World,150,0.16,2.7068
+Dating Sim,Interactive Fiction,389,0.1594,2.6964
+Mythology,Story Rich,226,0.1593,2.6949
+Economy,Trading,201,0.1592,2.6934
+Historical,Open World,151,0.1589,2.6889
+Online Co-Op,Platformer,151,0.1589,2.6889
+Agriculture,Management,151,0.1589,2.6889
+Base-Building,City Builder,529,0.1588,2.6864
+Base-Building,Open World,504,0.1587,2.6853
+Open World,Resource Management,271,0.1587,2.6844
+Management,Sandbox,815,0.1583,2.6778
+JRPG,Romance,158,0.1582,2.6768
+Colony Sim,Crafting,152,0.1579,2.6712
+Exploration,Online Co-Op,488,0.1578,2.6694
+Farming Sim,Life Sim,241,0.1577,2.6675
+Automation,Crafting,222,0.1577,2.6672
+FPS,Rogue-like,165,0.1576,2.6658
+Deckbuilding,Procedural Generation,210,0.1571,2.6585
+Open World,Sandbox,1045,0.1569,2.655
+Isometric,Sandbox,173,0.1561,2.6403
+Multiple Endings,Word Game,154,0.1558,2.6365
+Dark Fantasy,Metroidvania,154,0.1558,2.6365
+Rogue-like,Story Rich,276,0.1558,2.6357
+Building,Capitalism,167,0.1557,2.6339
+Sandbox,Story Rich,219,0.1553,2.6265
+Co-op,Crafting,232,0.1552,2.6252
+Action Roguelike,Story Rich,155,0.1548,2.6195
+Open World,Stealth,155,0.1548,2.6195
+Anime,Third Person,323,0.1548,2.6188
+Co-op Campaign,Online Co-Op,168,0.1548,2.6182
+Destruction,First-Person,181,0.1547,2.6171
+Base-Building,Procedural Generation,259,0.1544,2.6128
+Dating Sim,Multiple Endings,570,0.1544,2.6119
+Action Roguelike,Online Co-Op,162,0.1543,2.6108
+Colony Sim,Resource Management,292,0.1541,2.6072
+Resource Management,Sandbox,578,0.154,2.605
+Crafting,Farming Sim,294,0.1531,2.5894
+Choose Your Own Adventure,Dark Humor,183,0.153,2.5885
+Exploration,Fishing,157,0.1529,2.5861
+Cozy,Relaxing,518,0.1525,2.5801
+Action RPG,Comedy,197,0.1523,2.5763
+Character Customization,Open World,532,0.1523,2.5758
+Souls-like,Story Rich,230,0.1522,2.5744
+Management,Story Rich,283,0.1519,2.5705
+City Builder,Survival,237,0.1519,2.5698
+Character Customization,Life Sim,238,0.1513,2.559
+Automation,Building,305,0.1508,2.5515
+Farming Sim,Open World,153,0.1503,2.5432
+Dating Sim,First-Person,167,0.1497,2.5326
+Base-Building,Resource Management,662,0.1495,2.53
+Co-op,Procedural Generation,214,0.1495,2.5297
+Crafting,Sandbox,796,0.1495,2.5292
+Cooking,Management,181,0.1492,2.5236
+Building,Open World Survival Craft,181,0.1492,2.5236
+Farming Sim,Relaxing,342,0.1491,2.5228
+Co-op,First-Person,752,0.1489,2.5197
+Story Rich,Third Person,853,0.1489,2.5188
+Co-op,Tactical,215,0.1488,2.518
+Co-op,Exploration,531,0.1488,2.5169
+Character Customization,Crafting,323,0.1486,2.5141
+Anime,Party-Based RPG,236,0.1483,2.509
+Sandbox,Sci-fi,297,0.1481,2.5063
+Base-Building,Management,648,0.1481,2.5063
+Character Customization,Party-Based RPG,196,0.148,2.5031
+Agriculture,Building,196,0.148,2.5031
+City Builder,Resource Management,487,0.1478,2.5012
+First-Person,Rogue-lite,230,0.1478,2.5009
+Lore-Rich,Turn-Based Combat,170,0.1471,2.4879
+Local Co-Op,Online Co-Op,294,0.1463,2.4744
+Dark Humor,First-Person,294,0.1463,2.4744
+Crafting,Open World Survival Craft,261,0.1456,2.4631
+Drama,Word Game,220,0.1455,2.4608
+FPS,Immersive Sim,234,0.1453,2.4581
+Story Rich,Time Management,200,0.145,2.4531
+Immersive Sim,Open World,484,0.1446,2.4468
+Dating Sim,Drama,429,0.1445,2.445
+Cozy,Wholesome,270,0.1444,2.4437
+Action RPG,Story Rich,720,0.1444,2.4437
+Character Customization,Story Rich,478,0.1444,2.4421
+Anime,Story Rich,1844,0.1443,2.4404
+Management,Trading,222,0.1441,2.4386
+Anime,JRPG,937,0.1441,2.4374
+Co-op,Horror,486,0.144,2.4367
+Local Multiplayer,Online Co-Op,257,0.144,2.4356
+Isometric,Turn-Based Combat,167,0.1437,2.4313
+Colony Sim,Management,341,0.1437,2.431
+Base-Building,Immersive Sim,174,0.1437,2.4307
+Online Co-Op,Physics,244,0.1434,2.4267
+Drama,Third Person,258,0.1434,2.4262
+Story Rich,Tactical,259,0.1429,2.4168
+Dating Sim,Immersive Sim,189,0.1429,2.4168
+Female Protagonist,Rogue-lite,310,0.1419,2.4012
+Open World Survival Craft,Survival,289,0.1419,2.4001
+Online Co-Op,Sci-fi,247,0.1417,2.3972
+City Builder,Management,600,0.1417,2.3967
+Metroidvania,Story Rich,226,0.1416,2.3954
+Fighting,PvP,184,0.1413,2.3905
+Female Protagonist,Open World,269,0.1413,2.3899
+Cooking,Life Sim,170,0.1412,2.3884
+Action RPG,Souls-like,390,0.141,2.3858
+Online Co-Op,Psychological Horror,277,0.1408,2.3819
+Open World,Space,199,0.1407,2.3804
+Relaxing,Sandbox,846,0.1407,2.3797
+Life Sim,Sandbox,455,0.1407,2.3796
+Building,Relaxing,798,0.1404,2.3744
+Cozy,Point & Click,164,0.1402,2.3726
+2.5D,Anime,164,0.1402,2.3726
+Dystopian,Shooter,214,0.1402,2.3716
+Metroidvania,Side Scroller,264,0.1402,2.371
+Immersive Sim,Romance,157,0.1401,2.3706
+Fishing,Relaxing,150,0.14,2.3685
+Dark Fantasy,Mythology,150,0.14,2.3685
+Action RPG,Metroidvania,179,0.1397,2.3628
+Management,Procedural Generation,265,0.1396,2.3621
+City Builder,Colony Sim,351,0.1396,2.3617
+Base-Building,Rogue-like,172,0.1395,2.3606
+Lore-Rich,Open World,158,0.1392,2.3556
+Deckbuilding,Turn-Based Strategy,388,0.1392,2.3545
+Agriculture,Relaxing,230,0.1391,2.3538
+Farming Sim,Management,216,0.1389,2.3497
+Drama,Immersive Sim,238,0.1387,2.3457
+Building,Rogue-like,166,0.1386,2.344
+RTS,Survival,166,0.1386,2.344
+Agriculture,Exploration,166,0.1386,2.344
+LGBTQ+,Story Rich,564,0.1383,2.3397
+Co-op,Magic,152,0.1382,2.3373
+Base-Building,Life Sim,152,0.1382,2.3373
+Building,Management,1093,0.1382,2.3372
+Life Sim,Story Rich,355,0.138,2.3351
+Comedy,Psychological Horror,232,0.1379,2.3335
+Hack and Slash,Open World,196,0.1378,2.3305
+Exploration,Metroidvania,407,0.1376,2.3277
+Cooking,Crafting,189,0.1376,2.3273
+Card Battler,Rogue-lite,378,0.1376,2.3273
+Horror,Procedural Generation,240,0.1375,2.3262
+Drama,Historical,182,0.1374,2.3239
+Co-op,Stealth,182,0.1374,2.3239
+Building,Economy,692,0.1373,2.3225
+Crime,Story Rich,357,0.1373,2.322
+Shooter,Stealth,255,0.1373,2.322
+Story Rich,Third-Person Shooter,153,0.1373,2.322
+Dark Fantasy,Souls-like,292,0.137,2.3175
+Online Co-Op,Relaxing,168,0.1369,2.3161
+Base-Building,Crafting,636,0.1368,2.3142
+Visual Novel,Word Game,256,0.1367,2.313
+Lore-Rich,Third Person,161,0.1366,2.3117
+Colony Sim,Economy,205,0.1366,2.3107
+Life Sim,Relaxing,659,0.1366,2.3105
+Dystopian,Multiple Endings,154,0.1364,2.307
+Sandbox,Survival,690,0.1362,2.3047
+Procedural Generation,Turn-Based Strategy,301,0.1362,2.3044
+Building,Colony Sim,404,0.1361,2.3031
+Management,Rogue-like,191,0.1361,2.3029
+Co-op,Mystery,169,0.1361,2.3024
+Base-Building,Isometric,169,0.1361,2.3024
+Sandbox,Tactical,184,0.1359,2.2986
+Anime,Dating Sim,736,0.1359,2.2986
+Anime,Life Sim,162,0.1358,2.2975
+Cooking,Relaxing,214,0.1355,2.2926
+Co-op,Third-Person Shooter,155,0.1355,2.2921
+First-Person,Sandbox,799,0.1352,2.2867
+Co-op,Platformer,274,0.135,2.2845
+Comedy,FPS,200,0.135,2.2839
+Capitalism,Immersive Sim,163,0.135,2.2834
+Anime,Horror,393,0.1349,2.2815
+Character Customization,Immersive Sim,245,0.1347,2.2787
+Building,Procedural Generation,327,0.1346,2.2764
+Base-Building,Relaxing,342,0.1345,2.2755
+Driving,Sandbox,171,0.1345,2.2755
+Management,Survival,372,0.1344,2.2739
+Choose Your Own Adventure,Dating Sim,351,0.1339,2.2653
+Crime,Drama,157,0.1338,2.2629
+Dark Humor,Visual Novel,217,0.1336,2.2609
+Character Customization,Turn-Based Strategy,217,0.1336,2.2609
+Building,Isometric,247,0.1336,2.2603
+Life Sim,Management,554,0.1336,2.2598
+Comedy,JRPG,165,0.1333,2.2557
+Building,Farming Sim,285,0.1333,2.2557
+Building,Resource Management,849,0.1331,2.2517
+City Builder,Economy,406,0.133,2.2501
+Co-op,Fantasy,406,0.133,2.2501
+Combat,Fighting,188,0.133,2.2497
+Character Customization,Loot,158,0.1329,2.2486
+Immersive Sim,Sandbox,640,0.1328,2.2469
+FPS,Retro,355,0.1324,2.2398
+Lovecraftian,Story Rich,204,0.1324,2.2391
+Deckbuilding,Turn-Based Combat,378,0.1323,2.2378
+Relaxing,Wholesome,348,0.1322,2.2362
+Automobile Sim,Open World,220,0.1318,2.2301
+Capitalism,Management,334,0.1317,2.2287
+Physics,Sandbox,562,0.1317,2.2276
+2.5D,Story Rich,281,0.1317,2.2276
+Deckbuilding,Rogue-lite,600,0.1317,2.2275
+FPS,Sandbox,236,0.1314,2.2222
+Choices Matter,Dating Sim,434,0.1313,2.2219
+Open World,Open World Survival Craft,259,0.1313,2.2209
+Hack and Slash,Isometric,168,0.131,2.2154
+Interactive Fiction,Word Game,214,0.1308,2.2135
+Card Game,Procedural Generation,176,0.1307,2.2108
+Resource Management,Story Rich,207,0.1304,2.2067
+Crafting,Management,537,0.1304,2.2053
+Card Battler,Rogue-like,423,0.13,2.1997
+Resource Management,Survival,447,0.1298,2.1951
+Choices Matter,Dark Fantasy,316,0.1297,2.195
+Grand Strategy,Management,185,0.1297,2.1947
+City Builder,Relaxing,324,0.1296,2.193
+City Builder,RTS,216,0.1296,2.193
+Competitive,PvP,247,0.1296,2.1918
+Capitalism,Sandbox,170,0.1294,2.1893
+Management,Nature,232,0.1293,2.1876
+Detective,Text-Based,178,0.1292,2.186
+Story Rich,Turn-Based Combat,743,0.1292,2.1859
+First-Person,Online Co-Op,736,0.1291,2.1837
+Character Customization,Management,279,0.129,2.1829
+Lore-Rich,Story Rich,822,0.129,2.1816
+Co-op,Online Co-Op,1536,0.1289,2.1808
+Drama,LGBTQ+,225,0.1289,2.1805
+Female Protagonist,Walking Simulator,194,0.1289,2.1801
+Anime,Rogue-lite,303,0.1287,2.1775
+Dystopian,First-Person,241,0.1286,2.1761
+Exploration,Resource Management,459,0.1285,2.1746
+Deckbuilding,Rogue-like,638,0.1285,2.1744
+Horror,Online Co-Op,467,0.1285,2.1736
+City Builder,Isometric,156,0.1282,2.1689
+Base-Building,Survival,702,0.1282,2.1689
+Agriculture,Farming Sim,273,0.1282,2.1689
+Choices Matter,Procedural Generation,242,0.1281,2.1671
+Anime,Pixel Graphics,937,0.1281,2.1666
+Dating Sim,Visual Novel,875,0.128,2.1655
+Card Game,Choices Matter,219,0.1279,2.163
+Exploration,Sandbox,1103,0.1278,2.1626
+Anime,Drama,892,0.1278,2.1621
+Open World,Sci-fi,407,0.1278,2.1615
+Co-op,FPS,329,0.1277,2.1597
+Crafting,Resource Management,486,0.1276,2.1582
+Crafting,Open World,745,0.1275,2.1573
+Psychological Horror,Visual Novel,518,0.1274,2.1555
+Crafting,Relaxing,550,0.1273,2.1532
+Hack and Slash,Souls-like,299,0.1271,2.1501
+Management,War,181,0.1271,2.1498
+Co-op,Sci-fi,363,0.1267,2.1438
+Dating Sim,Romance,742,0.1267,2.1432
+Building,Physics,300,0.1267,2.1429
+Dark Comedy,Exploration,150,0.1267,2.1429
+Base-Building,Exploration,553,0.1266,2.1415
+Dystopian,Story Rich,324,0.1265,2.1408
+Choices Matter,LGBTQ+,332,0.1265,2.1402
+Mystery,Romance,253,0.1265,2.1398
+Stealth,Tactical,174,0.1264,2.139
+Exploration,Management,443,0.1264,2.1386
+Dark Fantasy,Lore-Rich,182,0.1264,2.1379
+Comedy,Surreal,182,0.1264,2.1379
+Choices Matter,Drama,570,0.1263,2.137
+Life Sim,Multiple Endings,198,0.1263,2.1361
+Exploration,Life Sim,499,0.1263,2.1359
+Open World,Puzzle,317,0.1262,2.1347
+Mechs,Sci-fi,222,0.1261,2.1338
+Multiple Endings,Romance,723,0.1259,2.1293
+Building,Story Rich,159,0.1258,2.128
+Historical,Resource Management,167,0.1257,2.1274
+Action-Adventure,Co-op,557,0.1257,2.1261
+Drama,Turn-Based Combat,191,0.1257,2.1258
+Fantasy,Lore-Rich,438,0.1256,2.1244
+Horror,Rogue-lite,231,0.1255,2.1239
+Choices Matter,Open World,271,0.1255,2.1225
+Card Game,Rogue-like,543,0.1252,2.1186
+Economy,First-Person,272,0.125,2.1147
+Choose Your Own Adventure,LGBTQ+,240,0.125,2.1147
+Base-Building,Building,1152,0.125,2.1147
+Action RPG,Co-op,216,0.125,2.1147
+God Game,Sandbox,160,0.125,2.1147
+Resource Management,Rogue-like,232,0.125,2.1147
+Dark Humor,Story Rich,473,0.1247,2.1102
+Fantasy,Metroidvania,273,0.1245,2.107
+Online Co-Op,Survival,402,0.1244,2.1042
+Anime,Detective,193,0.1244,2.1038
+Action RPG,Drama,193,0.1244,2.1038
+Action Roguelike,Anime,177,0.1243,2.1028
+Anime,Rogue-like,298,0.1242,2.1005
+Drama,Female Protagonist,597,0.124,2.097
+Building,City Builder,815,0.1239,2.0965
+Life Sim,Open World,339,0.1239,2.096
+Deckbuilding,Tactical,226,0.1239,2.096
+Cats,Exploration,202,0.1238,2.0938
+Auto Battler,Pixel Graphics,194,0.1237,2.0929
+Character Customization,Procedural Generation,275,0.1236,2.0916
+Action-Adventure,Online Co-Op,437,0.1236,2.0905
+Card Game,Rogue-lite,518,0.1236,2.0902
+Action Roguelike,FPS,170,0.1235,2.0898
+Post-apocalyptic,Sandbox,170,0.1235,2.0898
+Horror,Lovecraftian,324,0.1235,2.0886
+Choices Matter,Story Rich,1961,0.1234,2.0878
+Open World,Rogue-like,154,0.1234,2.0872
+City Builder,Life Sim,154,0.1234,2.0872
+Action RPG,Platformer,211,0.1232,2.0846
+Driving,Open World,317,0.123,2.0814
+Anime,Multiple Endings,1000,0.123,2.0809
+Dark Humor,Shooter,187,0.123,2.0808
+Puzzle,Sandbox,366,0.123,2.08
+2D Fighter,Local Multiplayer,171,0.1228,2.0776
+Life Sim,Visual Novel,163,0.1227,2.0758
+Online Co-Op,Puzzle,261,0.1226,2.0742
+Party-Based RPG,Turn-Based Combat,514,0.1226,2.0736
+Character Customization,Turn-Based Combat,286,0.1224,2.0703
+Economy,Management,1006,0.1223,2.0685
+Immersive Sim,Story Rich,589,0.1222,2.068
+Puzzle,Resource Management,270,0.1222,2.0677
+3D Platformer,Story Rich,385,0.1221,2.0653
+Female Protagonist,Hack and Slash,254,0.122,2.0648
+Narration,Third Person,164,0.122,2.0631
+Co-op,Physics,320,0.1219,2.0618
+Point & Click,Psychological Horror,337,0.1217,2.0582
+Anime,Mystery,469,0.1215,2.0561
+Management,Relaxing,807,0.1214,2.0544
+Romance,Story Rich,1047,0.1213,2.0521
+Building,Crafting,874,0.1213,2.0518
+Procedural Generation,Turn-Based Tactics,264,0.1212,2.0506
+Female Protagonist,Rogue-like,297,0.1212,2.0506
+Immersive Sim,Visual Novel,297,0.1212,2.0506
+Choices Matter,Romance,636,0.1211,2.0482
+Character Customization,Team-Based,157,0.121,2.0474
+FPS,Story Rich,463,0.121,2.0462
+Fantasy,Souls-like,339,0.1209,2.0461
+Multiple Endings,Point & Click,414,0.1208,2.0432
+Historical,War,381,0.1207,2.0426
+2.5D,Rogue-lite,174,0.1207,2.0418
+Creature Collector,Relaxing,307,0.1205,2.0389
+Platformer,Post-apocalyptic,166,0.1205,2.0383
+Sandbox,Space,191,0.1204,2.0372
+Choices Matter,Resource Management,324,0.1204,2.0364
+Anime,Platformer,291,0.1203,2.0348
+Female Protagonist,Third Person,599,0.1202,2.0335
+Automation,Management,283,0.1201,2.0325
+Female Protagonist,Immersive Sim,175,0.12,2.0301
+Base-Building,War,150,0.12,2.0301
+Base-Building,Choices Matter,150,0.12,2.0301
+Resource Management,Rogue-lite,225,0.12,2.0301
+1990's,Multiple Endings,217,0.1198,2.027
+Exploration,Lore-Rich,526,0.1198,2.0263
+Mystery,Online Co-Op,167,0.1198,2.0261
+Deckbuilding,Pixel Graphics,284,0.1197,2.0254
+Procedural Generation,Rogue-like,1028,0.1196,2.0242
+Horror,Rogue-like,251,0.1195,2.022
+Open World,Souls-like,159,0.1195,2.0216
+Historical,Management,226,0.1195,2.0211
+Life Sim,Pixel Graphics,293,0.1195,2.0209
+Exploration,Farming Sim,243,0.1193,2.019
+Dating Sim,LGBTQ+,243,0.1193,2.019
+Pixel Graphics,Sandbox,436,0.1193,2.0177
+Choices Matter,Life Sim,260,0.1192,2.0171
+Building,Immersive Sim,411,0.1192,2.017
+Resource Management,Trading,151,0.1192,2.0167
+FPS,Robots,151,0.1192,2.0167
+Idler,Life Sim,151,0.1192,2.0167
+RTS,Resource Management,277,0.1191,2.0155
+JRPG,Multiple Endings,277,0.1191,2.0155
+Anime,Interactive Fiction,605,0.119,2.0133
+CRPG,Story Rich,311,0.119,2.0127
+Base-Building,Sci-fi,311,0.119,2.0127
+Procedural Generation,Turn-Based Combat,286,0.1189,2.0112
+LGBTQ+,Multiple Endings,345,0.1188,2.0105
+Life Sim,Resource Management,320,0.1188,2.009
+Character Customization,Horror,194,0.1186,2.0057
+Base-Building,RTS,346,0.1185,2.0047
+Platformer,Story Rich,692,0.1185,2.0047
+Life Sim,Physics,152,0.1184,2.0034
+Open World,Relaxing,642,0.1184,2.0027
+Local Multiplayer,Platformer,245,0.1184,2.0025
+Story Rich,Turn-Based Strategy,448,0.1183,2.0014
+Metroidvania,Retro,203,0.1182,2.0001
+1990's,Anime,203,0.1182,2.0001
+Building,Post-apocalyptic,161,0.118,1.9965
+Building,Mining,161,0.118,1.9965
+Lovecraftian,Mystery,195,0.1179,1.9954
+Co-op,Hack and Slash,195,0.1179,1.9954
+Isometric,Rogue-lite,229,0.1179,1.9947
+Co-op,Survival,433,0.1178,1.9926
+Comedy,Local Co-Op,153,0.1176,1.9903
+Auto Battler,Tactical,153,0.1176,1.9903
+Crafting,Economy,247,0.1174,1.9863
+Economy,Relaxing,409,0.1174,1.9854
+Action RPG,Rogue-lite,537,0.1173,1.9848
+Rogue-lite,Turn-Based Strategy,486,0.1173,1.9842
+Exploration,Souls-like,290,0.1172,1.9835
+JRPG,Party-Based RPG,418,0.1172,1.9832
+First-Person,Historical,273,0.1172,1.983
+Anime,Sci-fi,427,0.1171,1.981
+Choose Your Own Adventure,Point & Click,316,0.1171,1.9809
+Combat,JRPG,171,0.117,1.9787
+1990's,Choices Matter,171,0.117,1.9787
+Drama,Story Rich,1728,0.1169,1.9776
+Building,First-Person,505,0.1168,1.9765
+Character Customization,Exploration,729,0.1166,1.9726
+Combat,Metroidvania,223,0.1166,1.9725
+Open World,Physics,446,0.1166,1.9725
+Building,Exploration,782,0.1164,1.9687
+First-Person,Rogue-like,275,0.1164,1.9686
+Female Protagonist,Third-Person Shooter,172,0.1163,1.9672
+Card Battler,Deckbuilding,585,0.1162,1.9665
+Capitalism,Economy,327,0.1162,1.966
+Lovecraftian,Psychological Horror,198,0.1162,1.9652
+Building,FPS,155,0.1161,1.9646
+Dark Fantasy,Rogue-lite,422,0.1161,1.9644
+Relaxing,Resource Management,560,0.1161,1.9637
+Economy,Exploration,181,0.116,1.9628
+Combat,Story Rich,819,0.116,1.9624
+Female Protagonist,LGBTQ+,414,0.1159,1.9615
+Exploration,Open World,1967,0.1159,1.961
+Immersive Sim,Shooter,164,0.1159,1.96
+Dark Humor,Psychological Horror,259,0.1158,1.9596
+Lore-Rich,Magic,173,0.1156,1.9558
+Building,Rogue-lite,199,0.1156,1.9553
+Comedy,LGBTQ+,199,0.1156,1.9553
+Anime,Exploration,727,0.1155,1.9547
+Base-Building,First-Person,303,0.1155,1.9542
+Horror,Sandbox,156,0.1154,1.952
+Automation,Economy,156,0.1154,1.952
+Comedy,Third Person,477,0.1153,1.9507
+Auto Battler,Rogue-like,217,0.1152,1.949
+Choices Matter,Dark Humor,252,0.1151,1.9469
+Online Co-Op,Third Person,426,0.115,1.9459
+Female Protagonist,Story Rich,1819,0.1149,1.9438
+Co-op,Puzzle,366,0.1148,1.9414
+Action RPG,Female Protagonist,401,0.1147,1.9407
+Character Customization,Collectathon,157,0.1146,1.9396
+Collectathon,Comedy,166,0.1145,1.9364
+Female Protagonist,Psychological Horror,498,0.1145,1.9364
+Drama,Interactive Fiction,769,0.1144,1.936
+Anime,Futuristic,201,0.1144,1.9359
+Cyberpunk,Story Rich,271,0.1144,1.9352
+Action RPG,Isometric,210,0.1143,1.9334
+Interactive Fiction,Retro,175,0.1143,1.9334
+Character Customization,Turn-Based Tactics,245,0.1143,1.9334
+Deckbuilding,Turn-Based Tactics,359,0.1142,1.9321
+First-Person,Lore-Rich,289,0.1142,1.9318
+Grand Strategy,War,184,0.1141,1.9308
+Conversation,Psychological Horror,158,0.1139,1.9273
+Exploration,Story Rich,3119,0.1138,1.9255
+Anime,LGBTQ+,431,0.1137,1.9234
+Choices Matter,Deckbuilding,176,0.1136,1.9225
+Management,Resource Management,1171,0.1136,1.9215
+Psychological Horror,Story Rich,1603,0.1135,1.9208
+Anime,Visual Novel,1700,0.1135,1.9207
+Action RPG,Online Co-Op,185,0.1135,1.9204
+Co-op,Pixel Graphics,379,0.1135,1.9194
+Comedy,First-Person,529,0.1134,1.9188
+Beat 'em up,Third Person,194,0.1134,1.9185
+First-Person,Romance,194,0.1134,1.9185
+Female Protagonist,JRPG,538,0.1134,1.9182
+Action RPG,Lore-Rich,150,0.1133,1.9173
+Character Customization,Isometric,159,0.1132,1.9152
+2.5D,Action RPG,159,0.1132,1.9152
+Class-Based,Combat,177,0.113,1.9116
+Building,Nature,301,0.113,1.911
+Procedural Generation,Resource Management,301,0.113,1.911
+Dating Sim,Female Protagonist,363,0.1129,1.9108
+Comedy,Satire,186,0.1129,1.9101
+Comedy,Story Rich,1001,0.1129,1.9098
+Building,Survival,691,0.1129,1.9097
+Economy,Resource Management,656,0.1128,1.9084
+Card Game,Turn-Based Strategy,461,0.1128,1.9083
+Card Game,Turn-Based Combat,408,0.1127,1.9074
+Drama,Retro,204,0.1127,1.9074
+Action Roguelike,Souls-like,151,0.1126,1.9046
+Crafting,Exploration,986,0.1126,1.9045
+Stealth,Story Rich,382,0.1126,1.9043
+Procedural Generation,Rogue-lite,969,0.1125,1.903
+Story Rich,Strategy RPG,338,0.1124,1.902
+Combat,Dark Humor,169,0.1124,1.902
+Detective,Drama,347,0.1124,1.9014
+Metroidvania,Platformer,525,0.1124,1.9012
+Class-Based,Fantasy,285,0.1123,1.8995
+Choices Matter,Comedy,481,0.1123,1.8993
+RTS,War,303,0.1122,1.8984
+Resource Management,Sci-fi,303,0.1122,1.8984
+Rogue-lite,Score Attack,250,0.112,1.8948
+Psychedelic,Story Rich,268,0.1119,1.8938
+Exploration,Isometric,295,0.1119,1.8925
+Lovecraftian,Puzzle,152,0.1118,1.8921
+Immersive Sim,Inventory Management,152,0.1118,1.8921
+Exploration,Female Protagonist,1109,0.1118,1.8916
+Character Customization,First-Person,483,0.1118,1.8914
+Bullet Hell,Dark Fantasy,215,0.1116,1.8885
+Dark Fantasy,Rogue-like,439,0.1116,1.8883
+Crafting,Procedural Generation,251,0.1116,1.8872
+Driving,Exploration,251,0.1116,1.8872
+Anime,Point & Click,260,0.1115,1.887
+Multiple Endings,Story Rich,2349,0.1115,1.8869
+Building,Sci-fi,332,0.1114,1.8854
+Horror,Third-Person Shooter,198,0.1111,1.8797
+Colony Sim,Exploration,171,0.1111,1.8797
+Crime,Visual Novel,180,0.1111,1.8797
+Historical,Medieval,279,0.1111,1.8797
+Cyberpunk,Dystopian,216,0.1111,1.8797
+Farming Sim,Nature,171,0.1111,1.8797
+Loot,Procedural Generation,189,0.1111,1.8797
+City Builder,Medieval,216,0.1111,1.8797
+Rogue-like,Turn-Based Strategy,550,0.1109,1.8763
+Pixel Graphics,Visual Novel,406,0.1108,1.8751
+Fantasy,Online Co-Op,307,0.1107,1.8736
+Military,RTS,217,0.1106,1.8711
+Fantasy,Party-Based RPG,561,0.1105,1.8697
+Crafting,Rogue-like,181,0.1105,1.8694
+Crafting,Rogue-lite,172,0.1105,1.8688
+Base-Building,Nature,154,0.1104,1.8675
+Character Customization,Hack and Slash,272,0.1103,1.8659
+Medieval,Resource Management,263,0.1103,1.8654
+Action Roguelike,Female Protagonist,245,0.1102,1.8644
+Co-op,Third Person,454,0.1101,1.8632
+Platformer,Souls-like,227,0.1101,1.8632
+Choose Your Own Adventure,Psychological Horror,309,0.11,1.8615
+Rogue-like,Tactical,409,0.11,1.8614
+City Builder,Exploration,255,0.1098,1.8576
+Collectathon,Creature Collector,164,0.1098,1.8568
+Noir,Story Rich,237,0.1097,1.8559
+Procedural Generation,Survival,383,0.1097,1.8552
+Crime,Exploration,228,0.1096,1.855
+Anime,Turn-Based Combat,511,0.1096,1.854
+Resource Management,Turn-Based Strategy,210,0.1095,1.8529
+Choices Matter,Third Person,274,0.1095,1.8523
+First-Person,Open World,1096,0.1095,1.8523
+Choices Matter,Psychological Horror,585,0.1094,1.8508
+Fantasy,JRPG,832,0.1094,1.8504
+Exploration,Lovecraftian,192,0.1094,1.8504
+Immersive Sim,Management,576,0.1094,1.8504
+Management,Rogue-lite,192,0.1094,1.8504
+Local Co-Op,Platformer,247,0.1093,1.8493
+Post-apocalyptic,Story Rich,421,0.1093,1.8485
+Exploration,Post-apocalyptic,540,0.1093,1.8484
+Choices Matter,Management,476,0.1092,1.8482
+First-Person,Team-Based,238,0.1092,1.8482
+Psychological Horror,Shooter,293,0.1092,1.8477
+Choices Matter,Crafting,174,0.1092,1.8473
+Anime,Lore-Rich,229,0.1092,1.8469
+Life Sim,Time Management,284,0.1092,1.8466
+Choices Matter,Turn-Based Strategy,330,0.1091,1.8456
+Comedy,Mystery,275,0.1091,1.8456
+Dark Fantasy,Procedural Generation,211,0.109,1.8441
+Dark Fantasy,Open World,211,0.109,1.8441
+Dark Fantasy,Story Rich,633,0.109,1.8441
+Card Battler,Turn-Based Combat,367,0.109,1.8439
+Base-Building,Medieval,257,0.1089,1.8432
+2D Platformer,Interactive Fiction,202,0.1089,1.8425
+Farming Sim,Pixel Graphics,202,0.1089,1.8425
+Multiple Endings,Third Person,248,0.1089,1.8418
+Management,RTS,294,0.1088,1.8414
+Open World,Third Person,1020,0.1088,1.841
+Immersive Sim,Survival,285,0.1088,1.8402
+Cozy,Puzzle,285,0.1088,1.8402
+First-Person,Management,469,0.1087,1.8397
+Choices Matter,Strategy RPG,184,0.1087,1.8389
+Deckbuilding,Magic,184,0.1087,1.8389
+Choose Your Own Adventure,Detective,221,0.1086,1.8372
+Historical,Military,304,0.1086,1.8365
+Crafting,Mining,166,0.1084,1.8344
+Drama,Multiple Endings,895,0.1084,1.8335
+Character Customization,Third Person,729,0.1084,1.8333
+Female Protagonist,Party-Based RPG,157,0.1083,1.8319
+Multiple Endings,Stealth,157,0.1083,1.8319
+Rogue-like,Rogue-lite,2411,0.1083,1.8314
+Interactive Fiction,Romance,490,0.1082,1.8299
+Anime,Dark Fantasy,259,0.1081,1.8289
+Party-Based RPG,Turn-Based Strategy,259,0.1081,1.8289
+Lore-Rich,Visual Novel,259,0.1081,1.8289
+Dating Sim,Relaxing,222,0.1081,1.8289
+Point & Click,Story Rich,1111,0.108,1.8273
+Anime,Psychological,176,0.108,1.8263
+Crime,First-Person,241,0.1079,1.8251
+Comedy,Drama,343,0.1079,1.8249
+Detective,Visual Novel,408,0.1078,1.8245
+Grand Strategy,RTS,167,0.1078,1.8235
+Crafting,Sci-fi,260,0.1077,1.8219
+Anime,Choices Matter,743,0.1077,1.8216
+Crafting,Magic,223,0.1076,1.8207
+Anime,Bullet Hell,223,0.1076,1.8207
+Retro,Story Rich,855,0.1076,1.8204
+Music,Relaxing,158,0.1076,1.8203
+Capitalism,Life Sim,158,0.1076,1.8203
+Drama,Romance,595,0.1076,1.8197
+Immersive Sim,Multiple Endings,344,0.1076,1.8196
+LGBTQ+,Romance,372,0.1075,1.8191
+Drama,Point & Click,279,0.1075,1.8191
+Dungeon Crawler,Rogue-lite,586,0.1075,1.8188
+Historical,Story Rich,447,0.1074,1.8167
+Action-Adventure,Lore-Rich,336,0.1071,1.8126
+Female Protagonist,Nature,196,0.1071,1.8126
+Drama,Visual Novel,1130,0.1071,1.8115
+Economy,Immersive Sim,346,0.1069,1.8091
+Co-op,PvE,655,0.1069,1.808
+Immersive Sim,Pixel Graphics,234,0.1068,1.8074
+Story Rich,Visual Novel,2266,0.1068,1.8067
+Hack and Slash,Third Person,487,0.1068,1.8064
+Physics,Story Rich,253,0.1067,1.8054
+Co-op,Shooter,581,0.1067,1.8053
+LGBTQ+,Relaxing,150,0.1067,1.8046
+Choices Matter,Female Protagonist,647,0.1066,1.8042
+Anime,Female Protagonist,1538,0.1066,1.804
+Action RPG,Rogue-like,516,0.1066,1.8032
+Fantasy,Story Rich,1943,0.1065,1.8023
+Anime,Card Game,188,0.1064,1.7998
+Card Game,Deckbuilding,771,0.1064,1.7993
+Anime,Choose Your Own Adventure,583,0.1063,1.7991
+Comedy,Horror,348,0.1063,1.7987
+Choose Your Own Adventure,Story Rich,1242,0.1063,1.798
+Fantasy,Local Co-Op,207,0.1063,1.798
+Sci-fi,Stealth,207,0.1063,1.798
+Bullet Hell,Co-op,160,0.1062,1.7975
+Character Customization,Tactical,273,0.1062,1.7971
+Crafting,Immersive Sim,292,0.1062,1.7961
+Anime,Romance,933,0.1061,1.7951
+Automation,Relaxing,198,0.1061,1.7943
+Interactive Fiction,LGBTQ+,264,0.1061,1.7943
+Choices Matter,Lore-Rich,283,0.106,1.7934
+Open World,VR,151,0.106,1.7926
+Point & Click,Surreal,236,0.1059,1.7921
+Online Co-Op,Stealth,170,0.1059,1.7913
+Horror,Third Person,501,0.1058,1.7897
+FPS,Surreal,208,0.1058,1.7894
+Horror,Retro,615,0.1057,1.788
+Driving,First-Person,360,0.1056,1.7858
+Hack and Slash,Rogue-lite,474,0.1055,1.7846
+Female Protagonist,Platformer,550,0.1055,1.784
+Music,Rhythm,228,0.1053,1.7808
+Economy,Life Sim,323,0.1053,1.7808
+America,First-Person,152,0.1053,1.7808
+Building,Historical,190,0.1053,1.7808
+Idler,Sandbox,190,0.1053,1.7808
+Rogue-like,Turn-Based Combat,580,0.1052,1.7793
+1990's,Story Rich,476,0.105,1.7771
+Cats,Hidden Object,200,0.105,1.7764
+Management,Physics,181,0.105,1.7759
+Relaxing,Story Rich,877,0.1049,1.7747
+Story Rich,Survival,553,0.1049,1.7744
+Female Protagonist,Shooter,515,0.1049,1.7739
+Historical,Tactical,248,0.1048,1.7736
+Co-op,Relaxing,229,0.1048,1.773
+2D Fighter,PvP,229,0.1048,1.773
+Exploration,Procedural Generation,544,0.1048,1.7726
+Isometric,Tactical,210,0.1048,1.7723
+Female Protagonist,Post-apocalyptic,191,0.1047,1.7715
+Pixel Graphics,Story Rich,1748,0.1047,1.7711
+Choose Your Own Adventure,Female Protagonist,430,0.1047,1.7705
+Immersive Sim,Relaxing,736,0.1046,1.7699
+2.5D,Character Customization,153,0.1046,1.7692
+Creature Collector,Exploration,297,0.1044,1.7658
+Female Protagonist,Surreal,230,0.1043,1.7653
+Dark Humor,Multiple Endings,278,0.1043,1.7648
+Rogue-lite,Side Scroller,163,0.1043,1.7644
+Online Co-Op,PvE,566,0.1042,1.7635
+Psychological Horror,Retro,403,0.1042,1.7631
+Historical,Third Person,192,0.1042,1.7623
+Action Roguelike,Horror,192,0.1042,1.7623
+Sci-fi,Turn-Based Strategy,221,0.1041,1.7607
+Loot,Pixel Graphics,221,0.1041,1.7607
+Choices Matter,Walking Simulator,250,0.104,1.7594
+Action-Adventure,Anime,577,0.104,1.7592
+Character Customization,Rogue-like,327,0.104,1.759
+Dark Fantasy,Retro,279,0.1039,1.7585
+Resource Management,Turn-Based Tactics,154,0.1039,1.7577
+Aliens,Story Rich,154,0.1039,1.7577
+Sandbox,Time Management,231,0.1039,1.7577
+Dark Fantasy,Turn-Based Strategy,231,0.1039,1.7577
+Economy,RTS,183,0.1038,1.7565
+Immersive Sim,Physics,472,0.1038,1.7563
+Anime,Side Scroller,289,0.1038,1.7562
+Multiple Endings,Psychological Horror,896,0.1038,1.756
+PvP,Sandbox,212,0.1038,1.7556
+Exploration,Science,164,0.1037,1.7537
+Pixel Graphics,Psychological Horror,560,0.1036,1.7522
+Building,RTS,309,0.1036,1.752
+Drama,Pixel Graphics,464,0.1034,1.7501
+Stealth,Survival,319,0.1034,1.7501
+City Builder,Crafting,232,0.1034,1.7501
+3D Platformer,Retro,203,0.1034,1.7501
+Open World,Survival,909,0.1034,1.7495
+Anime,Retro,387,0.1034,1.7486
+Choose Your Own Adventure,Drama,455,0.1033,1.7475
+Character Customization,Fantasy,823,0.1033,1.7473
+Conspiracy,Story Rich,184,0.1033,1.7469
+Nature,Sandbox,310,0.1032,1.7463
+Inventory Management,Management,252,0.1032,1.7455
+Loot,Rogue-like,262,0.1031,1.7434
+2.5D,Female Protagonist,165,0.103,1.743
+Dark Comedy,Story Rich,233,0.103,1.7426
+Drama,Lore-Rich,233,0.103,1.7426
+Isometric,Turn-Based Tactics,204,0.1029,1.7415
+JRPG,Strategy RPG,204,0.1029,1.7415
+FPS,Online Co-Op,340,0.1029,1.7415
+Combat,Psychological Horror,204,0.1029,1.7415
+Female Protagonist,Multiple Endings,855,0.1029,1.7412
+Choose Your Own Adventure,Romance,486,0.1029,1.7405
+Dungeon Crawler,Procedural Generation,457,0.1028,1.7399
+Choices Matter,Exploration,965,0.1026,1.7356
+Choices Matter,Rogue-lite,429,0.1026,1.7351
+Character Customization,Post-apocalyptic,156,0.1026,1.7351
+Action RPG,Sci-fi,361,0.1025,1.7339
+Beat 'em up,Hack and Slash,283,0.1025,1.7336
+Hack and Slash,Procedural Generation,205,0.1024,1.733
+Building,Inventory Management,166,0.1024,1.7325
+Crime,Mystery,293,0.1024,1.7322
+Puzzle,Wholesome,254,0.1024,1.7317
+Deckbuilding,Fantasy,430,0.1023,1.7311
+Choices Matter,Rogue-like,430,0.1023,1.7311
+Action RPG,Hack and Slash,870,0.1023,1.7307
+Cyberpunk,FPS,176,0.1023,1.7302
+1990's,Psychological Horror,313,0.1022,1.7296
+Sci-fi,Story Rich,1126,0.1021,1.7278
+Military,Tactical,470,0.1021,1.7278
+Story Rich,Tactical RPG,284,0.1021,1.7275
+Combat,Souls-like,333,0.1021,1.7273
+Crafting,Survival,784,0.102,1.7263
+Nature,Resource Management,206,0.1019,1.7246
+Action RPG,Side Scroller,206,0.1019,1.7246
+Character Customization,Rogue-lite,314,0.1019,1.7241
+Combat,Dystopian,157,0.1019,1.7241
+Choices Matter,Point & Click,481,0.1019,1.7234
+Lore-Rich,Pixel Graphics,324,0.1019,1.7231
+Medieval,Procedural Generation,216,0.1019,1.7231
+Horror,Point & Click,452,0.1018,1.7217
+Isometric,Rogue-like,226,0.1018,1.7217
+Automobile Sim,First-Person,246,0.1016,1.7193
+Combat,Martial Arts,187,0.1016,1.7189
+Horror,Lore-Rich,315,0.1016,1.7186
+Story Rich,Surreal,670,0.1015,1.717
+Crafting,Fantasy,542,0.1015,1.7167
+Fantasy,Procedural Generation,611,0.1015,1.7167
+Lore-Rich,Sci-fi,217,0.1014,1.7152
+PvP,VR,217,0.1014,1.7152
+First-Person,Resource Management,375,0.1013,1.7143
+Grand Strategy,Historical,158,0.1013,1.7132
+Building,War,158,0.1013,1.7132
+Psychological Horror,Third Person,316,0.1013,1.7132
+Female Protagonist,Puzzle-Platformer,247,0.1012,1.7123
+Creature Collector,Pixel Graphics,168,0.1012,1.7119
+FPS,Team-Based,178,0.1011,1.7108
+Crime,Horror,178,0.1011,1.7108
+Open World,Psychological Horror,178,0.1011,1.7108
+Anime,Word Game,188,0.1011,1.7098
+Management,Turn-Based Strategy,287,0.101,1.7095
+Exploration,JRPG,495,0.101,1.7089
+Action-Adventure,Beat 'em up,297,0.101,1.7089
+Open World,Procedural Generation,297,0.101,1.7089
+Psychological Horror,Text-Based,228,0.1009,1.7066
+Local Co-Op,Pixel Graphics,357,0.1008,1.706
+Multiple Endings,Visual Novel,1419,0.1008,1.7049
+Idler,Pixel Graphics,318,0.1006,1.7024
+Automobile Sim,Exploration,169,0.1006,1.7018
+LGBTQ+,Visual Novel,537,0.1006,1.7012
+Character Customization,FPS,189,0.1005,1.7007
+Anime,Combat,388,0.1005,1.7005
+Base-Building,Post-apocalyptic,209,0.1005,1.6999
+Action-Adventure,Metroidvania,488,0.1004,1.6987
+Loot,Rogue-lite,249,0.1004,1.6986
+Sandbox,Third Person,508,0.1004,1.6984
+City Builder,Fantasy,190,0.1,1.6918
+Farming Sim,Resource Management,160,0.1,1.6918
+Hack and Slash,Rogue-like,470,0.1,1.6918
+Dark Humor,Point & Click,160,0.1,1.6918
+Automation,Pixel Graphics,150,0.1,1.6918
+Spectacle fighter,Third Person,150,0.1,1.6918
+Capitalism,Resource Management,210,0.1,1.6918
+Rogue-lite,Turn-Based Combat,520,0.1,1.6918
+Shooter,Story Rich,580,0.1,1.6918
+Isometric,Turn-Based Strategy,200,0.1,1.6918
+Sci-fi,Visual Novel,340,0.1,1.6918
+Automation,Puzzle,150,0.1,1.6918
+Multiple Endings,Rogue-like,150,0.1,1.6918
+Comedy,Dark Humor,511,0.0998,1.6885
+Fantasy,Isometric,381,0.0997,1.6873
+Co-op,Survival Horror,301,0.0997,1.6861
+Anime,First-Person,251,0.0996,1.685
+Pixel Graphics,Resource Management,492,0.0996,1.6849
+Procedural Generation,Tactical,241,0.0996,1.6847
+Crafting,Pixel Graphics,452,0.0996,1.6843
+Dystopian,Puzzle,211,0.0995,1.6838
+FPS,Open World,412,0.0995,1.6836
+Base-Building,Space,191,0.0995,1.6829
+Action Roguelike,Dark Fantasy,362,0.0994,1.6824
+Inventory Management,Sandbox,181,0.0994,1.6824
+Crafting,Physics,161,0.0994,1.6813
+Action Roguelike,Isometric,161,0.0994,1.6813
+Action-Adventure,Story Rich,1892,0.0994,1.681
+Building,Turn-Based Strategy,151,0.0993,1.6806
+FPS,Stealth,282,0.0993,1.6798
+Action RPG,Bullet Hell,363,0.0992,1.6778
+Female Protagonist,Pixel Graphics,1089,0.0992,1.6778
+Interactive Fiction,Story Rich,1644,0.0991,1.6774
+Management,Multiple Endings,192,0.099,1.6741
+Action-Adventure,Souls-like,475,0.0989,1.674
+Hack and Slash,Platformer,283,0.0989,1.6738
+Tactical,War,556,0.0989,1.6735
+Female Protagonist,Relaxing,556,0.0989,1.6735
+Party-Based RPG,Turn-Based Tactics,273,0.0989,1.6732
+Crafting,Time Management,182,0.0989,1.6732
+Online Co-Op,Tactical,182,0.0989,1.6732
+First-Person,Pixel Graphics,445,0.0989,1.6728
+Anime,Shooter,334,0.0988,1.6715
+PvE,Story Rich,415,0.0988,1.6714
+Sandbox,VR,162,0.0988,1.6709
+2.5D,Exploration,314,0.0987,1.6702
+Action-Adventure,Crime,152,0.0987,1.6695
+Action Roguelike,Platformer,213,0.0986,1.6679
+Rogue-lite,Turn-Based Tactics,477,0.0985,1.6669
+Choices Matter,Turn-Based Combat,325,0.0985,1.6657
+Crime,Investigation,254,0.0984,1.6651
+Anime,Turn-Based Strategy,315,0.0984,1.6649
+Dark Comedy,Horror,183,0.0984,1.664
+2D Platformer,Drama,366,0.0984,1.664
+Character Customization,Tactical RPG,183,0.0984,1.664
+Action Roguelike,Score Attack,275,0.0982,1.661
+Action Roguelike,First-Person,265,0.0981,1.6598
+Sandbox,Shooter,265,0.0981,1.6598
+Dystopian,Futuristic,265,0.0981,1.6598
+Survival Horror,Third Person,265,0.0981,1.6598
+Action Roguelike,Rogue-lite,1611,0.0981,1.6592
+Dark Fantasy,Exploration,622,0.0981,1.6591
+Pixel Graphics,Rogue-like,1377,0.098,1.6586
+Character Customization,Dungeon Crawler,255,0.098,1.6586
+LGBTQ+,Pixel Graphics,194,0.0979,1.6569
+Choices Matter,Economy,194,0.0979,1.6569
+Immersive Sim,Resource Management,327,0.0979,1.6556
+Card Game,Pixel Graphics,276,0.0978,1.655
+Combat,Drama,184,0.0978,1.655
+Building,Choices Matter,184,0.0978,1.655
+Grand Strategy,Turn-Based Strategy,174,0.0977,1.6529
+Multiple Endings,Side Scroller,174,0.0977,1.6529
+Open World,Turn-Based Combat,174,0.0977,1.6529
+Isometric,Procedural Generation,174,0.0977,1.6529
+2.5D,Rogue-like,174,0.0977,1.6529
+Action-Adventure,Sandbox,389,0.0977,1.6526
+Anime,Comedy,727,0.0977,1.6522
+Destruction,Physics,256,0.0977,1.6521
+Choose Your Own Adventure,Multiple Endings,1045,0.0976,1.6513
+Dark Humor,Exploration,328,0.0976,1.6505
+Combat,Open World,595,0.0975,1.6491
+Action Roguelike,Dungeon Crawler,421,0.0974,1.6476
+Horror,Story Rich,2023,0.0974,1.6474
+Exploration,Loot,267,0.0974,1.6474
+Female Protagonist,Survival Horror,226,0.0973,1.6469
+Fantasy,Sandbox,370,0.0973,1.646
+Detective,Narration,185,0.0973,1.646
+Level Editor,Sandbox,185,0.0973,1.646
+Interactive Fiction,Pixel Graphics,360,0.0972,1.6448
+First-Person,Immersive Sim,1359,0.0971,1.6432
+Comedy,Multiple Endings,515,0.0971,1.6425
+Logic,Sandbox,206,0.0971,1.6425
+Choices Matter,Immersive Sim,443,0.0971,1.6421
+Choices Matter,Multiple Endings,1783,0.097,1.6415
+Dystopian,Horror,165,0.097,1.6405
+Exploration,LGBTQ+,165,0.097,1.6405
+Management,Pixel Graphics,547,0.0969,1.6392
+Interactive Fiction,Visual Novel,1280,0.0969,1.6389
+Choices Matter,Investigation,351,0.0969,1.6387
+Historical,RTS,186,0.0968,1.6372
+Cats,Point & Click,217,0.0968,1.6372
+Drama,Puzzle-Platformer,155,0.0968,1.6372
+Choose Your Own Adventure,Immersive Sim,269,0.0967,1.6352
+Combat,Sandbox,269,0.0967,1.6352
+Combat,Comedy,445,0.0966,1.6347
+3D Platformer,Co-op,176,0.0966,1.6341
+Building,Pixel Graphics,497,0.0966,1.6339
+Story Rich,Turn-Based Tactics,425,0.0965,1.6321
+Character Customization,Female Protagonist,311,0.0965,1.6319
+Multiple Endings,Rogue-lite,166,0.0964,1.6306
+Comedy,Management,166,0.0964,1.6306
+Combat,Online Co-Op,384,0.0964,1.6301
+Card Battler,Turn-Based Strategy,374,0.0963,1.6284
+Female Protagonist,Futuristic,239,0.0962,1.6281
+Medieval,Sandbox,239,0.0962,1.6281
+Economy,Inventory Management,156,0.0962,1.6267
+Choices Matter,Thriller,260,0.0962,1.6267
+Comedy,Dark Comedy,260,0.0962,1.6267
+Building,Time Management,260,0.0962,1.6267
+Dark Humor,Interactive Fiction,156,0.0962,1.6267
+Comedy,Dating Sim,281,0.0961,1.6255
+Choices Matter,Time Management,229,0.0961,1.6253
+Open World,Pixel Graphics,531,0.096,1.6249
+Point & Click,Visual Novel,531,0.096,1.6249
+First-Person,Procedural Generation,354,0.096,1.6249
+Anime,Immersive Sim,177,0.096,1.6249
+Action RPG,Character Customization,479,0.096,1.6247
+Dark Fantasy,Hack and Slash,427,0.096,1.6244
+Psychological Horror,Sci-fi,344,0.0959,1.6229
+Puzzle,Story Rich,2252,0.0959,1.6227
+Auto Battler,Rogue-lite,219,0.0959,1.6222
+Card Battler,Pixel Graphics,167,0.0958,1.6209
+Interactive Fiction,Multiple Endings,1044,0.0958,1.6205
+Alternate History,Historical,188,0.0957,1.6198
+Action-Adventure,Character Customization,564,0.0957,1.6198
+Logic,Psychological Horror,209,0.0957,1.6189
+Choose Your Own Adventure,First-Person,418,0.0957,1.6189
+Action RPG,Dark Fantasy,533,0.0957,1.6188
+Story Rich,War,251,0.0956,1.6176
+Character Customization,PvP,607,0.0956,1.6165
+FPS,Relaxing,157,0.0955,1.6163
+Capitalism,First-Person,157,0.0955,1.6163
+Comedy,PvP,314,0.0955,1.6163
+Female Protagonist,Space,157,0.0955,1.6163
+Deckbuilding,Top-Down,178,0.0955,1.6157
+Psychedelic,Surreal,356,0.0955,1.6157
+Comedy,Life Sim,199,0.0955,1.6153
+Action RPG,Post-apocalyptic,220,0.0955,1.6149
+Romance,Visual Novel,1142,0.0954,1.6147
+Comedy,Parody,241,0.0954,1.6146
+Dungeon Crawler,Rogue-like,692,0.0954,1.6135
+Rogue-lite,Tactical,388,0.0954,1.6133
+Female Protagonist,Sci-fi,514,0.0953,1.6128
+Dark Humor,Third Person,168,0.0952,1.6112
+Dark Fantasy,Gothic,189,0.0952,1.6112
+Female Protagonist,Psychological,210,0.0952,1.6112
+Choices Matter,Detective,315,0.0952,1.6112
+Immersive Sim,Life Sim,662,0.0952,1.61
+Card Battler,Fantasy,326,0.0951,1.6087
+Female Protagonist,Interactive Fiction,526,0.0951,1.6081
+Co-op,Co-op Campaign,263,0.0951,1.6081
+Arena Shooter,Rogue-lite,242,0.095,1.6079
+Action RPG,Procedural Generation,221,0.095,1.6076
+Crafting,Space,158,0.0949,1.6061
+Management,Sci-fi,274,0.0949,1.6053
+Story Rich,Walking Simulator,791,0.0948,1.6041
+Co-op,Combat,559,0.0948,1.604
+Card Battler,Tactical,169,0.0947,1.6017
+Choices Matter,JRPG,169,0.0947,1.6017
+1980s,Psychological Horror,169,0.0947,1.6017
+Action RPG,Open World,613,0.0946,1.6007
+Female Protagonist,Visual Novel,962,0.0946,1.6003
+Rogue-like,Tower Defense,275,0.0945,1.5995
+JRPG,Retro,307,0.0945,1.5981
+Management,Retro,180,0.0944,1.5978
+Choices Matter,Interactive Fiction,943,0.0944,1.5967
+Dungeon Crawler,Perma Death,212,0.0943,1.596
+Pixel Graphics,Romance,159,0.0943,1.596
+Investigation,Pixel Graphics,212,0.0943,1.596
+Drama,Psychological Horror,456,0.0943,1.5953
+War,World War II,191,0.0942,1.5943
+FPS,Psychological Horror,467,0.0942,1.594
+Female Protagonist,Romance,499,0.0942,1.5934
+Mystery,Visual Novel,807,0.0942,1.5932
+Card Game,Tactical,223,0.0942,1.5931
+Economy,Pixel Graphics,223,0.0942,1.5931
+FPS,Physics,340,0.0941,1.5923
+Character Customization,Relaxing,457,0.0941,1.5918
+Medieval,Swordplay,181,0.0939,1.589
+Detective,Multiple Endings,362,0.0939,1.589
+Choices Matter,Supernatural,213,0.0939,1.5885
+Puzzle,Word Game,213,0.0939,1.5885
+Sci-fi,Survival Horror,277,0.0939,1.5879
+Local Co-Op,Puzzle,192,0.0938,1.586
+Character Customization,Dark Fantasy,224,0.0938,1.586
+Psychedelic,Psychological,192,0.0938,1.586
+Puzzle-Platformer,Story Rich,459,0.0937,1.5849
+Creature Collector,Puzzle,235,0.0936,1.5838
+Platformer,Rogue-like,235,0.0936,1.5838
+Multiple Endings,Turn-Based Strategy,171,0.0936,1.5829
+Horror,Shooter,855,0.0936,1.5829
+Collectathon,Relaxing,417,0.0935,1.5822
+Lore-Rich,Psychological Horror,246,0.0935,1.5817
+Multiple Endings,Supernatural,289,0.0934,1.5805
+Side Scroller,Story Rich,482,0.0934,1.5795
+Story Rich,Survival Horror,632,0.0934,1.5793
+Inventory Management,Life Sim,150,0.0933,1.579
+Anime,Strategy RPG,225,0.0933,1.579
+Psychedelic,Shooter,150,0.0933,1.579
+FPS,Multiple Endings,193,0.0933,1.5778
+Anime,PvE,236,0.0932,1.5771
+Crime,Puzzle,236,0.0932,1.5771
+Female Protagonist,Horror,676,0.0932,1.5766
+Arcade,Online Co-Op,279,0.0932,1.5766
+Rogue-like,Side Scroller,161,0.0932,1.5762
+Inventory Management,Open World,161,0.0932,1.5762
+Investigation,Multiple Endings,365,0.0932,1.5759
+Bullet Hell,Female Protagonist,247,0.0931,1.5753
+Multiple Endings,Retro,376,0.0931,1.5748
+Hack and Slash,Sci-fi,215,0.093,1.5737
+Detective,Psychological Horror,355,0.093,1.5726
+Dark Fantasy,Multiple Endings,280,0.0929,1.5709
+First-Person,Physics,1013,0.0928,1.5699
+Character Customization,Strategy RPG,194,0.0928,1.5697
+Isometric,Management,248,0.0927,1.569
+Rogue-like,Score Attack,248,0.0927,1.569
+First-Person,Wargame,151,0.0927,1.5685
+Choose Your Own Adventure,Dark Fantasy,151,0.0927,1.5685
+Action RPG,Multiple Endings,205,0.0927,1.568
+Fantasy,Romance,400,0.0925,1.5649
+Horror,Sci-fi,595,0.0924,1.5638
+Magic,Procedural Generation,238,0.0924,1.5638
+Idler,Resource Management,238,0.0924,1.5638
+Exploration,Noir,184,0.0924,1.563
+Driving,Immersive Sim,260,0.0923,1.5616
+Rogue-like,Turn-Based Tactics,531,0.0923,1.5611
+Immersive Sim,Sci-fi,217,0.0922,1.5592
+Mystery,Story Rich,2138,0.0921,1.5588
+Psychological Horror,Surreal,684,0.0921,1.5582
+Crime,Interactive Fiction,152,0.0921,1.5582
+Fantasy,Surreal,304,0.0921,1.5582
+Action-Adventure,Local Co-Op,239,0.0921,1.5573
+Online Co-Op,Team-Based,326,0.092,1.5568
+Female Protagonist,First-Person,576,0.092,1.5567
+Choices Matter,Visual Novel,1250,0.092,1.5564
+Management,Space,174,0.092,1.5556
+Space,Story Rich,359,0.0919,1.5551
+Anime,Tactical RPG,185,0.0919,1.5546
+First-Person,Retro,740,0.0919,1.5546
+Lore-Rich,Mystery,283,0.0919,1.5543
+Horror,Platformer,294,0.0918,1.5537
+Puzzle,Visual Novel,599,0.0918,1.5534
+Nature,Story Rich,305,0.0918,1.5531
+Co-op,Local Co-Op,926,0.0918,1.5529
+Dating Sim,Fantasy,207,0.0918,1.5528
+Action-Adventure,Comedy,643,0.0918,1.5523
+Detective,Story Rich,861,0.0918,1.5523
+Point & Click,Text-Based,218,0.0917,1.5521
+Dark Comedy,Dark Humor,327,0.0917,1.5521
+Local Multiplayer,Puzzle,218,0.0917,1.5521
+Comedy,Exploration,763,0.0917,1.5521
+1990's,Horror,447,0.0917,1.5517
+Comedy,Point & Click,360,0.0917,1.5508
+Horror,Open World,382,0.0916,1.55
+Investigation,Text-Based,153,0.0915,1.548
+Retro,Text-Based,153,0.0915,1.548
+Drama,Surreal,164,0.0915,1.5473
+Military,World War II,175,0.0914,1.5468
+Rogue-lite,Tactical RPG,175,0.0914,1.5468
+Choices Matter,Mystery,722,0.0914,1.5465
+Isometric,Resource Management,186,0.0914,1.5462
+Immersive Sim,Investigation,186,0.0914,1.5462
+Combat,Surreal,197,0.0914,1.5458
+Exploration,Physics,799,0.0914,1.5457
+Base-Building,Fantasy,318,0.0912,1.5428
+JRPG,Magic,340,0.0912,1.5425
+Online Co-Op,PvP,757,0.0911,1.542
+Horror,Pixel Graphics,868,0.091,1.5397
+Action RPG,Arcade,319,0.0909,1.538
+Detective,Point & Click,517,0.0909,1.538
+Horror,VR,220,0.0909,1.538
+Action RPG,Futuristic,165,0.0909,1.538
+Exploration,Third Person,1606,0.0909,1.538
+Drama,Fantasy,463,0.0907,1.5346
+PvP,War,298,0.0906,1.5328
+First-Person,Life Sim,552,0.0906,1.5324
+Stealth,Third Person,265,0.0906,1.5322
+Conversation,First-Person,254,0.0906,1.5319
+Exploration,Platformer,1226,0.0905,1.5317
+Choices Matter,Choose Your Own Adventure,1171,0.0905,1.5314
+Retro,Rogue-like,464,0.0905,1.5313
+Action Roguelike,Procedural Generation,674,0.0905,1.5311
+Comedy,Female Protagonist,431,0.0905,1.5308
+Puzzle,Romance,210,0.0905,1.5306
+First-Person,Story Rich,1946,0.0904,1.5301
+Character Customization,Physics,387,0.0904,1.53
+Party-Based RPG,Retro,188,0.0904,1.5298
+Co-op,Space,188,0.0904,1.5298
+Horror,Visual Novel,564,0.0904,1.5298
+Female Protagonist,Stealth,155,0.0903,1.528
+Drama,Turn-Based Strategy,155,0.0903,1.528
+2D Platformer,Visual Novel,310,0.0903,1.528
+Co-op,PvP,897,0.0903,1.5277
+Dark Fantasy,Turn-Based Combat,288,0.0903,1.5273
+Crime,Detective,288,0.0903,1.5273
+Detective,Mystery,909,0.0902,1.5261
+First-Person,Stealth,754,0.0902,1.5257
+Tactical RPG,Turn-Based Strategy,499,0.0902,1.5256
+Multiple Endings,Mystery,987,0.0902,1.5255
+Detective,Interactive Fiction,366,0.0902,1.5254
+Multiple Endings,Open World,233,0.0901,1.5248
+Inventory Management,Resource Management,289,0.09,1.522
+Multiple Endings,Post-apocalyptic,178,0.0899,1.5207
+Dating Sim,Text-Based,245,0.0898,1.5191
+Collectathon,Story Rich,234,0.0897,1.5183
+Thriller,Visual Novel,223,0.0897,1.5173
+Pixel Graphics,Surreal,368,0.0897,1.5171
+Action-Adventure,Female Protagonist,926,0.0896,1.5164
+Exploration,Rogue-lite,413,0.0896,1.5156
+Character Customization,Choices Matter,402,0.0896,1.515
+Fantasy,Strategy RPG,525,0.0895,1.5145
+Mystery,Point & Click,827,0.0895,1.5138
+Dark Fantasy,Side Scroller,190,0.0895,1.5137
+Choose Your Own Adventure,Comedy,380,0.0895,1.5137
+Multiple Endings,Thriller,380,0.0895,1.5137
+Party-Based RPG,Pixel Graphics,369,0.0894,1.513
+Drama,Magic,179,0.0894,1.5122
+Inventory Management,Relaxing,179,0.0894,1.5122
+Action RPG,Action Roguelike,705,0.0894,1.5118
+Arcade,e-sports,168,0.0893,1.5105
+Choose Your Own Adventure,Relaxing,269,0.0892,1.5094
+Metroidvania,Pixel Graphics,426,0.0892,1.5091
+Pixel Graphics,Procedural Generation,774,0.0891,1.5082
+Dark Fantasy,Turn-Based Tactics,202,0.0891,1.5075
+Platformer,Rogue-lite,202,0.0891,1.5075
+Perma Death,Procedural Generation,404,0.0891,1.5075
+Character Customization,Survival,348,0.0891,1.507
+Interactive Fiction,Mystery,730,0.089,1.5064
+Pixel Graphics,Rogue-lite,1292,0.089,1.5058
+Immersive Sim,Survival Horror,191,0.089,1.5058
+3D Platformer,Comedy,326,0.089,1.5049
+Dungeon Crawler,Loot,225,0.0889,1.5038
+Dark Humor,Horror,315,0.0889,1.5038
+Choose Your Own Adventure,Visual Novel,1103,0.0888,1.5031
+Action Roguelike,Rogue-like,1711,0.0888,1.5029
+Pixel Graphics,Survival Horror,259,0.0888,1.5023
+Crafting,First-Person,518,0.0888,1.5023
+Female Protagonist,Lore-Rich,214,0.0888,1.502
+Anime,Fantasy,1363,0.0888,1.5019
+FPS,Shooter,2062,0.0887,1.5014
+Immersive Sim,Psychological Horror,462,0.0887,1.5014
+Souls-like,Third Person,293,0.0887,1.5012
+Tactical RPG,Turn-Based Combat,451,0.0887,1.5005
+Action Roguelike,Hack and Slash,609,0.0887,1.5001
+First-Person,Noir,158,0.0886,1.499
+Military,Story Rich,158,0.0886,1.499
+Board Game,Card Battler,158,0.0886,1.499
+Military,War,711,0.0886,1.499
+Mystery,Noir,192,0.0885,1.4979
+Exploration,Hack and Slash,418,0.0885,1.4975
+Combat,Horror,565,0.0885,1.4971
+Building,Medieval,328,0.0884,1.4958
+Tactical,Tactical RPG,362,0.0884,1.4955
+Horror,Surreal,759,0.0883,1.4934
+Rogue-lite,Shooter,635,0.0882,1.492
+Drama,Puzzle,658,0.0881,1.4912
+Real Time Tactics,War,261,0.0881,1.4908
+Drama,Walking Simulator,193,0.0881,1.4902
+JRPG,Turn-Based Combat,738,0.0881,1.49
+Economy,Medieval,159,0.0881,1.4896
+Resource Management,Tower Defense,250,0.088,1.4888
+Female Protagonist,Side Scroller,341,0.088,1.4884
+Online Co-Op,Shooter,432,0.088,1.4881
+Multiple Endings,Relaxing,307,0.0879,1.4879
+Historical,Multiple Endings,182,0.0879,1.4873
+Conversation,Exploration,387,0.0879,1.4863
+Choices Matter,Horror,740,0.0878,1.486
+Exploration,Robots,205,0.0878,1.4855
+Exploration,Sci-fi,1287,0.0878,1.4854
+Rogue-lite,Strategy RPG,251,0.0876,1.4828
+Female Protagonist,Supernatural,194,0.0876,1.4825
+Crafting,Post-apocalyptic,217,0.0876,1.4813
+Choices Matter,First-Person,731,0.0876,1.4812
+Management,Medieval,297,0.0875,1.481
+Bullet Hell,Rogue-lite,914,0.0875,1.4808
+Exploration,Multiple Endings,1177,0.0875,1.4805
+Loot,Shooter,160,0.0875,1.4803
+Dark Fantasy,Supernatural,160,0.0875,1.4803
+Exploration,Side Scroller,583,0.0875,1.4799
+Immersive Sim,Nature,263,0.0875,1.4795
+Choose Your Own Adventure,Pixel Graphics,366,0.0874,1.4791
+First-Person,PvP,675,0.0874,1.4787
+Base-Building,Pixel Graphics,309,0.0874,1.4782
+Choices Matter,Historical,229,0.0873,1.4775
+Anime,Puzzle,676,0.0873,1.4765
+3D Platformer,Anime,172,0.0872,1.4754
+JRPG,Tactical RPG,195,0.0872,1.4749
+1980s,Story Rich,241,0.0871,1.4742
+Comedy,Physics,448,0.0871,1.4727
+Exploration,Third-Person Shooter,230,0.087,1.4711
+Action-Adventure,Dark Humor,276,0.087,1.4711
+Action-Adventure,Spectacle fighter,161,0.087,1.4711
+Card Battler,Card Game,736,0.087,1.4711
+Fantasy,Psychological Horror,230,0.087,1.4711
+Party-Based RPG,Tactical RPG,230,0.087,1.4711
+Action-Adventure,Procedural Generation,311,0.0868,1.4687
+Horror,Nonlinear,219,0.0868,1.4677
+Choose Your Own Adventure,Interactive Fiction,807,0.0867,1.4675
+Card Battler,Turn-Based Tactics,346,0.0867,1.4669
+FPS,Sci-fi,646,0.0867,1.4665
+PvP,RTS,150,0.0867,1.4662
+Drama,Sci-fi,231,0.0866,1.4647
+Combat,Female Protagonist,520,0.0865,1.464
+Horror,PvP,185,0.0865,1.4632
+Medieval,RTS,185,0.0865,1.4632
+Magic,Story Rich,798,0.0865,1.4628
+Cyberpunk,First-Person,266,0.0865,1.4628
+Exploration,Visual Novel,590,0.0864,1.4624
+Exploration,Inventory Management,301,0.0864,1.4613
+Historical,Wargame,301,0.0864,1.4613
+Building,Space,232,0.0862,1.4584
+Arcade,Music,174,0.0862,1.4584
+Choose Your Own Adventure,Psychological,174,0.0862,1.4584
+Tactical,Turn-Based Strategy,708,0.0862,1.4576
+Choices Matter,Sandbox,209,0.0861,1.457
+FPS,Puzzle,418,0.0861,1.457
+Choices Matter,Survival,360,0.0861,1.4568
+Crime,Psychological Horror,151,0.0861,1.4565
+Historical,Visual Novel,151,0.0861,1.4565
+Dark Fantasy,Third Person,314,0.086,1.4547
+Character Customization,Pixel Graphics,570,0.086,1.4543
+Immersive Sim,Puzzle,489,0.0859,1.4531
+Action-Adventure,Resource Management,163,0.0859,1.4531
+Exploration,Relaxing,1572,0.0859,1.4529
+Turn-Based Combat,Turn-Based Strategy,1188,0.0859,1.4525
+First-Person,Robots,233,0.0858,1.4522
+Lore-Rich,Puzzle,280,0.0857,1.4501
+Military,Third-Person Shooter,175,0.0857,1.4501
+Dark Fantasy,Female Protagonist,327,0.0856,1.4486
+Auto Battler,Fantasy,257,0.0856,1.4482
+Military,Real Time Tactics,222,0.0856,1.4479
+Inventory Management,Pixel Graphics,222,0.0856,1.4479
+Conversation,Horror,187,0.0856,1.4475
+Physics,Rogue-like,152,0.0855,1.4469
+Choices Matter,Relaxing,503,0.0855,1.4462
+Action RPG,Loot,234,0.0855,1.446
+Flight,Physics,234,0.0855,1.446
+Immersive Sim,Point & Click,164,0.0854,1.4442
+Female Protagonist,Narration,246,0.0854,1.4442
+Cyberpunk,Puzzle,164,0.0854,1.4442
+Choose Your Own Adventure,Investigation,211,0.0853,1.4432
+Rogue-lite,Shoot 'Em Up,387,0.0853,1.4426
+Dark Fantasy,Platformer,270,0.0852,1.4411
+2D Platformer,Co-op,188,0.0851,1.4398
+Automation,Idler,188,0.0851,1.4398
+Board Game,Turn-Based Combat,188,0.0851,1.4398
+Exploration,Immersive Sim,976,0.085,1.4387
+JRPG,Turn-Based Strategy,294,0.085,1.4386
+Interactive Fiction,Thriller,247,0.085,1.4383
+Action RPG,Choices Matter,247,0.085,1.4383
+2.5D,Retro,247,0.085,1.4383
+Rogue-lite,Tower Defense,306,0.085,1.4375
+Physics,e-sports,153,0.085,1.4375
+First-Person,Lovecraftian,165,0.0848,1.4354
+First-Person,Visual Novel,401,0.0848,1.4344
+Detective,Noir,177,0.0847,1.4337
+Exploration,Turn-Based Combat,484,0.0847,1.4331
+Dystopian,Sci-fi,366,0.0847,1.4329
+First-Person,Multiple Endings,980,0.0847,1.4328
+Combat,Isometric,260,0.0846,1.4315
+Local Multiplayer,Pixel Graphics,390,0.0846,1.4315
+Exploration,Historical,331,0.0846,1.4311
+Drama,Relaxing,272,0.0846,1.4305
+2.5D,Action Roguelike,154,0.0844,1.4281
+Choices Matter,Tactical RPG,154,0.0844,1.4281
+Anime,Arcade,462,0.0844,1.4281
+1980s,Horror,261,0.0843,1.426
+Creature Collector,Point & Click,178,0.0843,1.4256
+Multiple Endings,Walking Simulator,356,0.0843,1.4256
+Action-Adventure,Hack and Slash,819,0.0842,1.4253
+Tactical,Turn-Based Combat,546,0.0842,1.4253
+Party-Based RPG,Strategy RPG,190,0.0842,1.4246
+1990's,Point & Click,190,0.0842,1.4246
+Exploration,Party-Based RPG,297,0.0842,1.424
+Life Sim,Nature,214,0.0841,1.423
+Action-Adventure,Open World,1082,0.0841,1.4228
+Exploration,Space Sim,226,0.0841,1.4223
+Fantasy,Open World,726,0.084,1.4215
+Action RPG,Third Person,786,0.084,1.4206
+PvP,Team-Based,429,0.0839,1.4197
+Comedy,Interactive Fiction,310,0.0839,1.4189
+Dark Fantasy,JRPG,167,0.0838,1.4182
+Action RPG,Shoot 'Em Up,179,0.0838,1.4177
+Character Customization,Local Multiplayer,215,0.0837,1.4164
+Perma Death,Rogue-lite,526,0.0837,1.4152
+Gun Customization,Shooter,299,0.0836,1.4145
+Puzzle,Text-Based,359,0.0836,1.4137
+2.5D,Pixel Graphics,383,0.0836,1.4135
+Building,Fantasy,443,0.0835,1.413
+Rogue-like,Sci-fi,539,0.0835,1.4124
+Female Protagonist,Mystery,707,0.0835,1.4118
+First-Person,Nonlinear,336,0.0833,1.4098
+Sci-fi,Science,228,0.0833,1.4098
+Co-op,Team-Based,372,0.0833,1.4098
+Historical,Turn-Based Combat,168,0.0833,1.4098
+City Builder,Pixel Graphics,228,0.0833,1.4098
+Choices Matter,Dungeon Crawler,156,0.0833,1.4098
+FPS,Tactical,288,0.0833,1.4098
+Automobile Sim,Immersive Sim,204,0.0833,1.4098
+Multiple Endings,Puzzle,912,0.0833,1.4098
+Management,Puzzle,336,0.0833,1.4098
+Relaxing,Walking Simulator,384,0.0833,1.4098
+1990's,Exploration,565,0.0832,1.4073
+Comedy,Romance,373,0.0831,1.406
+Fantasy,Loot,361,0.0831,1.4059
+Pixel Graphics,Post-apocalyptic,361,0.0831,1.4059
+Relaxing,Romance,301,0.0831,1.4051
+Character Customization,Comedy,277,0.083,1.4047
+Anime,Conversation,265,0.083,1.4045
+Horror,Physics,253,0.083,1.4042
+Conversation,Story Rich,747,0.083,1.4041
+Physics,Procedural Generation,229,0.083,1.4037
+Fantasy,LGBTQ+,229,0.083,1.4037
+Action-Adventure,Mythology,217,0.0829,1.4033
+Exploration,Surreal,856,0.0829,1.4032
+Detective,Pixel Graphics,205,0.0829,1.4029
+Resource Management,Space,193,0.0829,1.4025
+1990's,Walking Simulator,181,0.0829,1.402
+Anime,Survival,169,0.0828,1.4015
+Mystery,Philosophical,157,0.0828,1.4008
+Character Customization,Local Co-Op,157,0.0828,1.4008
+PvE,Stealth,157,0.0828,1.4008
+Logic,Resource Management,157,0.0828,1.4008
+Action Roguelike,Arena Shooter,302,0.0828,1.4005
+Card Game,Turn-Based Tactics,435,0.0828,1.4001
+Exploration,Space,630,0.0825,1.3964
+Character Customization,Combat,691,0.0825,1.3955
+Exploration,Point & Click,885,0.0825,1.3955
+FPS,Horror,982,0.0825,1.3955
+Shooter,Surreal,194,0.0825,1.3953
+Comedy,Shooter,388,0.0825,1.3953
+Rogue-like,Tactical RPG,194,0.0825,1.3953
+Sandbox,Top-Down,364,0.0824,1.3943
+Supernatural,Visual Novel,182,0.0824,1.3943
+Physics,VR,449,0.0824,1.3941
+Exploration,Rogue-like,449,0.0824,1.3941
+Dark Fantasy,Horror,522,0.0824,1.3936
+Co-op,Local Multiplayer,777,0.0824,1.3935
+PvE,Wargame,170,0.0824,1.3932
+Multiple Endings,Surreal,328,0.0823,1.3926
+Open World,Post-apocalyptic,304,0.0822,1.3913
+Medieval,Rogue-lite,365,0.0822,1.3905
+1990's,Female Protagonist,219,0.0822,1.3905
+Multiple Endings,Pixel Graphics,864,0.0822,1.3902
+Arcade,Rogue-lite,694,0.0821,1.3895
+Choices Matter,Post-apocalyptic,207,0.0821,1.3894
+Card Game,Magic,207,0.0821,1.3894
+1990's,FPS,207,0.0821,1.3894
+JRPG,Pixel Graphics,731,0.0821,1.3886
+Horror,Side Scroller,195,0.0821,1.3881
+Pixel Graphics,Point & Click,585,0.0821,1.3881
+RTS,Tactical,390,0.0821,1.3881
+Comic Book,Story Rich,317,0.082,1.3876
+Bullet Hell,Rogue-like,878,0.082,1.3873
+Horror,Stealth,781,0.0819,1.3863
+Tactical,Wargame,354,0.0819,1.3859
+Historical,Puzzle,281,0.0819,1.3847
+3D Platformer,Exploration,880,0.0818,1.3842
+Point & Click,Psychological,159,0.0818,1.3832
+Exploration,Romance,208,0.0817,1.3827
+PvE,Sandbox,257,0.0817,1.3824
+Retro,Third Person,306,0.0817,1.3822
+Female Protagonist,Puzzle,1029,0.0816,1.381
+Medieval,Multiple Endings,196,0.0816,1.381
+Exploration,Nonlinear,539,0.0816,1.381
+Story Rich,Supernatural,527,0.0816,1.3804
+First-Person,Surreal,809,0.0816,1.3802
+Immersive Sim,Interactive Fiction,331,0.0816,1.38
+Tactical RPG,Turn-Based Tactics,540,0.0815,1.3785
+Exploration,Parkour,221,0.0814,1.3779
+Anime,Dungeon Crawler,209,0.0813,1.3761
+Choices Matter,Medieval,332,0.0813,1.3758
+2D Platformer,Metroidvania,455,0.0813,1.3757
+FPS,First-Person,2535,0.0813,1.3748
+Combat,FPS,923,0.0813,1.3747
+Turn-Based Combat,War,197,0.0812,1.374
+Base-Building,Tactical,234,0.0812,1.3737
+Management,Turn-Based Tactics,234,0.0812,1.3737
+Exploration,Fantasy,1946,0.0812,1.3736
+Stealth,Survival Horror,505,0.0812,1.3735
+Horror,Multiple Endings,1158,0.0812,1.3733
+Online Co-Op,Survival Horror,308,0.0812,1.3732
+First-Person,War,345,0.0812,1.373
+Action-Adventure,Third Person,1689,0.0811,1.3722
+Clicker,Resource Management,222,0.0811,1.3717
+Comedy,Visual Novel,629,0.0811,1.3717
+Lore-Rich,Multiple Endings,370,0.0811,1.3717
+Multiple Endings,Survival,259,0.0811,1.3717
+Hack and Slash,Swordplay,210,0.081,1.3695
+Action-Adventure,Rogue-lite,420,0.081,1.3695
+First-Person,Relaxing,939,0.0809,1.3693
+Interactive Fiction,Psychological Horror,482,0.0809,1.3689
+First-Person,Tactical,371,0.0809,1.368
+Conversation,Point & Click,235,0.0809,1.3678
+Interactive Fiction,Walking Simulator,260,0.0808,1.3664
+Narration,Thriller,161,0.0807,1.366
+Immersive Sim,Mystery,347,0.0807,1.3651
+Strategy RPG,Turn-Based Strategy,558,0.0806,1.3643
+First-Person,Inventory Management,310,0.0806,1.3643
+Interactive Fiction,Point & Click,496,0.0806,1.3643
+Action-Adventure,Building,273,0.0806,1.3633
+Mystery,Retro,472,0.0805,1.362
+Nonlinear,Retro,174,0.0805,1.3612
+Action-Adventure,Military,199,0.0804,1.3602
+Action RPG,Exploration,958,0.0804,1.3598
+Action RPG,Top-Down Shooter,224,0.0804,1.3595
+Action-Adventure,Drama,436,0.0803,1.3581
+Base-Building,PvP,162,0.0802,1.3576
+Comedy,Walking Simulator,162,0.0802,1.3576
+First-Person,Shooter,2032,0.0802,1.3571
+Fantasy,Rogue-lite,1122,0.0802,1.357
+Post-apocalyptic,Third Person,312,0.0801,1.3556
+Creature Collector,Fantasy,225,0.08,1.3534
+FPS,Supernatural,150,0.08,1.3534
+Crime,Thriller,150,0.08,1.3534
+Exploration,Stealth,625,0.08,1.3534
+Anime,Shoot 'Em Up,150,0.08,1.3534
+Beat 'em up,Retro,150,0.08,1.3534
+Resource Management,Tactical,275,0.08,1.3534
+Combat,Inventory Management,225,0.08,1.3534
+Historical,World War II,150,0.08,1.3534
+Fantasy,Rogue-like,1226,0.0799,1.3523
+Open World,Shooter,476,0.0798,1.3506
+Female Protagonist,Thriller,213,0.0798,1.3502
+Open World,Platformer,276,0.0797,1.3485
+Pixel Graphics,Souls-like,251,0.0797,1.348
+Rogue-lite,Twin Stick Shooter,251,0.0797,1.348
+Nonlinear,Story Rich,314,0.0796,1.3469
+Arena Shooter,Rogue-like,239,0.0795,1.3449
+Psychological Horror,Stealth,478,0.0795,1.3449
+Class-Based,Rogue-like,151,0.0795,1.3445
+Detective,Supernatural,151,0.0795,1.3445
+2D Platformer,Story Rich,881,0.0795,1.3442
+Perma Death,Rogue-like,617,0.0794,1.3435
+Procedural Generation,Sci-fi,466,0.0794,1.3432
+Rogue-lite,Top-Down Shooter,504,0.0794,1.3427
+Choices Matter,Space,189,0.0794,1.3427
+Comic Book,Exploration,189,0.0794,1.3427
+1990's,First-Person,567,0.0794,1.3427
+Drama,Mystery,756,0.0794,1.3427
+Magic,Rogue-like,542,0.0793,1.3422
+Sci-fi,Turn-Based Combat,227,0.0793,1.3415
+Base-Building,Time Management,164,0.0793,1.341
+Class-Based,Pixel Graphics,164,0.0793,1.341
+Female Protagonist,Turn-Based Combat,341,0.0792,1.3395
+Surreal,Third Person,278,0.0791,1.3388
+Mystery,Surreal,556,0.0791,1.3388
+Investigation,Story Rich,911,0.079,1.3371
+Choices Matter,Turn-Based Tactics,329,0.079,1.337
+Fantasy,Resource Management,367,0.079,1.3368
+Drama,Thriller,304,0.0789,1.3356
+Military,PvP,266,0.0789,1.3356
+Anime,Text-Based,507,0.0789,1.3347
+Building,Puzzle,431,0.0789,1.3346
+War,Wargame,596,0.0789,1.3341
+Psychological Horror,Puzzle,1471,0.0789,1.3341
+Choose Your Own Adventure,Conversation,279,0.0789,1.334
+Futuristic,Post-apocalyptic,241,0.0788,1.3338
+2D Platformer,Multiple Endings,406,0.0788,1.3334
+Driving,PvP,203,0.0788,1.3334
+Medieval,War,203,0.0788,1.3334
+Comedy,Retro,457,0.0788,1.3327
+Dark Fantasy,Shooter,216,0.0787,1.3315
+Interactive Fiction,Investigation,394,0.0787,1.3311
+City Builder,Puzzle,178,0.0787,1.3306
+Choose Your Own Adventure,Exploration,674,0.0786,1.3303
+Strategy RPG,Turn-Based Combat,471,0.0786,1.329
+Action-Adventure,Local Multiplayer,191,0.0785,1.3286
+Post-apocalyptic,Puzzle,191,0.0785,1.3286
+Action RPG,Fantasy,1248,0.0785,1.3285
+Economy,Time Management,293,0.0785,1.328
+Story Rich,Thriller,790,0.0785,1.3277
+Comedy,Puzzle,676,0.0784,1.3264
+Mystery,Text-Based,319,0.0784,1.3258
+Choices Matter,Conversation,434,0.0783,1.3253
+Choose Your Own Adventure,Horror,396,0.0783,1.3244
+Exploration,Pixel Graphics,1980,0.0783,1.3244
+Demons,FPS,230,0.0783,1.324
+Cats,Puzzle,409,0.0782,1.3236
+Fantasy,Management,409,0.0782,1.3236
+Narration,Point & Click,294,0.0782,1.3235
+Open World,PvP,294,0.0782,1.3235
+PvE,War,294,0.0782,1.3235
+Deckbuilding,PvE,179,0.0782,1.3232
+Dark Humor,Retro,179,0.0782,1.3232
+1990's,Comedy,256,0.0781,1.3217
+Action Roguelike,Loot,192,0.0781,1.3217
+Medieval,Rogue-like,397,0.0781,1.321
+Dystopian,Exploration,269,0.0781,1.3207
+Horror,Psychological Horror,3178,0.078,1.3202
+Relaxing,Time Management,372,0.078,1.3189
+Horror,Resource Management,154,0.0779,1.3183
+Retro,Survival Horror,231,0.0779,1.3183
+Nonlinear,Third Person,154,0.0779,1.3183
+Base-Building,Top-Down,411,0.0779,1.3172
+Character Customization,PvE,591,0.0778,1.3168
+Drama,Horror,514,0.0778,1.3166
+Management,Time Management,604,0.0778,1.3164
+Crafting,Third Person,347,0.0778,1.3164
+Drama,Exploration,784,0.0778,1.3163
+Arcade,Rogue-like,720,0.0778,1.3158
+Choose Your Own Adventure,Puzzle,360,0.0778,1.3158
+JRPG,Medieval,193,0.0777,1.3148
+Story Rich,VR,206,0.0777,1.314
+Exploration,Flight,206,0.0777,1.314
+Female Protagonist,Retro,528,0.0777,1.3137
+Puzzle,Shooter,335,0.0776,1.313
+Rogue-like,Shoot 'Em Up,374,0.0775,1.3118
+CRPG,Turn-Based Combat,258,0.0775,1.3114
+Isometric,Point & Click,155,0.0774,1.3098
+Choose Your Own Adventure,Mystery,465,0.0774,1.3098
+Choices Matter,Narration,310,0.0774,1.3098
+Third-Person Shooter,War,168,0.0774,1.3091
+Dark Fantasy,Visual Novel,181,0.0773,1.3086
+PvE,Team-Based,207,0.0773,1.3076
+Collectathon,Exploration,634,0.0773,1.3075
+Action-Adventure,Stealth,634,0.0773,1.3075
+Choose Your Own Adventure,Third Person,220,0.0773,1.3073
+Interactive Fiction,Lore-Rich,220,0.0773,1.3073
+Rogue-like,Twin Stick Shooter,233,0.0773,1.3069
+Philosophical,Story Rich,337,0.0772,1.3052
+Rogue-lite,Sci-fi,545,0.0771,1.3037
+Fantasy,PvP,481,0.0769,1.3014
+Card Game,PvP,208,0.0769,1.3014
+Dystopian,Pixel Graphics,260,0.0769,1.3014
+Fantasy,Local Multiplayer,208,0.0769,1.3014
+Dark Fantasy,First-Person,377,0.0769,1.3014
+Tower Defense,War,156,0.0769,1.3014
+Mystery,Pixel Graphics,728,0.0769,1.3014
+1990's,Mystery,286,0.0769,1.3014
+Beat 'em up,Side Scroller,208,0.0769,1.3014
+Online Co-Op,Third-Person Shooter,156,0.0769,1.3014
+Rogue-like,Shooter,651,0.0768,1.2994
+Action-Adventure,Third-Person Shooter,495,0.0768,1.2987
+Thriller,Walking Simulator,430,0.0767,1.2983
+Immersive Sim,Third Person,339,0.0767,1.2975
+Combat,Local Co-Op,287,0.0767,1.2968
+Exploration,PvP,287,0.0767,1.2968
+Shooter,Team-Based,261,0.0766,1.2964
+Fantasy,Turn-Based Combat,1188,0.0766,1.2959
+Turn-Based Combat,Turn-Based Tactics,1123,0.0766,1.2956
+Surreal,Survival Horror,222,0.0766,1.2955
+Military,Turn-Based Strategy,222,0.0766,1.2955
+Local Multiplayer,Split Screen,196,0.0765,1.2947
+Exploration,Narration,588,0.0765,1.2947
+Horror,Perma Death,183,0.0765,1.2942
+Magic,Turn-Based Strategy,366,0.0765,1.2942
+Strategy RPG,Turn-Based Tactics,536,0.0765,1.2941
+Agriculture,Nature,170,0.0765,1.2937
+Investigation,Retro,157,0.0764,1.2931
+3D Platformer,Psychological Horror,288,0.0764,1.2923
+Choices Matter,Pixel Graphics,851,0.0764,1.2922
+Drama,Narration,275,0.0764,1.2919
+Action RPG,Shooter,406,0.0764,1.2917
+Multiple Endings,Survival Horror,380,0.0763,1.2911
+Retro,Turn-Based Combat,367,0.0763,1.2907
+Combat,Swordplay,236,0.0763,1.2903
+Horror,Narration,354,0.0763,1.2903
+Card Game,Fantasy,472,0.0763,1.2903
+Action Roguelike,Exploration,236,0.0763,1.2903
+Action-Adventure,Base-Building,210,0.0762,1.289
+3D Platformer,Female Protagonist,315,0.0762,1.289
+2.5D,Action-Adventure,315,0.0762,1.289
+Comedy,Sci-fi,289,0.0761,1.2879
+Exploration,Text-Based,250,0.076,1.2857
+Horror,Post-apocalyptic,408,0.076,1.2854
+Mystery,Psychological Horror,1527,0.076,1.2852
+Strategy RPG,Tactical,316,0.0759,1.2849
+First-Person,Sci-fi,1172,0.0759,1.2847
+Medieval,PvP,224,0.0759,1.2839
+Idler,Management,290,0.0759,1.2834
+Futuristic,Story Rich,435,0.0759,1.2834
+Dungeon Crawler,First-Person,356,0.0758,1.2831
+Horror,Immersive Sim,515,0.0757,1.2811
+Mystery,Open World,251,0.0757,1.2806
+1990's,Third Person,185,0.0757,1.2803
+Choose Your Own Adventure,Sandbox,185,0.0757,1.2803
+Action RPG,Puzzle,185,0.0757,1.2803
+Retro,Walking Simulator,185,0.0757,1.2803
+Choices Matter,Combat,357,0.0756,1.2795
+Exploration,Mining,172,0.0756,1.2787
+Procedural Generation,Shoot 'Em Up,172,0.0756,1.2787
+Combat,First-Person,1178,0.0756,1.2782
+2.5D,Fantasy,331,0.0755,1.2778
+Fantasy,Nonlinear,212,0.0755,1.2768
+2.5D,Combat,265,0.0755,1.2768
+Bullet Hell,Procedural Generation,318,0.0755,1.2768
+Choices Matter,Puzzle,822,0.0754,1.276
+Combat,Exploration,1115,0.0753,1.2745
+Fantasy,Tactical RPG,478,0.0753,1.2741
+Choose Your Own Adventure,Lore-Rich,186,0.0753,1.2734
+Action Roguelike,Character Customization,279,0.0753,1.2734
+Rogue-like,Survival,625,0.0752,1.2722
+Puzzle,Surreal,758,0.0752,1.2722
+Creature Collector,Hidden Object,213,0.0751,1.2708
+Historical,Pixel Graphics,213,0.0751,1.2708
+Fantasy,Turn-Based Strategy,852,0.0751,1.2708
+Conversation,Multiple Endings,426,0.0751,1.2708
+Action-Adventure,Swordplay,213,0.0751,1.2708
+Exploration,Retro,1066,0.075,1.2696
+Hex Grid,Turn-Based Strategy,160,0.075,1.2688
+Sci-fi,Walking Simulator,200,0.075,1.2688
+Stealth,Walking Simulator,160,0.075,1.2688
+Exploration,War,160,0.075,1.2688
+Management,Point & Click,200,0.075,1.2688
+Shooter,Survival Horror,467,0.0749,1.2679
+Dungeon Crawler,Hack and Slash,387,0.0749,1.2677
+Military,Wargame,494,0.0749,1.2671
+PvE,Rogue-lite,641,0.0749,1.2668
+Comedy,Local Multiplayer,187,0.0749,1.2666
+Puzzle,Stealth,441,0.0748,1.2659
+Fantasy,Narration,254,0.0748,1.2655
+Building,Real Time Tactics,214,0.0748,1.2649
+Physics,Psychological Horror,281,0.0747,1.2643
+2D Platformer,Souls-like,174,0.0747,1.264
+Combat,Stealth,241,0.0747,1.2636
+Surreal,Thriller,241,0.0747,1.2636
+Procedural Generation,Relaxing,402,0.0746,1.2625
+Noir,Puzzle,201,0.0746,1.2625
+Comedy,Immersive Sim,201,0.0746,1.2625
+Action Roguelike,Bullet Hell,1059,0.0746,1.262
+Conversation,Interactive Fiction,389,0.0746,1.2612
+Nonlinear,Psychological Horror,161,0.0745,1.2609
+Building,Third Person,322,0.0745,1.2609
+CRPG,Strategy RPG,161,0.0745,1.2609
+Retro,Rogue-lite,470,0.0745,1.2598
+FPS,Fantasy,282,0.0745,1.2598
+Local Co-Op,Physics,188,0.0745,1.2598
+Base-Building,Tower Defense,376,0.0745,1.2598
+Co-op,Retro,282,0.0745,1.2598
+Psychological Horror,Survival Horror,1317,0.0744,1.2589
+Psychological,Story Rich,686,0.0743,1.2577
+Dungeon Crawler,Story Rich,323,0.0743,1.257
+Mystery,Physics,175,0.0743,1.2567
+Fantasy,Female Protagonist,1225,0.0743,1.2567
+Conversation,Pixel Graphics,256,0.0742,1.2556
+Dark Fantasy,Pixel Graphics,674,0.0742,1.255
+Action-Adventure,Rogue-like,445,0.0742,1.2546
+Comedy,Text-Based,243,0.0741,1.2532
+Female Protagonist,Score Attack,162,0.0741,1.2532
+Drama,Investigation,270,0.0741,1.2532
+Narration,Puzzle,527,0.074,1.252
+Cats,Relaxing,419,0.074,1.2517
+Investigation,Visual Novel,311,0.074,1.2511
+Choices Matter,Fantasy,852,0.0739,1.251
+Conversation,Drama,257,0.0739,1.2507
+Female Protagonist,Shoot 'Em Up,203,0.0739,1.2501
+Relaxing,Visual Novel,420,0.0738,1.2487
+Beat 'em up,Pixel Graphics,244,0.0738,1.248
+Arena Shooter,FPS,407,0.0737,1.247
+First-Person,Psychedelic,407,0.0737,1.247
+Driving,Physics,407,0.0737,1.247
+FPS,War,285,0.0737,1.2466
+Immersive Sim,Logic,190,0.0737,1.2466
+Mystery,Walking Simulator,760,0.0737,1.2466
+Puzzle,Rogue-like,258,0.0736,1.2459
+4 Player Local,Physics,163,0.0736,1.2455
+Nonlinear,Relaxing,231,0.0736,1.245
+Retro,Surreal,299,0.0736,1.2448
+Exploration,Survival,1468,0.0736,1.2446
+Post-apocalyptic,Sci-fi,503,0.0736,1.2444
+Real Time Tactics,Wargame,272,0.0735,1.2439
+Hack and Slash,Side Scroller,245,0.0735,1.2429
+Action-Adventure,Surreal,422,0.0735,1.2428
+Exploration,Psychological Horror,1879,0.0734,1.2425
+Physics,Surreal,218,0.0734,1.2417
+Isometric,Pixel Graphics,259,0.0734,1.2411
+Narration,Story Rich,927,0.0734,1.241
+First-Person,Medieval,300,0.0733,1.2406
+Pixel Graphics,Tactical RPG,300,0.0733,1.2406
+2.5D,PvE,150,0.0733,1.2406
+Isometric,Sci-fi,191,0.0733,1.24
+Arcade,Dark Humor,191,0.0733,1.24
+Open World,Survival Horror,232,0.0733,1.2397
+FPS,Military,355,0.0732,1.239
+Interactive Fiction,Sci-fi,287,0.0732,1.2379
+Local Co-Op,Sci-fi,164,0.0732,1.2379
+Isometric,Top-Down,410,0.0732,1.2379
+Exploration,FPS,711,0.0731,1.2373
+Action Roguelike,Arcade,794,0.073,1.2358
+First-Person,Military,397,0.073,1.2358
+Character Customization,Nature,178,0.073,1.2356
+Action-Adventure,Dark Fantasy,644,0.073,1.2347
+Action RPG,Pixel Graphics,795,0.073,1.2342
+Exploration,Strategy RPG,288,0.0729,1.2336
+PvE,Souls-like,151,0.0728,1.2324
+Relaxing,Surreal,302,0.0728,1.2324
+Magic,Romance,151,0.0728,1.2324
+Grand Strategy,Wargame,206,0.0728,1.2319
+Demons,Shooter,261,0.0728,1.2316
+Nonlinear,Open World,261,0.0728,1.2316
+Detective,Thriller,275,0.0727,1.2304
+Exploration,Horror,2654,0.0727,1.2303
+Multiple Endings,Sci-fi,468,0.0726,1.2291
+FPS,PvP,413,0.0726,1.2289
+Arcade,Open World,248,0.0726,1.2279
+Hack and Slash,Top-Down,441,0.0726,1.2276
+First-Person,Psychological Horror,2318,0.0725,1.2261
+Choose Your Own Adventure,Survival,207,0.0725,1.2259
+Rogue-like,Top-Down,1119,0.0724,1.2246
+2.5D,Isometric,152,0.0724,1.2243
+Clicker,Economy,152,0.0724,1.2243
+Exploration,Top-Down Shooter,152,0.0724,1.2243
+1990's,2.5D,152,0.0724,1.2243
+Bullet Hell,Hack and Slash,235,0.0723,1.2238
+2.5D,Platformer,318,0.0723,1.2236
+Magic,Rogue-lite,512,0.0723,1.2226
+Hack and Slash,Loot,180,0.0722,1.2218
+Cyberpunk,Exploration,194,0.0722,1.2209
+FPS,Space,194,0.0722,1.2209
+Procedural Generation,Top-Down Shooter,208,0.0721,1.22
+Base-Building,Third Person,222,0.0721,1.2193
+2D Platformer,Local Multiplayer,236,0.072,1.2186
+Action Roguelike,Pixel Graphics,1069,0.072,1.2186
+Building,Logic,264,0.072,1.2176
+Nature,Third Person,417,0.0719,1.2171
+Physics,PvP,556,0.0719,1.2171
+Third Person,War,278,0.0719,1.2171
+Open World,PvE,487,0.0719,1.2158
+PvE,Survival Horror,334,0.0719,1.2156
+Anime,Magic,515,0.0718,1.2154
+Psychological Horror,Survival,543,0.0718,1.2151
+Rogue-like,Zombies,181,0.0718,1.2151
+Drama,Text-Based,446,0.0717,1.2138
+PvP,e-sports,237,0.0717,1.2135
+Action-Adventure,Narration,307,0.0717,1.2123
+Local Multiplayer,Physics,307,0.0717,1.2123
+Cyberpunk,Pixel Graphics,321,0.0717,1.2122
+PvP,Retro,349,0.0716,1.2119
+Action-Adventure,Choices Matter,517,0.0716,1.2107
+Precision Platformer,Story Rich,154,0.0714,1.2084
+Isometric,PvE,182,0.0714,1.2084
+Clicker,Drama,154,0.0714,1.2084
+Artificial Intelligence,Story Rich,154,0.0714,1.2084
+Perma Death,Sci-fi,210,0.0714,1.2084
+1980s,First-Person,280,0.0714,1.2084
+Conspiracy,Exploration,154,0.0714,1.2084
+Isometric,Medieval,154,0.0714,1.2084
+Aliens,Horror,182,0.0714,1.2084
+Horror,Puzzle,1936,0.0713,1.2059
+Fantasy,Hack and Slash,884,0.0713,1.2057
+Action RPG,Dungeon Crawler,520,0.0712,1.2038
+Drama,First-Person,506,0.0711,1.2036
+Combat,Platformer,731,0.0711,1.2034
+Rogue-like,Top-Down Shooter,478,0.0711,1.2033
+Action Roguelike,Shoot 'Em Up,450,0.0711,1.203
+Sci-fi,Survival,647,0.0711,1.2028
+Choices Matter,Shooter,211,0.0711,1.2027
+Fantasy,Third Person,1055,0.0711,1.2027
+First-Person,Perma Death,211,0.0711,1.2027
+FPS,Platformer,155,0.071,1.2006
+Interactive Fiction,Relaxing,310,0.071,1.2006
+Board Game,Card Game,310,0.071,1.2006
+Action RPG,Turn-Based Combat,155,0.071,1.2006
+Tactical,Turn-Based Tactics,818,0.0709,1.1995
+Choices Matter,PvE,268,0.0709,1.1994
+Anime,Turn-Based Tactics,381,0.0709,1.1989
+Action-Adventure,Psychological Horror,1073,0.0708,1.1983
+Procedural Generation,Puzzle,353,0.0708,1.1981
+Action Roguelike,Choices Matter,226,0.0708,1.1977
+Psychedelic,Psychological Horror,339,0.0708,1.1977
+Stealth,Thriller,226,0.0708,1.1977
+Pixel Graphics,Psychological,212,0.0708,1.197
+Inventory Management,Survival,184,0.0707,1.1953
+Action Roguelike,Top-Down Shooter,552,0.0707,1.1953
+Investigation,Point & Click,538,0.0706,1.1949
+Nature,Open World,425,0.0706,1.1942
+Puzzle,Rogue-lite,241,0.0705,1.1934
+3D Platformer,Collectathon,241,0.0705,1.1934
+Military,Pixel Graphics,156,0.0705,1.1929
+Pixel Graphics,Stealth,156,0.0705,1.1929
+First-Person,Third Person,766,0.0705,1.1926
+Supernatural,Survival Horror,383,0.0705,1.1926
+Sci-fi,Turn-Based Tactics,227,0.0705,1.1924
+Open World,Third-Person Shooter,227,0.0705,1.1924
+RTS,Wargame,298,0.0705,1.1922
+Open World,Retro,213,0.0704,1.1914
+Multiple Endings,Narration,341,0.0704,1.1907
+Character Customization,Magic,341,0.0704,1.1907
+Action-Adventure,Multiple Endings,682,0.0704,1.1907
+Magic,Retro,398,0.0704,1.1902
+Management,Tactical,384,0.0703,1.1895
+Cyberpunk,Robots,185,0.0703,1.1888
+Horror,PvE,555,0.0703,1.1888
+3D Platformer,Surreal,242,0.0702,1.1884
+Arena Shooter,Score Attack,171,0.0702,1.1872
+2D Platformer,JRPG,171,0.0702,1.1872
+Character Customization,Medieval,285,0.0702,1.1872
+Horror,Noir,171,0.0702,1.1872
+Dark Fantasy,Top-Down,385,0.0701,1.1864
+Dark Fantasy,Psychological Horror,257,0.07,1.1849
+Aliens,Exploration,300,0.07,1.1842
+Futuristic,Multiple Endings,200,0.07,1.1842
+Crafting,Inventory Management,243,0.07,1.1835
+Rogue-lite,Space,286,0.0699,1.1831
+Conversation,Mystery,286,0.0699,1.1831
+Turn-Based Strategy,War,286,0.0699,1.1831
+Combat,Turn-Based Tactics,286,0.0699,1.1831
+Aliens,First-Person,272,0.0699,1.1817
+Exploration,Mystery,2119,0.0698,1.1816
+Psychological Horror,PvE,258,0.0698,1.1803
+Action RPG,PvP,172,0.0698,1.1803
+Choices Matter,Nonlinear,258,0.0698,1.1803
+RTS,Sci-fi,201,0.0697,1.1783
+Military,Turn-Based Tactics,201,0.0697,1.1783
+Isometric,Puzzle,402,0.0697,1.1783
+Historical,Turn-Based Strategy,273,0.0696,1.1774
+Survival,War,230,0.0696,1.1769
+Detective,Puzzle,892,0.0695,1.1759
+Choose Your Own Adventure,Life Sim,216,0.0694,1.1748
+Fantasy,RTS,216,0.0694,1.1748
+Conversation,Text-Based,245,0.0694,1.1739
+Action-Adventure,Survival Horror,1024,0.0693,1.173
+Pixel Graphics,Turn-Based Combat,851,0.0693,1.1729
+Combat,Hack and Slash,851,0.0693,1.1729
+Exploration,Puzzle,2958,0.0693,1.1725
+Local Multiplayer,Retro,361,0.0693,1.1716
+Local Co-Op,Local Multiplayer,852,0.0692,1.1715
+Medieval,Story Rich,491,0.0692,1.1715
+Mystery,Third Person,390,0.0692,1.1712
+Procedural Generation,Top-Down,679,0.0692,1.171
+Action Roguelike,Perma Death,448,0.0692,1.1706
+Combat,Gun Customization,188,0.0691,1.1698
+Conversation,Investigation,188,0.0691,1.1698
+Life Sim,Third Person,188,0.0691,1.1698
+Comedy,Pixel Graphics,796,0.0691,1.1689
+Action Roguelike,Twin Stick Shooter,275,0.0691,1.1689
+Base-Building,PvE,304,0.0691,1.1687
+Tactical,Tower Defense,362,0.0691,1.1683
+Post-apocalyptic,Rogue-like,203,0.069,1.1667
+Multiple Endings,Turn-Based Combat,261,0.069,1.1667
+Exploration,Nature,914,0.0689,1.1661
+Rogue-like,Space,305,0.0689,1.1648
+Shooter,Wargame,247,0.0688,1.1644
+Story Rich,Text-Based,901,0.0688,1.1641
+First-Person,Interactive Fiction,596,0.0688,1.1638
+PvE,RTS,189,0.0688,1.1637
+Military,PvE,291,0.0687,1.1627
+Hack and Slash,Pixel Graphics,553,0.0687,1.1625
+Action RPG,Action-Adventure,1325,0.0687,1.1619
+Action-Adventure,Exploration,3176,0.0686,1.1612
+1990's,Retro,1122,0.0686,1.161
+Action-Adventure,Detective,204,0.0686,1.161
+FPS,Third Person,277,0.0686,1.1604
+Rogue-like,Strategy RPG,277,0.0686,1.1604
+Rogue-lite,Top-Down,1065,0.0685,1.1596
+Exploration,Interactive Fiction,803,0.0685,1.1587
+Exploration,First-Person,3450,0.0684,1.1573
+Puzzle,VR,307,0.0684,1.1572
+Isometric,Relaxing,351,0.0684,1.1568
+Point & Click,Sci-fi,234,0.0684,1.1568
+Exploration,Shooter,790,0.0684,1.1564
+Interactive Fiction,Psychological,278,0.0683,1.1562
+Action-Adventure,Horror,1815,0.0683,1.1558
+Dark Fantasy,Fantasy,1070,0.0682,1.1542
+Dungeon Crawler,Horror,264,0.0682,1.1535
+Survival,Survival Horror,880,0.0682,1.1535
+Magic,Tactical,308,0.0682,1.1535
+Collectathon,Nature,176,0.0682,1.1535
+PvP,Wargame,220,0.0682,1.1535
+Action Roguelike,Shooter,763,0.0682,1.153
+Horror,Interactive Fiction,587,0.0681,1.1528
+Mystery,Supernatural,646,0.0681,1.1523
+Action RPG,Horror,235,0.0681,1.1518
+Action-Adventure,Comic Book,191,0.0681,1.1515
+Psychedelic,Walking Simulator,191,0.0681,1.1515
+FPS,Survival Horror,530,0.0679,1.1491
+Exploration,Turn-Based Strategy,324,0.0679,1.1487
+Hack and Slash,Horror,162,0.0679,1.1487
+Dragons,Fantasy,310,0.0677,1.146
+Dungeon Crawler,Female Protagonist,192,0.0677,1.1455
+First-Person,Hack and Slash,192,0.0677,1.1455
+Automobile Sim,Driving,532,0.0677,1.1448
+Dungeon Crawler,Turn-Based Combat,385,0.0675,1.1425
+Exploration,Psychedelic,400,0.0675,1.1419
+Driving,Retro,163,0.0675,1.1417
+Fantasy,Tactical,652,0.0675,1.1417
+Action RPG,Combat,980,0.0673,1.1394
+Life Sim,Survival,208,0.0673,1.1387
+Action-Adventure,Dystopian,238,0.0672,1.1373
+Fantasy,Mythology,372,0.0672,1.1369
+Post-apocalyptic,Survival Horror,268,0.0672,1.1363
+Horror,Mystery,1966,0.0671,1.1359
+2D Platformer,Anime,626,0.0671,1.1351
+Aliens,FPS,164,0.0671,1.1347
+Collectathon,Point & Click,164,0.0671,1.1347
+Horror,Survival,1059,0.067,1.1342
+3D Platformer,Horror,358,0.067,1.1341
+Dungeon Crawler,Open World,194,0.067,1.1337
+Action-Adventure,Platformer,1582,0.067,1.1335
+Mystery,Thriller,911,0.067,1.1328
+Dungeon Crawler,Turn-Based Tactics,269,0.0669,1.132
+Detective,Horror,449,0.0668,1.1304
+Turn-Based Strategy,Turn-Based Tactics,1527,0.0668,1.1301
+Pixel Graphics,Tactical,554,0.0668,1.1299
+Arcade,Psychological Horror,195,0.0667,1.1278
+Local Co-Op,Split Screen,150,0.0667,1.1278
+Detective,Investigation,780,0.0667,1.1278
+Cyberpunk,Rogue-like,150,0.0667,1.1278
+Conversation,Fantasy,225,0.0667,1.1278
+Combat,Turn-Based Strategy,285,0.0667,1.1278
+Investigation,Narration,240,0.0667,1.1278
+Class-Based,PvE,150,0.0667,1.1278
+Multiple Endings,Shooter,180,0.0667,1.1278
+Crafting,Idler,150,0.0667,1.1278
+Rogue-lite,Survival,586,0.0666,1.1259
+1990's,Fantasy,331,0.0665,1.1244
+Conversation,Female Protagonist,256,0.0664,1.1234
+Collectathon,Third Person,256,0.0664,1.1234
+Action-Adventure,Cyberpunk,256,0.0664,1.1234
+3D Platformer,Action-Adventure,1009,0.0664,1.1234
+Character Customization,Shooter,437,0.0664,1.1227
+Psychological Horror,Supernatural,648,0.0664,1.1226
+Space,Space Sim,422,0.0664,1.1225
+Investigation,Mystery,1101,0.0663,1.1217
+Conspiracy,Mystery,181,0.0663,1.1216
+Female Protagonist,Turn-Based Strategy,181,0.0663,1.1216
+Card Game,Top-Down,181,0.0663,1.1216
+Comedy,Rogue-lite,181,0.0663,1.1216
+Action Roguelike,Sci-fi,483,0.0663,1.1208
+First-Person,Post-apocalyptic,483,0.0663,1.1208
+Combat,Rogue-like,966,0.0663,1.1208
+3D Platformer,Open World,317,0.0662,1.1207
+Mystery,Post-apocalyptic,151,0.0662,1.1204
+FPS,Mystery,287,0.0662,1.12
+Mystery,Narration,423,0.0662,1.1198
+Military,Sci-fi,257,0.0661,1.1191
+Choose Your Own Adventure,Sci-fi,227,0.0661,1.1179
+Combat,Destruction,212,0.066,1.1172
+Fantasy,Visual Novel,606,0.066,1.1167
+PvP,Tactical,485,0.066,1.1162
+Horror,Survival Horror,2062,0.066,1.1158
+Text-Based,Visual Novel,925,0.0659,1.1157
+Perma Death,Pixel Graphics,455,0.0659,1.1155
+Dark Humor,Pixel Graphics,364,0.0659,1.1155
+First-Person,Horror,3445,0.0659,1.1148
+Idler,Relaxing,516,0.0659,1.1147
+Dynamic Narration,Story Rich,167,0.0659,1.1143
+2D Platformer,Romance,167,0.0659,1.1143
+Conversation,Visual Novel,486,0.0658,1.1139
+Exploration,Puzzle-Platformer,729,0.0658,1.1139
+Arcade,Co-op,623,0.0658,1.1134
+Stealth,Top-Down,152,0.0658,1.113
+Arcade,Female Protagonist,456,0.0658,1.113
+Level Editor,Top-Down,152,0.0658,1.113
+Resource Management,Time Management,441,0.0658,1.1125
+3D Platformer,Combat,365,0.0658,1.1124
+Building,PvP,198,0.0657,1.1108
+First-Person,Space,396,0.0657,1.1108
+Female Protagonist,Point & Click,442,0.0656,1.11
+Shooter,Tactical,503,0.0656,1.1099
+Action RPG,Top-Down,625,0.0656,1.1098
+Psychological Horror,Walking Simulator,1052,0.0656,1.1096
+Online Co-Op,Zombies,168,0.0655,1.1077
+Collectathon,Retro,214,0.0654,1.1068
+Anime,Clicker,199,0.0653,1.1052
+Combat,Team-Based,199,0.0653,1.1052
+FPS,Third-Person Shooter,245,0.0653,1.1048
+Choose Your Own Adventure,Text-Based,582,0.0653,1.1046
+First-Person,Flight,184,0.0652,1.1033
+Action RPG,Retro,307,0.0651,1.1021
+Character Customization,Top-Down,476,0.0651,1.1018
+Character Customization,Sci-fi,384,0.0651,1.1014
+Dungeon Crawler,Shooter,169,0.0651,1.1012
+Crafting,Top-Down,338,0.0651,1.1012
+1980s,Mystery,169,0.0651,1.1012
+Action-Adventure,Nonlinear,292,0.0651,1.1008
+Combat,Multiple Endings,246,0.065,1.1003
+Mystery,Nonlinear,200,0.065,1.0996
+Magic,Tactical RPG,200,0.065,1.0996
+Action-Adventure,Supernatural,354,0.065,1.0992
+Real Time Tactics,Tactical,508,0.065,1.099
+Futuristic,Resource Management,154,0.0649,1.0986
+Magic,Souls-like,154,0.0649,1.0986
+Combat,Nonlinear,154,0.0649,1.0986
+Psychological,Surreal,339,0.0649,1.0979
+Puzzle,Survival Horror,678,0.0649,1.0979
+1990's,PvE,185,0.0649,1.0974
+Narration,Psychological Horror,293,0.0648,1.0971
+Collectathon,Fantasy,293,0.0648,1.0971
+Medieval,Open World,293,0.0648,1.0971
+Collectathon,Pixel Graphics,386,0.0648,1.0957
+Combat,Physics,525,0.0648,1.0956
+Demons,Retro,170,0.0647,1.0947
+Online Co-Op,Top-Down,201,0.0647,1.0942
+Destruction,Shooter,232,0.0647,1.0938
+Combat,Demons,263,0.0646,1.0935
+Pixel Graphics,RPGMaker,263,0.0646,1.0935
+Automobile Sim,Physics,294,0.0646,1.0933
+Co-op,Top-Down,356,0.0646,1.093
+Choices Matter,Sci-fi,449,0.0646,1.0927
+Anime,Relaxing,573,0.0646,1.0924
+Detective,Exploration,635,0.0646,1.0923
+Combat,Loot,248,0.0645,1.0915
+Isometric,Retro,155,0.0645,1.0915
+Comedy,Platformer,589,0.0645,1.0915
+Local Co-Op,Retro,295,0.0644,1.0896
+Choices Matter,Psychological,264,0.0644,1.0894
+Multiple Endings,Nonlinear,264,0.0644,1.0894
+Mystery,Puzzle,2081,0.0644,1.0894
+Action-Adventure,Sci-fi,1025,0.0644,1.0893
+Post-apocalyptic,Retro,171,0.0643,1.0883
+Fantasy,Multiple Endings,684,0.0643,1.0883
+2D Platformer,Exploration,841,0.0642,1.0863
+Driving,Third Person,405,0.0642,1.0861
+Immersive Sim,Modern,156,0.0641,1.0845
+Sci-fi,Text-Based,156,0.0641,1.0845
+Fantasy,Inventory Management,234,0.0641,1.0845
+Platformer,Psychological Horror,312,0.0641,1.0845
+First-Person,Looter Shooter,156,0.0641,1.0845
+Multiple Endings,Text-Based,640,0.0641,1.0838
+Loot,PvE,203,0.064,1.0834
+Sci-fi,Space Sim,328,0.064,1.0831
+Combat,Procedural Generation,453,0.064,1.083
+3D Platformer,Magic,172,0.064,1.0819
+Crafting,Loot,172,0.064,1.0819
+Battle Royale,PvP,219,0.0639,1.0815
+Conversation,Relaxing,219,0.0639,1.0815
+Puzzle,Third Person,704,0.0639,1.0814
+Combat,Dark Fantasy,532,0.0639,1.0812
+Management,Real Time Tactics,266,0.0639,1.0812
+PvE,Third-Person Shooter,282,0.0638,1.0799
+Mystery,Puzzle-Platformer,345,0.0638,1.0788
+RTS,Tower Defense,298,0.0638,1.0786
+Collectathon,Open World,204,0.0637,1.0781
+Action-Adventure,War,204,0.0637,1.0781
+PvE,Rogue-like,675,0.0637,1.0777
+Tabletop,Turn-Based Combat,157,0.0637,1.0776
+Anime,Idler,157,0.0637,1.0776
+Exploration,Survival Horror,1148,0.0636,1.0758
+Strategy RPG,Tactical RPG,519,0.0636,1.0757
+Character Customization,Side Scroller,173,0.0636,1.0757
+Level Editor,Physics,173,0.0636,1.0757
+Clicker,Idler,488,0.0635,1.0747
+Exploration,Precision Platformer,284,0.0634,1.0722
+Magic,Strategy RPG,237,0.0633,1.0707
+Board Game,Turn-Based Strategy,411,0.0633,1.0702
+Fantasy,Turn-Based Tactics,854,0.0632,1.0697
+Economy,Idler,174,0.0632,1.0695
+2.5D,Relaxing,190,0.0632,1.0685
+Combat,Tactical RPG,190,0.0632,1.0685
+PvP,Real Time Tactics,190,0.0632,1.0685
+Exploration,VR,428,0.0631,1.0672
+2D Platformer,Local Co-Op,222,0.0631,1.0669
+Action RPG,PvE,571,0.063,1.0666
+JRPG,Turn-Based Tactics,349,0.063,1.0664
+PvP,Turn-Based Strategy,365,0.063,1.066
+Pixel Graphics,Relaxing,1111,0.063,1.0659
+Pixel Graphics,Text-Based,254,0.063,1.0657
+Platformer,Third Person,826,0.063,1.065
+Medieval,Survival,286,0.0629,1.0647
+1990's,Survival Horror,159,0.0629,1.064
+Character Customization,Third-Person Shooter,159,0.0629,1.064
+LGBTQ+,Text-Based,175,0.0629,1.0634
+Action-Adventure,Combat,1814,0.0628,1.0632
+Fantasy,Supernatural,191,0.0628,1.0629
+Exploration,PvE,796,0.0628,1.0627
+Military,Shooter,605,0.0628,1.0626
+Combat,Strategy RPG,207,0.0628,1.0625
+Interactive Fiction,Puzzle,621,0.0628,1.0625
+Score Attack,Top-Down Shooter,255,0.0627,1.0615
+Bullet Hell,Twin Stick Shooter,335,0.0627,1.0605
+Retro,Shooter,1037,0.0627,1.0604
+Exploration,Supernatural,559,0.0626,1.0592
+Horror,Psychedelic,368,0.0625,1.0574
+Building,Tower Defense,352,0.0625,1.0574
+Turn-Based Tactics,War,240,0.0625,1.0574
+RTS,Real Time Tactics,513,0.0624,1.0553
+Bullet Hell,Score Attack,449,0.0624,1.055
+Horror,Supernatural,898,0.0624,1.055
+Clicker,Pixel Graphics,369,0.0623,1.0545
+Rogue-like,Third Person,305,0.0623,1.0539
+First-Person,VR,899,0.0623,1.0538
+Horror,Text-Based,257,0.0623,1.0532
+Sci-fi,Tower Defense,225,0.0622,1.0527
+Surreal,Walking Simulator,450,0.0622,1.0527
+Local Multiplayer,Third Person,193,0.0622,1.0519
+Action RPG,Zombies,193,0.0622,1.0519
+Robots,Story Rich,193,0.0622,1.0519
+FPS,Post-apocalyptic,338,0.0621,1.0511
+Building,PvE,258,0.062,1.0492
+Magic,Party-Based RPG,242,0.062,1.0486
+Dystopian,Post-apocalyptic,226,0.0619,1.048
+Action-Adventure,Crafting,452,0.0619,1.048
+Comedy,Survival,210,0.0619,1.0473
+Pixel Graphics,Turn-Based Strategy,630,0.0619,1.0473
+FPS,Futuristic,307,0.0619,1.047
+Psychological,Survival,194,0.0619,1.0465
+Mystery,Psychedelic,194,0.0619,1.0465
+Text-Based,Word Game,275,0.0618,1.0458
+FPS,VR,356,0.0618,1.0455
+Action RPG,Sandbox,178,0.0618,1.0455
+Fantasy,Post-apocalyptic,178,0.0618,1.0455
+Building,Tactical,259,0.0618,1.0451
+2D Platformer,Female Protagonist,599,0.0618,1.045
+Logic,Story Rich,421,0.0618,1.0448
+3D Platformer,Mystery,243,0.0617,1.0443
+Combat,Survival Horror,324,0.0617,1.0443
+Choose Your Own Adventure,Open World,243,0.0617,1.0443
+Horror,Top-Down,324,0.0617,1.0443
+Space,Survival,324,0.0617,1.0443
+First-Person,Survival,1264,0.0617,1.044
+PvP,Turn-Based Combat,211,0.0616,1.0423
+Clicker,Management,276,0.0616,1.042
+Combat,Resource Management,276,0.0616,1.042
+Psychological Horror,Thriller,1057,0.0615,1.0403
+1990's,Pixel Graphics,992,0.0615,1.0403
+Magic,Turn-Based Combat,488,0.0615,1.04
+Open World,Top-Down,358,0.0615,1.0396
+Relaxing,Sci-fi,293,0.0614,1.0393
+Alternate History,Story Rich,277,0.0614,1.0383
+Action RPG,Mystery,163,0.0613,1.0379
+Driving,Vehicular Combat,163,0.0613,1.0379
+Futuristic,Management,163,0.0613,1.0379
+Action RPG,Third-Person Shooter,163,0.0613,1.0379
+Historical,Turn-Based Tactics,212,0.0613,1.0374
+Magic,PvP,196,0.0612,1.0358
+Exploration,Magic,768,0.0612,1.0353
+Collectathon,Hidden Object,229,0.0611,1.0343
+2D Platformer,Action Roguelike,229,0.0611,1.0343
+Action-Adventure,Historical,229,0.0611,1.0343
+Management,Strategy RPG,180,0.0611,1.0339
+Pixel Graphics,Strategy RPG,393,0.0611,1.0331
+Multiple Endings,Psychological,344,0.061,1.0328
+Exploration,Mythology,213,0.061,1.0325
+Dark Fantasy,Survival,246,0.061,1.0316
+2D Platformer,Rogue-like,279,0.0609,1.0308
+Arena Shooter,First-Person,394,0.0609,1.0305
+Conversation,Narration,197,0.0609,1.0305
+Point & Click,Retro,312,0.0609,1.0302
+Psychological,Visual Novel,312,0.0609,1.0302
+Action Roguelike,Retro,427,0.0609,1.0301
+CRPG,Fantasy,345,0.0609,1.0298
+Bullet Hell,Pixel Graphics,1068,0.0609,1.0296
+Action-Adventure,Post-apocalyptic,493,0.0609,1.0295
+2.5D,Top-Down,296,0.0608,1.0288
+Building,Top-Down,560,0.0607,1.0271
+Crafting,Puzzle,280,0.0607,1.0271
+Fantasy,Horror,412,0.0607,1.0266
+Hack and Slash,Shooter,231,0.0606,1.0253
+Interactive Fiction,Philosophical,165,0.0606,1.0253
+Combat,Vehicular Combat,215,0.0605,1.0229
+Dark Fantasy,Medieval,513,0.0604,1.0223
+Fantasy,Pixel Graphics,2367,0.0604,1.0221
+Action-Adventure,Puzzle,1275,0.0604,1.0217
+Exploration,Tactical,265,0.0604,1.0214
+Platformer,Surreal,348,0.0603,1.0209
+Co-op,Zombies,199,0.0603,1.0202
+Female Protagonist,Turn-Based Tactics,199,0.0603,1.0202
+Comic Book,Female Protagonist,199,0.0603,1.0202
+Bullet Hell,Fantasy,481,0.0603,1.02
+Physics,Survival,249,0.0602,1.0191
+First-Person,Philosophical,166,0.0602,1.0191
+Rogue-lite,Zombies,166,0.0602,1.0191
+Nature,Relaxing,1096,0.0602,1.0188
+Pixel Graphics,Sci-fi,1180,0.0602,1.0179
+Clicker,Sandbox,150,0.06,1.0151
+Lore-Rich,Text-Based,150,0.06,1.0151
+Arcade,Story Rich,367,0.0599,1.0141
+Dungeon Crawler,Turn-Based Strategy,267,0.0599,1.0138
+Choices Matter,Survival Horror,217,0.0599,1.0135
+Choices Matter,Text-Based,668,0.0599,1.013
+Cyberpunk,Female Protagonist,167,0.0599,1.013
+Crafting,Nature,234,0.0598,1.0122
+Combat,Management,184,0.0598,1.0114
+Nonlinear,Platformer,184,0.0598,1.0114
+Shooter,Third-Person Shooter,971,0.0597,1.0105
+Action Roguelike,Top-Down,1038,0.0597,1.0105
+2D Platformer,Character Customization,268,0.0597,1.01
+Magic,Open World,268,0.0597,1.01
+Comedy,Relaxing,536,0.0597,1.01
+Post-apocalyptic,Rogue-lite,201,0.0597,1.01
+Comedy,Conversation,201,0.0597,1.01
+Action-Adventure,Conversation,201,0.0597,1.01
+Arcade,Character Customization,620,0.0597,1.0096
+Nonlinear,Puzzle,352,0.0597,1.0093
+Female Protagonist,Investigation,285,0.0596,1.0091
+Combat,Side Scroller,520,0.0596,1.0086
+Action RTS,RTS,235,0.0596,1.0079
+Exploration,Thriller,806,0.0596,1.0075
+Third Person,Vehicular Combat,168,0.0595,1.007
+Immersive Sim,Surreal,168,0.0595,1.007
+PvE,Turn-Based Strategy,252,0.0595,1.007
+Drama,Supernatural,168,0.0595,1.007
+Action-Adventure,Alternate History,168,0.0595,1.007
+Perma Death,Shooter,252,0.0595,1.007
+Combat,Mythology,168,0.0595,1.007
+Dark Fantasy,Demons,370,0.0595,1.0059
+Comedy,Rogue-like,185,0.0595,1.0059
+Action RPG,First-Person,370,0.0595,1.0059
+Character Customization,Retro,286,0.0594,1.0056
+Arena Shooter,Retro,202,0.0594,1.005
+Platformer,Shoot 'Em Up,202,0.0594,1.005
+Action-Adventure,Fantasy,1802,0.0594,1.0045
+Combat,Rogue-lite,876,0.0594,1.0042
+Fantasy,Platformer,1045,0.0593,1.0037
+Investigation,Puzzle,961,0.0593,1.0034
+Pixel Graphics,Zombies,253,0.0593,1.003
+Romance,Text-Based,388,0.0593,1.0029
+Mystery,Relaxing,388,0.0593,1.0029
+Combat,Historical,287,0.0592,1.0021
+Conspiracy,First-Person,152,0.0592,1.0017
+Demons,Rogue-like,169,0.0592,1.001
+Philosophical,Visual Novel,169,0.0592,1.001
+Level Editor,Pixel Graphics,169,0.0592,1.001
+Interactive Fiction,Narration,372,0.0591,1.0005
+CRPG,Party-Based RPG,203,0.0591,1.0001
+Pixel Graphics,Survival,812,0.0591,1.0001
+Action-Adventure,Isometric,203,0.0591,1.0001
+Pixel Graphics,Psychedelic,220,0.0591,0.9997
+Exploration,Perma Death,220,0.0591,0.9997
+Female Protagonist,Survival,237,0.0591,0.9994
+2.5D,Side Scroller,254,0.0591,0.9991
+Shoot 'Em Up,Twin Stick Shooter,254,0.0591,0.9991
+Dungeon Crawler,PvE,322,0.059,0.9982
+Magic,Third Person,407,0.059,0.9976
+2D Fighter,Action-Adventure,170,0.0588,0.9952
+3D Platformer,Character Customization,289,0.0588,0.9952
+Third Person,Wargame,170,0.0588,0.9952
+Investigation,Third Person,153,0.0588,0.9952
+Beat 'em up,Combat,425,0.0588,0.9952
+Arcade,Dark Fantasy,272,0.0588,0.9952
+Military,Third Person,255,0.0588,0.9952
+Psychological Horror,Zombies,221,0.0588,0.9952
+Local Co-Op,PvE,221,0.0588,0.9952
+Physics,Sci-fi,510,0.0588,0.9952
+Exploration,Time Management,238,0.0588,0.9952
+Investigation,Sci-fi,221,0.0588,0.9952
+Turn-Based Strategy,Wargame,290,0.0586,0.9917
+PvE,Turn-Based Combat,290,0.0586,0.9917
+Detective,Female Protagonist,256,0.0586,0.9913
+First-Person,Point & Click,512,0.0586,0.9913
+Pixel Graphics,Supernatural,205,0.0585,0.9903
+Conversation,Romance,188,0.0585,0.9899
+Logic,Multiple Endings,188,0.0585,0.9899
+Cyberpunk,Shooter,376,0.0585,0.9899
+First-Person,Mystery,1863,0.0585,0.9898
+Anime,CRPG,171,0.0585,0.9893
+Choices Matter,Tactical,325,0.0585,0.989
+Action Roguelike,Physics,154,0.0584,0.9887
+Resource Management,Top-Down,445,0.0584,0.9884
+Combat,Fantasy,1765,0.0584,0.9873
+Bullet Hell,Perma Death,223,0.0583,0.9862
+Point & Click,Puzzle,1750,0.0583,0.9861
+Sci-fi,Third-Person Shooter,326,0.0583,0.986
+Combat,Third Person,1219,0.0582,0.9854
+Pixel Graphics,Turn-Based Tactics,653,0.0582,0.9845
+Anime,Modern,172,0.0581,0.9836
+Crafting,Medieval,258,0.0581,0.9836
+Immersive Sim,Walking Simulator,413,0.0581,0.9831
+Fantasy,Tabletop,241,0.0581,0.9828
+Drama,Logic,155,0.0581,0.9823
+Action RPG,Relaxing,155,0.0581,0.9823
+3D Platformer,Third Person,1154,0.0581,0.9822
+Story Rich,Top-Down,672,0.058,0.9818
+2D Platformer,Horror,224,0.058,0.9818
+First-Person,Parkour,293,0.058,0.9816
+Comedy,Puzzle-Platformer,207,0.058,0.9807
+Aliens,Survival,207,0.058,0.9807
+Action Roguelike,Fantasy,811,0.058,0.9804
+Sci-fi,Tactical,397,0.0579,0.9801
+Driving,Relaxing,190,0.0579,0.9794
+Surreal,Visual Novel,190,0.0579,0.9794
+Physics,Third Person,812,0.0579,0.9792
+First-Person,Survival Horror,1555,0.0579,0.9792
+Magic,Pixel Graphics,916,0.0579,0.9789
+Retro,Turn-Based Strategy,242,0.0579,0.9787
+Robots,Sci-fi,761,0.0578,0.9782
+First-Person,Nature,467,0.0578,0.9781
+Dungeon Crawler,Fantasy,917,0.0578,0.9778
+Horror,Thriller,1316,0.0578,0.977
+Fantasy,Retro,1039,0.0577,0.977
+Collectathon,Puzzle,364,0.0577,0.976
+Pixel Graphics,Thriller,156,0.0577,0.976
+RPGMaker,Story Rich,208,0.0577,0.976
+Choose Your Own Adventure,Magic,191,0.0576,0.9743
+Mystery,Survival Horror,712,0.0576,0.9742
+Detective,Logic,278,0.0576,0.9737
+PvP,Shooter,678,0.0575,0.9731
+Female Protagonist,Medieval,226,0.0575,0.9731
+Narration,Pixel Graphics,174,0.0575,0.9723
+Loot,Survival,174,0.0575,0.9723
+Combat,Post-apocalyptic,435,0.0575,0.9723
+Dragons,Magic,174,0.0575,0.9723
+Clicker,Comedy,174,0.0575,0.9723
+Exploration,Futuristic,557,0.0575,0.9719
+Magic,Platformer,331,0.0574,0.9711
+Procedural Generation,PvE,401,0.0574,0.9703
+Futuristic,Military,157,0.0573,0.9698
+Building,Magic,157,0.0573,0.9698
+Local Multiplayer,Team-Based,157,0.0573,0.9698
+Nonlinear,Top-Down,192,0.0573,0.9692
+FPS,PvE,646,0.0573,0.969
+2.5D,Sci-fi,262,0.0573,0.9686
+2.5D,2D Platformer,297,0.0572,0.9684
+Combat,Wargame,367,0.0572,0.968
+Action-Adventure,Side Scroller,804,0.0572,0.9679
+Real Time Tactics,Resource Management,210,0.0571,0.9667
+Robots,Third Person,245,0.0571,0.9667
+Psychological Horror,Puzzle-Platformer,175,0.0571,0.9667
+Mystery,Survival,368,0.0571,0.9654
+First-Person,PvE,1000,0.057,0.9643
+Action Roguelike,Post-apocalyptic,193,0.057,0.9642
+Dungeon Crawler,Sci-fi,158,0.057,0.9637
+Tactical,Team-Based,158,0.057,0.9637
+Exploration,Walking Simulator,1581,0.0569,0.9631
+FPS,Survival,580,0.0569,0.9626
+Medieval,Tower Defense,211,0.0569,0.9621
+Action-Adventure,Dungeon Crawler,563,0.0568,0.9616
+Action Roguelike,PvE,652,0.0567,0.9601
+2.5D,Puzzle,282,0.0567,0.9599
+Co-op,Shoot 'Em Up,194,0.0567,0.9593
+Narration,Psychological,194,0.0567,0.9593
+Arcade,FPS,441,0.0567,0.9591
+Choices Matter,Surreal,247,0.0567,0.9589
+Pixel Graphics,Twin Stick Shooter,247,0.0567,0.9589
+Tabletop,Turn-Based Strategy,300,0.0567,0.9587
+Survival,VR,159,0.0566,0.9576
+Combat,Local Multiplayer,371,0.0566,0.9576
+Dark Fantasy,Puzzle,336,0.0565,0.9567
+Rogue-lite,Third Person,283,0.0565,0.9565
+Fantasy,Perma Death,283,0.0565,0.9565
+Fantasy,Time Management,177,0.0565,0.9558
+Modern,Puzzle,177,0.0565,0.9558
+Abstract,Psychological Horror,177,0.0565,0.9558
+Mythology,Pixel Graphics,177,0.0565,0.9558
+Supernatural,Surreal,195,0.0564,0.9543
+Horror,Walking Simulator,1259,0.0564,0.9541
+Pixel Graphics,War,266,0.0564,0.954
+Logic,Mystery,532,0.0564,0.954
+Comedy,Comic Book,213,0.0563,0.9531
+Combat,Relaxing,302,0.0563,0.9523
+Character Customization,Top-Down Shooter,160,0.0562,0.9516
+Anime,Narration,160,0.0562,0.9516
+Choices Matter,Retro,338,0.0562,0.951
+Sci-fi,Thriller,178,0.0562,0.9504
+Arcade,PvP,1015,0.0562,0.9501
+First-Person,Third-Person Shooter,232,0.056,0.948
+Platformer,Side Scroller,1446,0.056,0.9477
+Combat,Crafting,375,0.056,0.9474
+Magic,Turn-Based Tactics,375,0.056,0.9474
+Action-Adventure,Puzzle-Platformer,643,0.056,0.9472
+Interactive Fiction,Text-Based,643,0.056,0.9472
+2D Platformer,Rogue-lite,268,0.056,0.9469
+2D Platformer,Dark Fantasy,268,0.056,0.9469
+Action-Adventure,Inventory Management,161,0.0559,0.9457
+Point & Click,Resource Management,161,0.0559,0.9457
+Procedural Generation,Shooter,358,0.0559,0.9451
+Space,Tactical,179,0.0559,0.9451
+Sci-fi,Side Scroller,394,0.0558,0.9446
+Futuristic,Procedural Generation,197,0.0558,0.9446
+Third Person,Third-Person Shooter,1003,0.0558,0.9446
+Philosophical,Puzzle,215,0.0558,0.9442
+Idler,Puzzle,215,0.0558,0.9442
+Action-Adventure,FPS,932,0.0558,0.9439
+Exploration,Philosophical,251,0.0558,0.9436
+Story Rich,Zombies,251,0.0558,0.9436
+Action-Adventure,Space,377,0.0557,0.9424
+Combat,Sci-fi,1204,0.0556,0.9414
+Pixel Graphics,PvP,396,0.0556,0.9399
+3D Platformer,Nature,216,0.0556,0.9399
+Action-Adventure,PvP,342,0.0556,0.9399
+First-Person,Walking Simulator,1532,0.0555,0.9386
+Fantasy,First-Person,757,0.0555,0.9386
+Platformer,Shooter,469,0.0554,0.9379
+Medieval,Turn-Based Strategy,379,0.0554,0.9374
+1990's,Sci-fi,307,0.0554,0.9368
+Female Protagonist,Text-Based,289,0.0554,0.9366
+Automobile Sim,Third Person,271,0.0554,0.9364
+Puzzle,Walking Simulator,687,0.0553,0.9358
+Action-Adventure,Retro,886,0.0553,0.9356
+Sci-fi,Shooter,1519,0.0553,0.9355
+2D Platformer,Psychological Horror,217,0.0553,0.9355
+Aliens,PvE,217,0.0553,0.9355
+PvE,PvP,778,0.0553,0.935
+Exploration,Investigation,923,0.0553,0.9348
+Inventory Management,Puzzle,163,0.0552,0.9341
+Co-op,Score Attack,163,0.0552,0.9341
+Action Roguelike,Action-Adventure,616,0.0552,0.9338
+PvE,Third Person,761,0.0552,0.9337
+Procedural Generation,Space,290,0.0552,0.9334
+Anime,Top-Down,363,0.0551,0.9321
+Arcade,Driving,472,0.0551,0.9319
+Procedural Generation,Retro,345,0.0551,0.9317
+3D Platformer,Fantasy,527,0.055,0.931
+Action RPG,Crafting,309,0.055,0.9307
+Choices Matter,Futuristic,200,0.055,0.9305
+Action-Adventure,Psychological,273,0.0549,0.9295
+Post-apocalyptic,Survival,637,0.0549,0.9295
+2D Fighter,Arcade,346,0.0549,0.929
+Fantasy,Magic,2223,0.0549,0.9285
+Choices Matter,Magic,328,0.0549,0.9284
+Horror,Puzzle-Platformer,237,0.0549,0.928
+Anime,Comic Book,310,0.0548,0.9277
+First-Person,Thriller,1023,0.0547,0.9261
+Action-Adventure,First-Person,2121,0.0547,0.9252
+Dark Humor,Puzzle,256,0.0547,0.9252
+Pixel Graphics,Time Management,275,0.0545,0.9228
+Action Roguelike,Medieval,275,0.0545,0.9228
+Choose Your Own Adventure,Fantasy,477,0.0545,0.9221
+Retro,Tactical,257,0.0545,0.9216
+PvE,Turn-Based Tactics,257,0.0545,0.9216
+Action RPG,FPS,202,0.0545,0.9213
+Character Customization,Futuristic,202,0.0545,0.9213
+Fantasy,Historical,202,0.0545,0.9213
+Management,Top-Down,515,0.0544,0.9198
+Tactical,Top-Down,663,0.0543,0.9186
+Pixel Graphics,Walking Simulator,221,0.0543,0.9186
+Fantasy,Mystery,700,0.0543,0.9184
+Bullet Hell,FPS,166,0.0542,0.9172
+2D Fighter,Beat 'em up,166,0.0542,0.9172
+Conversation,Sci-fi,166,0.0542,0.9172
+Combat,Puzzle,332,0.0542,0.9172
+Team-Based,Third Person,166,0.0542,0.9172
+Bullet Hell,Side Scroller,203,0.0542,0.9167
+PvP,Third Person,702,0.0541,0.9158
+City Builder,Top-Down,259,0.0541,0.9145
+Narration,Visual Novel,389,0.054,0.9133
+Sci-fi,Space,1686,0.054,0.9131
+Platformer,Sci-fi,630,0.054,0.913
+Survival Horror,Zombies,482,0.0539,0.9126
+Action-Adventure,Loot,204,0.0539,0.9122
+Investigation,Thriller,334,0.0539,0.9117
+Conversation,Detective,167,0.0539,0.9117
+Mystery,Sci-fi,557,0.0539,0.9112
+Survival,Third Person,650,0.0538,0.911
+Fantasy,War,223,0.0538,0.9104
+Anime,RPGMaker,279,0.0538,0.9096
+Historical,Relaxing,186,0.0538,0.9096
+Demons,Exploration,465,0.0538,0.9096
+Arcade,Military,186,0.0538,0.9096
+Action RPG,Survival,428,0.0537,0.9091
+PvP,Survival,335,0.0537,0.909
+Local Co-Op,PvP,391,0.0537,0.9086
+Open World,Walking Simulator,298,0.0537,0.9083
+Retro,Robots,205,0.0537,0.9078
+Interactive Fiction,Supernatural,205,0.0537,0.9078
+Action-Adventure,Psychedelic,205,0.0537,0.9078
+Action Roguelike,Futuristic,205,0.0537,0.9078
+Female Protagonist,Magic,522,0.0536,0.9075
+Bullet Time,Shooter,261,0.0536,0.9075
+Fantasy,Swordplay,224,0.0536,0.9063
+Demons,Story Rich,336,0.0536,0.9063
+Futuristic,Mystery,224,0.0536,0.9063
+Arcade,Team-Based,168,0.0536,0.9063
+Comic Book,Visual Novel,243,0.0535,0.9051
+Multiple Endings,Platformer,262,0.0534,0.904
+3D Platformer,Sci-fi,337,0.0534,0.9036
+Combat,Dungeon Crawler,450,0.0533,0.9023
+Puzzle,Real Time Tactics,150,0.0533,0.9023
+Fantasy,Third-Person Shooter,150,0.0533,0.9023
+Arcade,Local Multiplayer,788,0.0533,0.9017
+Mystery,Stealth,319,0.0533,0.9016
+Nonlinear,Pixel Graphics,319,0.0533,0.9016
+Action RPG,Magic,563,0.0533,0.9015
+Co-op,Top-Down Shooter,169,0.0533,0.9009
+Crafting,PvP,169,0.0533,0.9009
+Investigation,Walking Simulator,282,0.0532,0.8999
+Fantasy,Side Scroller,564,0.0532,0.8999
+Fantasy,Puzzle-Platformer,395,0.0532,0.8994
+Choose Your Own Adventure,Narration,226,0.0531,0.8983
+Narration,Walking Simulator,226,0.0531,0.8983
+Dark Fantasy,Dungeon Crawler,358,0.0531,0.8979
+First-Person,Puzzle,2186,0.0531,0.8977
+3D Platformer,Platformer,1414,0.053,0.8973
+Detective,First-Person,528,0.053,0.8971
+Conversation,Puzzle,283,0.053,0.8967
+Demons,Multiple Endings,151,0.053,0.8963
+Physics,Shooter,492,0.0528,0.894
+Combat,Military,530,0.0528,0.8938
+Relaxing,Survival,303,0.0528,0.8933
+Survival,Top-Down Shooter,303,0.0528,0.8933
+Third Person,Zombies,322,0.0528,0.8932
+Puzzle,Thriller,663,0.0528,0.8931
+Action-Adventure,Pixel Graphics,1707,0.0527,0.892
+Cyberpunk,Sci-fi,664,0.0527,0.8917
+Relaxing,Rogue-lite,285,0.0526,0.8904
+Card Game,Medieval,152,0.0526,0.8904
+Pixel Graphics,Side Scroller,1311,0.0526,0.8904
+Lore-Rich,Top-Down,152,0.0526,0.8904
+Psychedelic,Puzzle,342,0.0526,0.8904
+Action Roguelike,Combat,1065,0.0526,0.8896
+Exploration,Turn-Based Tactics,286,0.0524,0.8873
+Retro,Turn-Based Tactics,229,0.0524,0.8865
+Anime,Medieval,229,0.0524,0.8865
+Fantasy,Idler,210,0.0524,0.8862
+Survival Horror,Thriller,573,0.0524,0.8857
+Combat,Pixel Graphics,1721,0.0523,0.8847
+Philosophical,Psychological Horror,153,0.0523,0.8846
+2D Fighter,Retro,153,0.0523,0.8846
+Logic,Text-Based,153,0.0523,0.8846
+Economy,Top-Down,230,0.0522,0.8827
+Character Customization,Multiple Endings,230,0.0522,0.8827
+Combat,VR,326,0.0521,0.8822
+Action Roguelike,Zombies,211,0.0521,0.882
+PvE,Tactical,499,0.0521,0.8815
+Psychological,Text-Based,173,0.052,0.8801
+Choose Your Own Adventure,Medieval,173,0.052,0.8801
+Combat,Shooter,2059,0.052,0.8792
+Grid-Based Movement,Turn-Based Combat,231,0.0519,0.8788
+Action-Adventure,Immersive Sim,405,0.0519,0.8772
+Bullet Hell,Platformer,174,0.0517,0.8751
+Action-Adventure,Robots,232,0.0517,0.8751
+Action-Adventure,Shooter,1278,0.0516,0.8737
+Psychedelic,Retro,213,0.0516,0.8737
+Platformer,Procedural Generation,213,0.0516,0.8737
+Combat Racing,Vehicular Combat,155,0.0516,0.8732
+Real Time Tactics,Tower Defense,349,0.0516,0.8725
+Puzzle-Platformer,Third Person,349,0.0516,0.8725
+Clicker,Text-Based,194,0.0515,0.872
+Survival,Tower Defense,291,0.0515,0.872
+Psychological,Walking Simulator,427,0.0515,0.8716
+Bullet Hell,Magic,233,0.0515,0.8713
+Real Time Tactics,Sci-fi,214,0.0514,0.8696
+Action-Adventure,Physics,642,0.0514,0.8696
+Board Game,Fantasy,253,0.0514,0.8693
+Arcade,Vehicular Combat,253,0.0514,0.8693
+Combat,Magic,798,0.0514,0.8692
+Fantasy,Nature,526,0.0513,0.8684
+3D Platformer,Third-Person Shooter,156,0.0513,0.8676
+Base-Building,Real Time Tactics,234,0.0513,0.8676
+Horror,Zombies,683,0.0512,0.8669
+Nature,Pixel Graphics,410,0.0512,0.8665
+Dungeon Crawler,Pixel Graphics,703,0.0512,0.8663
+Relaxing,Third Person,664,0.0512,0.8663
+Cats,Pixel Graphics,215,0.0512,0.8656
+Hidden Object,Relaxing,724,0.0511,0.8646
+Fantasy,Physics,372,0.0511,0.8641
+Combat,Third-Person Shooter,470,0.0511,0.8639
+Action-Adventure,Mystery,1019,0.051,0.8633
+Action-Adventure,Survival,1117,0.051,0.8633
+Alternate History,First-Person,196,0.051,0.8631
+Puzzle,PvP,255,0.051,0.8625
+Combat,Retro,1060,0.0509,0.8618
+Post-apocalyptic,Shooter,648,0.0509,0.8615
+Combat,Turn-Based Combat,393,0.0509,0.861
+Cyberpunk,Platformer,177,0.0508,0.8602
+Psychological,Psychological Horror,885,0.0508,0.8602
+Building,Futuristic,177,0.0508,0.8602
+Military,Survival,177,0.0508,0.8602
+Puzzle,Supernatural,414,0.0507,0.8581
+Shooter,War,572,0.0507,0.8577
+FPS,Thriller,217,0.0507,0.8576
+Pixel Graphics,Tower Defense,296,0.0507,0.8573
+Dungeon Crawler,Retro,296,0.0507,0.8573
+Open World,Zombies,237,0.0506,0.8566
+Relaxing,Shooter,237,0.0506,0.8566
+Horror,Psychological,889,0.0506,0.8564
+Comic Book,Interactive Fiction,178,0.0506,0.8554
+1990's,Shooter,416,0.0505,0.854
+Sci-fi,Third Person,753,0.0505,0.8537
+Comedy,Fantasy,654,0.0505,0.8536
+3D Platformer,PvP,258,0.0504,0.8524
+Building,Combat,278,0.0504,0.852
+Relaxing,Rogue-like,298,0.0503,0.8516
+1990's,Bullet Hell,159,0.0503,0.8512
+Gothic,Horror,159,0.0503,0.8512
+Narration,Surreal,159,0.0503,0.8512
+4 Player Local,Combat,159,0.0503,0.8512
+Philosophical,Surreal,159,0.0503,0.8512
+Comic Book,Relaxing,159,0.0503,0.8512
+Real Time Tactics,Survival,179,0.0503,0.8506
+2D Platformer,Procedural Generation,199,0.0503,0.8501
+Survival,Thriller,239,0.0502,0.8494
+PvP,Third-Person Shooter,239,0.0502,0.8494
+CRPG,Exploration,259,0.0502,0.8492
+Female Protagonist,PvE,259,0.0502,0.8492
+Shooter,Third Person,1017,0.0501,0.8484
+First-Person,Futuristic,579,0.0501,0.8473
+Magic,Relaxing,380,0.05,0.8459
+Post-apocalyptic,Third-Person Shooter,180,0.05,0.8459
+Base-Building,Shooter,160,0.05,0.8459
+Immersive Sim,Time Management,260,0.05,0.8459
+Aliens,Sci-fi,840,0.05,0.8459
+Point & Click,Relaxing,963,0.0498,0.8432
+First-Person,Modern,301,0.0498,0.8431
+Dungeon Crawler,JRPG,241,0.0498,0.8424
+CRPG,Pixel Graphics,241,0.0498,0.8424
+Physics,Tactical,201,0.0498,0.8417
+PvP,Sci-fi,362,0.0497,0.8412
+Management,Third Person,161,0.0497,0.8406
+Nonlinear,Sci-fi,161,0.0497,0.8406
+Immersive Sim,Thriller,161,0.0497,0.8406
+Futuristic,Open World,161,0.0497,0.8406
+Action-Adventure,Demons,423,0.0496,0.8399
+Arena Shooter,Pixel Graphics,262,0.0496,0.8394
+Pixel Graphics,Retro,3205,0.0496,0.8393
+Medieval,Turn-Based Tactics,343,0.0496,0.8385
+Idler,Point & Click,222,0.0495,0.8383
+Historical,Top-Down,222,0.0495,0.8383
+Shooter,Vehicular Combat,222,0.0495,0.8383
+Exploration,Logic,666,0.0495,0.8383
+Futuristic,Relaxing,222,0.0495,0.8383
+Hidden Object,Stealth,202,0.0495,0.8375
+Arena Shooter,Sci-fi,303,0.0495,0.8375
+Loot,Magic,182,0.0495,0.8366
+Pixel Graphics,Shooter,1235,0.0494,0.8356
+1980s,Exploration,324,0.0494,0.8354
+Supernatural,Survival,162,0.0494,0.8354
+Exploration,Zombies,405,0.0494,0.8354
+Abstract,Surreal,304,0.0493,0.8348
+Comedy,Side Scroller,284,0.0493,0.834
+Pixel Graphics,Third Person,244,0.0492,0.832
+Third Person,Walking Simulator,285,0.0491,0.831
+Arcade,Twin Stick Shooter,326,0.0491,0.8303
+Local Multiplayer,PvP,978,0.0491,0.8303
+Top-Down Shooter,Zombies,163,0.0491,0.8303
+Character Customization,Platformer,367,0.049,0.8298
+Relaxing,Space,245,0.049,0.8286
+Fantasy,Tower Defense,388,0.049,0.8284
+Looter Shooter,Shooter,348,0.0489,0.8264
+Mystery,Side Scroller,164,0.0488,0.8253
+Cyberpunk,Retro,246,0.0488,0.8253
+Choices Matter,Platformer,164,0.0488,0.8253
+2D Platformer,Hack and Slash,287,0.0488,0.8253
+Combat,Tactical,739,0.0487,0.8241
+Combat,Cyberpunk,267,0.0487,0.8237
+Medieval,Relaxing,267,0.0487,0.8237
+Arcade,Automobile Sim,267,0.0487,0.8237
+Local Co-Op,Shooter,226,0.0487,0.8234
+Dungeon Crawler,Strategy RPG,185,0.0486,0.823
+2D Fighter,Platformer,185,0.0486,0.823
+First-Person,Platformer,432,0.0486,0.8224
+Top-Down,Turn-Based Strategy,494,0.0486,0.8219
+Arcade,Comic Book,206,0.0485,0.8212
+Logic,Procedural Generation,165,0.0485,0.8203
+Dark Humor,Fantasy,165,0.0485,0.8203
+Artificial Intelligence,Horror,165,0.0485,0.8203
+Psychological,Thriller,372,0.0484,0.8186
+Fantasy,Top-Down,1385,0.0484,0.8184
+Fantasy,Relaxing,1013,0.0484,0.8183
+PvE,Sci-fi,724,0.0483,0.8178
+Puzzle,Retro,1097,0.0483,0.8174
+First-Person,Supernatural,704,0.0483,0.817
+Military,Top-Down,290,0.0483,0.8167
+Shoot 'Em Up,Side Scroller,290,0.0483,0.8167
+Survival,Tactical,373,0.0483,0.8164
+Arena Shooter,Bullet Hell,394,0.0482,0.8158
+Action-Adventure,Collectathon,394,0.0482,0.8158
+Comedy,PvE,249,0.0482,0.8153
+Female Protagonist,Zombies,166,0.0482,0.8153
+Clicker,Time Management,166,0.0482,0.8153
+Demons,Supernatural,291,0.0481,0.8139
+Investigation,Psychological Horror,520,0.0481,0.8134
+Action Roguelike,Space,250,0.048,0.812
+PvP,Tabletop,250,0.048,0.812
+Cyberpunk,Futuristic,521,0.048,0.8118
+Choices Matter,Top-Down,459,0.0479,0.8109
+4 Player Local,Co-op,313,0.0479,0.8108
+Isometric,Magic,167,0.0479,0.8104
+Tabletop,Turn-Based Tactics,334,0.0479,0.8104
+2D Fighter,Pixel Graphics,355,0.0479,0.8101
+Arcade,Beat 'em up,355,0.0479,0.8101
+Real Time Tactics,Top-Down,355,0.0479,0.8101
+First-Person,Logic,564,0.0479,0.8099
+Demons,Horror,774,0.0478,0.8087
+Survival,Third-Person Shooter,272,0.0478,0.8086
+Fantasy,Interactive Fiction,398,0.0477,0.8076
+Arcade,Comedy,713,0.0477,0.8067
+PvE,Resource Management,231,0.0476,0.8056
+FPS,Hero Shooter,189,0.0476,0.8056
+Relaxing,Turn-Based Strategy,252,0.0476,0.8056
+Artificial Intelligence,Futuristic,189,0.0476,0.8056
+Exploration,Top-Down,967,0.0476,0.8048
+Dungeon Crawler,Exploration,716,0.0475,0.8034
+Perma Death,Top-Down,337,0.0475,0.8032
+Parkour,Third Person,316,0.0475,0.8031
+Arcade,Arena Shooter,569,0.0475,0.8028
+Arcade,Local Co-Op,548,0.0474,0.8027
+Horror,Logic,253,0.0474,0.8024
+Platformer,Puzzle,1181,0.0474,0.8022
+Perma Death,Survival,232,0.0474,0.8021
+Clicker,Story Rich,232,0.0474,0.8021
+Tactical RPG,Top-Down,232,0.0474,0.8021
+Loot,Top-Down,211,0.0474,0.8018
+Medieval,Tactical RPG,211,0.0474,0.8018
+Dark Fantasy,Magic,570,0.0474,0.8014
+Hack and Slash,Magic,359,0.0474,0.8011
+Crafting,Zombies,169,0.0473,0.8008
+Platformer,PvP,275,0.0473,0.7997
+FPS,Shoot 'Em Up,275,0.0473,0.7997
+Medieval,Pixel Graphics,742,0.0472,0.798
+Medieval,Tactical,297,0.0471,0.7975
+Puzzle,Sci-fi,870,0.0471,0.7973
+Action RPG,CRPG,191,0.0471,0.7972
+Dungeon Crawler,Survival,191,0.0471,0.7972
+Fantasy,Survival,573,0.0471,0.7972
+Arcade,Bullet Hell,1146,0.0471,0.7972
+Parkour,Physics,361,0.0471,0.7967
+Puzzle,Survival,446,0.0471,0.7966
+Robots,Shooter,425,0.0471,0.7961
+Hack and Slash,Retro,234,0.047,0.7953
+1990's,Combat,383,0.047,0.7951
+Combat,PvP,830,0.047,0.7949
+Retro,Sci-fi,873,0.047,0.7945
+FPS,Zombies,470,0.0468,0.7919
+Demons,Pixel Graphics,342,0.0468,0.7915
+2.5D,Shooter,214,0.0467,0.7905
+Arena Shooter,Shooter,921,0.0467,0.7899
+Female Protagonist,Top-Down,450,0.0467,0.7895
+Medieval,Visual Novel,150,0.0467,0.7895
+Action-Adventure,Point & Click,193,0.0466,0.7889
+3D Platformer,Relaxing,429,0.0466,0.7887
+Local Multiplayer,PvE,236,0.0466,0.7885
+Arcade,Choices Matter,279,0.0466,0.7883
+Arcade,Third-Person Shooter,215,0.0465,0.7869
+Futuristic,Third-Person Shooter,172,0.0465,0.7869
+Aliens,Combat,387,0.0465,0.7869
+Collectathon,Platformer,345,0.0464,0.7846
+2D Platformer,Text-Based,151,0.0464,0.7843
+Medieval,Turn-Based Combat,367,0.0463,0.7837
+Combat,Mystery,281,0.0463,0.7827
+Pixel Graphics,Robots,303,0.0462,0.7817
+Psychological,Survival Horror,282,0.0461,0.7799
+Sci-fi,War,282,0.0461,0.7799
+Base-Building,Zombies,152,0.0461,0.7791
+Beat 'em up,Shooter,152,0.0461,0.7791
+Retro,War,152,0.0461,0.7791
+Third-Person Shooter,Zombies,239,0.046,0.7786
+Investigation,Logic,326,0.046,0.7784
+Medieval,Retro,326,0.046,0.7784
+Investigation,Supernatural,261,0.046,0.7778
+Logic,Management,283,0.0459,0.7771
+Mystery,Shooter,218,0.0459,0.776
+Physics,PvE,371,0.0458,0.7752
+Hero Shooter,Shoot 'Em Up,153,0.0458,0.774
+Management,Tower Defense,197,0.0457,0.7729
+Combat,Futuristic,657,0.0457,0.7725
+Exploration,Psychological,657,0.0457,0.7725
+Supernatural,Walking Simulator,241,0.0456,0.7722
+Platformer,Retro,1227,0.0456,0.7721
+Immersive Sim,VR,395,0.0456,0.7709
+Physics,Relaxing,836,0.0455,0.769
+Hidden Object,Immersive Sim,220,0.0455,0.769
+Action RTS,Real Time Tactics,154,0.0455,0.769
+Combat,Tower Defense,352,0.0455,0.769
+Demons,Investigation,154,0.0455,0.769
+Female Protagonist,RPGMaker,242,0.0455,0.769
+First-Person,Psychological,770,0.0455,0.769
+Fantasy,Investigation,176,0.0455,0.769
+Fantasy,Walking Simulator,154,0.0455,0.769
+2D Fighter,Side Scroller,154,0.0455,0.769
+Puzzle,Turn-Based Strategy,308,0.0455,0.769
+1980s,Bullet Hell,176,0.0455,0.769
+3D Platformer,Action RPG,264,0.0455,0.769
+Bullet Hell,Top-Down,1057,0.0454,0.7683
+Mystery,Psychological,662,0.0453,0.7667
+Nature,Survival,287,0.0453,0.7663
+Action-Adventure,Relaxing,574,0.0453,0.7663
+FPS,Walking Simulator,221,0.0452,0.7655
+1990's,Score Attack,199,0.0452,0.7651
+Post-apocalyptic,Shoot 'Em Up,177,0.0452,0.7646
+Aliens,Top-Down Shooter,177,0.0452,0.7646
+Action-Adventure,Driving,155,0.0452,0.764
+3D Platformer,Sandbox,155,0.0452,0.764
+Nature,Walking Simulator,244,0.0451,0.7627
+Action RPG,Medieval,466,0.0451,0.7624
+Base-Building,Combat,311,0.045,0.7616
+Psychological,Puzzle,511,0.045,0.7615
+Hidden Object,Open World,178,0.0449,0.7603
+First-Person,Score Attack,245,0.0449,0.7596
+Dungeon Crawler,Mystery,156,0.0449,0.7591
+Dark Comedy,Pixel Graphics,156,0.0449,0.7591
+Turn-Based Combat,Wargame,156,0.0449,0.7591
+Combat Racing,PvP,156,0.0449,0.7591
+Puzzle-Platformer,Retro,446,0.0448,0.7586
+Shooter,VR,446,0.0448,0.7586
+Mystery,PvE,201,0.0448,0.7575
+Post-apocalyptic,Top-Down,313,0.0447,0.7567
+Perma Death,PvE,246,0.0447,0.7565
+Point & Click,Time Management,179,0.0447,0.7561
+Arcade,Hack and Slash,403,0.0447,0.7556
+Real Time Tactics,Third Person,157,0.0446,0.7543
+Beat 'em up,Fantasy,202,0.0446,0.7538
+Clicker,Visual Novel,202,0.0446,0.7538
+PvP,Turn-Based Tactics,382,0.0445,0.7529
+Shooter,Tower Defense,180,0.0444,0.7519
+2D Platformer,Comedy,495,0.0444,0.7519
+Arena Shooter,Third-Person Shooter,180,0.0444,0.7519
+Fantasy,Medieval,1553,0.0444,0.7517
+2D Platformer,Action RPG,338,0.0444,0.7508
+First-Person,Time Management,293,0.0444,0.7506
+PvE,Robots,203,0.0443,0.75
+Exploration,Medieval,587,0.0443,0.7493
+Artificial Intelligence,Top-Down,159,0.044,0.7448
+Flight,Space Sim,159,0.044,0.7448
+Clicker,Exploration,250,0.044,0.7444
+Comedy,Precision Platformer,182,0.044,0.7436
+Medieval,Souls-like,182,0.044,0.7436
+1990's,Action-Adventure,478,0.0439,0.7432
+Action-Adventure,Nature,501,0.0439,0.7429
+Modern,Story Rich,205,0.0439,0.7427
+2D Fighter,Combat,342,0.0439,0.742
+Dark Fantasy,Mystery,342,0.0439,0.742
+Fantasy,Shoot 'Em Up,251,0.0438,0.7414
+Hidden Object,Surreal,251,0.0438,0.7414
+Arcade,Rhythm,251,0.0438,0.7414
+Demons,Fantasy,388,0.0438,0.7412
+Space,Top-Down Shooter,297,0.0438,0.7405
+3D Platformer,FPS,297,0.0438,0.7405
+PvE,Shooter,1211,0.0438,0.7404
+Platformer,Walking Simulator,160,0.0438,0.7401
+Pixel Graphics,Puzzle,1760,0.0438,0.7401
+Medieval,Party-Based RPG,160,0.0438,0.7401
+2D Platformer,Sci-fi,526,0.0437,0.7397
+PvP,Space,183,0.0437,0.7396
+Pixel Graphics,Shoot 'Em Up,780,0.0436,0.7374
+2D Platformer,Combat,780,0.0436,0.7374
+PvE,Retro,505,0.0436,0.737
+First-Person,Shoot 'Em Up,276,0.0435,0.7356
+Magic,Visual Novel,253,0.0435,0.7356
+Logic,Surreal,161,0.0435,0.7356
+Clicker,Fantasy,253,0.0435,0.7356
+Action-Adventure,Thriller,506,0.0435,0.7356
+Combat,Space,598,0.0435,0.7356
+3D Fighter,PvP,207,0.0435,0.7356
+Fantasy,Puzzle,1292,0.0433,0.7333
+3D Platformer,Walking Simulator,277,0.0433,0.7329
+Pixel Graphics,Platformer,2055,0.0433,0.7327
+6DOF,First-Person,231,0.0433,0.7324
+Combat,Spectacle fighter,208,0.0433,0.732
+1990's,Arcade,741,0.0432,0.7306
+Platformer,Relaxing,579,0.0432,0.7305
+Supernatural,Thriller,348,0.0431,0.7292
+Turn-Based Tactics,Wargame,232,0.0431,0.7292
+PvE,Real Time Tactics,232,0.0431,0.7292
+Arcade,Horror,372,0.043,0.7276
+Action Roguelike,Survival,582,0.043,0.7267
+Building,Shooter,163,0.0429,0.7265
+2D Platformer,Tactical,163,0.0429,0.7265
+Action-Adventure,Magic,676,0.0429,0.7258
+PvE,Relaxing,280,0.0429,0.725
+Clicker,Puzzle,654,0.0428,0.7243
+2D Platformer,PvP,257,0.0428,0.7241
+Platformer,Puzzle-Platformer,1403,0.0428,0.7235
+Drama,Psychological,304,0.0428,0.7235
+Pixel Graphics,Top-Down Shooter,655,0.0427,0.7232
+Puzzle,Relaxing,2644,0.0427,0.723
+Arcade,Destruction,234,0.0427,0.723
+Demons,First-Person,633,0.0427,0.7216
+Comic Book,Fantasy,211,0.0427,0.7216
+Demons,Survival Horror,329,0.0426,0.7199
+Action-Adventure,PvE,989,0.0425,0.7184
+Fantasy,Point & Click,542,0.0424,0.7179
+Local Co-Op,Shoot 'Em Up,165,0.0424,0.7177
+1990's,Puzzle,495,0.0424,0.7177
+Flight,Space,283,0.0424,0.7174
+4 Player Local,Local Multiplayer,590,0.0424,0.7169
+3D Platformer,Puzzle-Platformer,590,0.0424,0.7169
+First-Person,Hero Shooter,189,0.0423,0.7161
+Magic,Mythology,189,0.0423,0.7161
+Card Game,Relaxing,260,0.0423,0.7157
+Arena Shooter,Shoot 'Em Up,331,0.0423,0.7156
+Relaxing,Top-Down,828,0.0423,0.7151
+Dark Fantasy,PvE,308,0.0422,0.7141
+3D Platformer,Puzzle,664,0.0422,0.7134
+Character Customization,Space,166,0.0422,0.7134
+2D Fighter,Fantasy,166,0.0422,0.7134
+Pixel Graphics,Top-Down,2136,0.0421,0.7128
+4 Player Local,Local Co-Op,356,0.0421,0.7128
+Dark Humor,Platformer,190,0.0421,0.7123
+Puzzle-Platformer,Sci-fi,285,0.0421,0.7123
+Futuristic,Sci-fi,1663,0.0421,0.7121
+Nature,Physics,309,0.0421,0.7117
+First-Person,Investigation,856,0.0421,0.7115
+Action Roguelike,Magic,428,0.0421,0.7115
+Mystery,Platformer,333,0.042,0.7113
+Sci-fi,Top-Down Shooter,476,0.042,0.7108
+Pixel Graphics,Real Time Tactics,238,0.042,0.7108
+Arena Shooter,Combat,524,0.042,0.7103
+Top-Down,Wargame,262,0.042,0.7103
+Horror,Investigation,691,0.042,0.71
+Fantasy,PvE,1145,0.0419,0.7092
+Puzzle,Time Manipulation,167,0.0419,0.7091
+Magic,Tower Defense,167,0.0419,0.7091
+2D Platformer,Mystery,311,0.0418,0.7072
+Nature,Puzzle,622,0.0418,0.7072
+Demons,Mystery,359,0.0418,0.7069
+PvE,Zombies,359,0.0418,0.7069
+Survival,Top-Down,766,0.0418,0.7067
+Futuristic,Rogue-like,240,0.0417,0.7049
+Action-Adventure,Visual Novel,168,0.0417,0.7049
+Action-Adventure,Interactive Fiction,264,0.0417,0.7049
+Alternate History,Exploration,216,0.0417,0.7049
+Bullet Hell,Shoot 'Em Up,939,0.0415,0.7027
+Top-Down,Zombies,289,0.0415,0.7025
+Action-Adventure,Parkour,265,0.0415,0.7022
+3D Platformer,First-Person,820,0.0415,0.7015
+Puzzle,Space,387,0.0413,0.6994
+First-Person,Narration,460,0.0413,0.6988
+Dungeon Crawler,Medieval,339,0.0413,0.6987
+Board Game,PvP,315,0.0413,0.6982
+Aliens,Shooter,485,0.0412,0.6976
+Management,PvE,194,0.0412,0.6976
+Medieval,Mystery,170,0.0412,0.6966
+Futuristic,Puzzle,438,0.0411,0.6952
+Abstract,First-Person,268,0.041,0.6944
+Combat,War,659,0.041,0.6931
+Hack and Slash,Medieval,415,0.041,0.693
+PvP,Split Screen,196,0.0408,0.6905
+1990's,Platformer,392,0.0408,0.6905
+Procedural Generation,Third Person,221,0.0407,0.689
+Shooter,Survival,958,0.0407,0.6887
+Crafting,FPS,172,0.0407,0.6885
+Nature,Platformer,369,0.0407,0.6877
+Nature,Retro,197,0.0406,0.687
+Futuristic,Rogue-lite,222,0.0405,0.6859
+Action-Adventure,VR,370,0.0405,0.6859
+3D Platformer,Parkour,494,0.0405,0.6849
+Combat,Robots,346,0.0405,0.6845
+Arcade,Combat Racing,272,0.0404,0.6842
+Fantasy,Precision Platformer,297,0.0404,0.6835
+Sci-fi,Surreal,297,0.0404,0.6835
+PvE,Survival,743,0.0404,0.6831
+Investigation,Psychological,223,0.0404,0.6828
+Fantasy,Real Time Tactics,248,0.0403,0.6822
+Magic,Shooter,248,0.0403,0.6822
+Investigation,Survival Horror,273,0.0403,0.6817
+Shoot 'Em Up,Top-Down Shooter,646,0.0402,0.6809
+Fantasy,Sci-fi,572,0.0402,0.6803
+Narration,Relaxing,199,0.0402,0.6801
+Strategy RPG,Top-Down,249,0.0402,0.6794
+Shooter,Space,748,0.0401,0.6785
+First-Person,Text-Based,150,0.04,0.6767
+Mythology,Puzzle,150,0.04,0.6767
+Futuristic,Physics,300,0.04,0.6767
+Futuristic,Space Sim,175,0.04,0.6767
+Futuristic,Horror,150,0.04,0.6767
+Arcade,Spectacle fighter,150,0.04,0.6767
+PvE,Side Scroller,225,0.04,0.6767
+Board Game,Turn-Based Tactics,451,0.0399,0.6752
+Hack and Slash,PvE,426,0.0399,0.6751
+Card Game,Tabletop,351,0.0399,0.6748
+Bullet Hell,Top-Down Shooter,778,0.0398,0.6741
+Fantasy,VR,226,0.0398,0.6737
+Bullet Hell,Retro,603,0.0398,0.6733
+Exploration,Modern,176,0.0398,0.6729
+RTS,Top-Down,352,0.0398,0.6729
+Arena Shooter,PvE,327,0.0398,0.6726
+Philosophical,Psychological,151,0.0397,0.6722
+Magic,Medieval,807,0.0397,0.6708
+Combat Racing,Driving,202,0.0396,0.67
+Score Attack,Shooter,556,0.0396,0.6694
+Survival,Zombies,708,0.0395,0.6691
+Relaxing,Text-Based,253,0.0395,0.6687
+Abstract,Exploration,329,0.0395,0.6685
+Bullet Hell,Combat,785,0.0395,0.6681
+Crafting,PvE,304,0.0395,0.6678
+Abstract,Story Rich,203,0.0394,0.6667
+Top-Down,Turn-Based Tactics,508,0.0394,0.6661
+Medieval,Strategy RPG,254,0.0394,0.6661
+Dungeon Crawler,Magic,381,0.0394,0.6661
+3D Platformer,Shooter,305,0.0393,0.6656
+Female Protagonist,Logic,178,0.0393,0.6653
+Clicker,Relaxing,712,0.0393,0.6653
+Puzzle,Robots,229,0.0393,0.6649
+Arcade,Retro,1934,0.0393,0.6648
+Bullet Hell,PvE,484,0.0393,0.6641
+Dungeon Crawler,Top-Down,459,0.0392,0.6634
+1980s,Combat,281,0.0391,0.6623
+Sci-fi,VR,281,0.0391,0.6623
+Shooter,Zombies,792,0.0391,0.6622
+JRPG,RPGMaker,333,0.039,0.6605
+Puzzle,Side Scroller,538,0.039,0.6604
+2D Platformer,Side Scroller,1437,0.039,0.6593
+Philosophical,Relaxing,154,0.039,0.6591
+Investigation,Relaxing,154,0.039,0.6591
+2D Platformer,Fantasy,1078,0.039,0.6591
+Action-Adventure,Top-Down Shooter,334,0.0389,0.6585
+Grid-Based Movement,Turn-Based Tactics,257,0.0389,0.6583
+Puzzle-Platformer,Surreal,180,0.0389,0.6579
+Comedy,Top-Down,360,0.0389,0.6579
+Futuristic,Robots,463,0.0389,0.6577
+Cyberpunk,Third Person,206,0.0388,0.657
+Precision Platformer,Third Person,309,0.0388,0.657
+Space,Third Person,335,0.0388,0.6565
+Arcade,Psychedelic,258,0.0388,0.6557
+Top-Down,Top-Down Shooter,1265,0.0387,0.6553
+2D Platformer,Action-Adventure,1317,0.0387,0.6551
+Pixel Graphics,RTS,181,0.0387,0.6543
+Dungeon Crawler,Party-Based RPG,207,0.0386,0.6538
+Shoot 'Em Up,Shooter,1502,0.0386,0.6533
+Comic Book,Point & Click,182,0.0385,0.6507
+Action Roguelike,Third Person,364,0.0385,0.6507
+Arcade,Sandbox,235,0.0383,0.6479
+Character Customization,Choose Your Own Adventure,209,0.0383,0.6476
+Arcade,Isometric,209,0.0383,0.6476
+Physics,Space,366,0.0383,0.6471
+Clicker,Point & Click,706,0.0382,0.647
+Arcade,Pixel Graphics,2227,0.0382,0.6457
+Puzzle,Turn-Based Tactics,367,0.0381,0.6454
+1980s,Shooter,315,0.0381,0.6445
+Combat,Medieval,735,0.0381,0.6445
+Medieval,Third Person,394,0.0381,0.6441
+Combat,Perma Death,289,0.0381,0.6439
+Crafting,Shooter,184,0.038,0.6436
+Bullet Hell,First-Person,158,0.038,0.6424
+Futuristic,Retro,449,0.0379,0.6405
+Puzzle,Turn-Based Combat,185,0.0378,0.6401
+Comedy,Space,159,0.0377,0.6384
+Auto Battler,Combat,159,0.0377,0.6384
+Arcade,Surreal,265,0.0377,0.6384
+Arena Shooter,Futuristic,159,0.0377,0.6384
+Arcade,Dungeon Crawler,186,0.0376,0.6367
+Hidden Object,Story Rich,744,0.0376,0.6367
+Futuristic,Third Person,452,0.0376,0.6363
+2.5D,Arcade,399,0.0376,0.636
+Arcade,Procedural Generation,532,0.0376,0.636
+Tactical,Third Person,293,0.0375,0.6351
+Combat,PvE,1546,0.0375,0.6347
+Local Multiplayer,Score Attack,160,0.0375,0.6344
+Combat,Hero Shooter,187,0.0374,0.6333
+First-Person,Puzzle-Platformer,374,0.0374,0.6333
+JRPG,Top-Down,294,0.0374,0.633
+Comic Book,Puzzle,268,0.0373,0.6313
+Action Roguelike,Aliens,161,0.0373,0.6305
+Combat,Real Time Tactics,322,0.0373,0.6305
+Loot,Third Person,161,0.0373,0.6305
+2D Platformer,Shoot 'Em Up,242,0.0372,0.6292
+Aliens,Space,593,0.0371,0.6276
+Dungeon Crawler,Puzzle,324,0.037,0.6266
+Futuristic,War,189,0.037,0.6266
+Demons,Top-Down,162,0.037,0.6266
+Magic,PvE,513,0.037,0.6266
+Post-apocalyptic,PvE,324,0.037,0.6266
+PvP,Top-Down,487,0.037,0.6253
+Collectathon,First-Person,217,0.0369,0.6237
+Magic,Side Scroller,191,0.0366,0.62
+Arcade,Third Person,928,0.0366,0.6198
+Relaxing,VR,246,0.0366,0.6189
+Top-Down,War,328,0.0366,0.6189
+1980s,1990's,629,0.0366,0.6186
+Arcade,Top-Down Shooter,821,0.0365,0.6182
+Top-Down,Twin Stick Shooter,411,0.0365,0.6174
+1980s,Puzzle,329,0.0365,0.6171
+Puzzle-Platformer,Relaxing,521,0.0365,0.617
+Top-Down,Turn-Based Combat,467,0.0364,0.6158
+Demons,Zombies,165,0.0364,0.6152
+Magic,Puzzle,523,0.0363,0.6146
+Futuristic,Shooter,744,0.0363,0.6139
+Top-Down,Tower Defense,441,0.0363,0.6138
+Action-Adventure,Investigation,331,0.0363,0.6133
+Futuristic,Pixel Graphics,552,0.0362,0.613
+Demons,Survival,221,0.0362,0.6124
+Platformer,Robots,221,0.0362,0.6124
+Puzzle,Puzzle-Platformer,1851,0.0362,0.6124
+PvE,Shoot 'Em Up,387,0.0362,0.612
+Hidden Object,Multiple Endings,249,0.0361,0.6115
+2D Platformer,Dark Humor,166,0.0361,0.6115
+First-Person,Magic,332,0.0361,0.6115
+Flight,Futuristic,166,0.0361,0.6115
+Perma Death,Platformer,166,0.0361,0.6115
+Action-Adventure,Zombies,526,0.0361,0.6111
+Shoot 'Em Up,Survival,305,0.0361,0.6101
+Futuristic,Platformer,361,0.036,0.6092
+Fantasy,Text-Based,306,0.0359,0.6082
+Medieval,Top-Down,529,0.0359,0.6076
+3D Platformer,Futuristic,195,0.0359,0.6073
+Score Attack,Shoot 'Em Up,418,0.0359,0.6071
+Shooter,Top-Down Shooter,1088,0.0358,0.6064
+Arcade,Shoot 'Em Up,1172,0.0358,0.6063
+Bullet Hell,Shooter,1228,0.0358,0.6062
+Shooter,Twin Stick Shooter,420,0.0357,0.6042
+Arcade,Bullet Time,168,0.0357,0.6042
+Mystery,Nature,224,0.0357,0.6042
+Puzzle-Platformer,Side Scroller,420,0.0357,0.6042
+Action-Adventure,Top-Down,869,0.0357,0.6035
+Futuristic,Space,815,0.0356,0.602
+Combat,Shoot 'Em Up,675,0.0356,0.6015
+Medieval,Platformer,225,0.0356,0.6015
+Survival Horror,Walking Simulator,394,0.0355,0.6011
+Surreal,Top-Down,169,0.0355,0.6006
+1980s,Retro,902,0.0355,0.6002
+2D Platformer,Magic,367,0.0354,0.5993
+Arcade,Multiple Endings,198,0.0354,0.5981
+Artificial Intelligence,Sci-fi,255,0.0353,0.5971
+Shoot 'Em Up,Top-Down,709,0.0353,0.5965
+Logic,Sci-fi,312,0.0353,0.5965
+Arena Shooter,PvP,284,0.0352,0.5957
+2D Platformer,Retro,1250,0.0352,0.5955
+First-Person,Zombies,597,0.0352,0.5951
+Character Customization,Puzzle,256,0.0352,0.5948
+Puzzle,Zombies,171,0.0351,0.5936
+Physics,Puzzle,1055,0.0351,0.5933
+Abstract,Horror,200,0.035,0.5921
+Hidden Object,Point & Click,1029,0.035,0.5919
+Relaxing,Turn-Based Tactics,286,0.035,0.5915
+Nature,PvE,229,0.0349,0.591
+Hidden Object,Logic,458,0.0349,0.591
+Fantasy,Score Attack,258,0.0349,0.5902
+Cyberpunk,PvE,172,0.0349,0.5902
+Action-Adventure,Tactical,258,0.0349,0.5902
+2D Platformer,Platformer,2982,0.0349,0.59
+Hidden Object,Narration,201,0.0348,0.5892
+Puzzle,Tactical,402,0.0348,0.5892
+Pixel Graphics,Score Attack,661,0.0348,0.5887
+Arcade,Shooter,1696,0.0348,0.5885
+Dungeon Crawler,Third Person,230,0.0348,0.5884
+3D Platformer,Physics,719,0.0348,0.5882
+Nature,Top-Down,288,0.0347,0.5874
+Nature,Puzzle-Platformer,173,0.0347,0.5867
+Arcade,Score Attack,1301,0.0346,0.5852
+Bullet Hell,Sci-fi,608,0.0345,0.5843
+Bullet Hell,Survival,435,0.0345,0.5834
+Clicker,Hidden Object,232,0.0345,0.5834
+Action-Adventure,Futuristic,464,0.0345,0.5834
+Narration,Sci-fi,203,0.0345,0.5834
+Arcade,Magic,320,0.0344,0.5815
+2D Platformer,Shooter,466,0.0343,0.5809
+Magic,Point & Click,204,0.0343,0.5805
+Demons,PvE,204,0.0343,0.5805
+2D Platformer,Beat 'em up,175,0.0343,0.58
+Hero Shooter,Shooter,438,0.0342,0.5794
+Arena Shooter,Top-Down Shooter,351,0.0342,0.5784
+PvE,Space,351,0.0342,0.5784
+1990's,Shoot 'Em Up,234,0.0342,0.5784
+Sci-fi,Top-Down,907,0.0342,0.5782
+Procedural Generation,Score Attack,205,0.0341,0.5777
+Parkour,Platformer,645,0.0341,0.577
+1980s,Action-Adventure,323,0.0341,0.5761
+Combat,Top-Down,1352,0.034,0.5756
+Narration,Text-Based,206,0.034,0.5749
+Aliens,Puzzle,177,0.0339,0.5735
+Card Game,PvE,177,0.0339,0.5735
+Multiple Endings,Top-Down,295,0.0339,0.5735
+2D Platformer,Nature,266,0.0338,0.5724
+Top-Down Shooter,Twin Stick Shooter,385,0.0338,0.5712
+Arcade,First-Person,859,0.0338,0.5711
+Artificial Intelligence,Exploration,237,0.0338,0.5711
+Demons,Magic,237,0.0338,0.5711
+Action-Adventure,Aliens,326,0.0337,0.5708
+Logic,Point & Click,504,0.0337,0.5706
+Aliens,Shoot 'Em Up,267,0.0337,0.5703
+Point & Click,Puzzle-Platformer,178,0.0337,0.5703
+Arcade,Idler,178,0.0337,0.5703
+Local Co-Op,Top-Down,267,0.0337,0.5703
+Exploration,Hidden Object,1336,0.0337,0.5698
+Shooter,Side Scroller,416,0.0337,0.5693
+Fantasy,Space,209,0.0335,0.5666
+Grid-Based Movement,Tactical,209,0.0335,0.5666
+3D Fighter,Action-Adventure,209,0.0335,0.5666
+Party-Based RPG,Top-Down,180,0.0333,0.5639
+2D Platformer,Point & Click,180,0.0333,0.5639
+Level Editor,Relaxing,180,0.0333,0.5639
+Logic,Physics,390,0.0333,0.5639
+2D Platformer,Pixel Graphics,2495,0.0333,0.5628
+Action-Adventure,Bullet Hell,391,0.0332,0.5625
+Mystery,Top-Down,271,0.0332,0.5618
+Tabletop,Top-Down,241,0.0332,0.5616
+Action-Adventure,Medieval,573,0.0332,0.561
+Physics,Walking Simulator,151,0.0331,0.5602
+Exploration,Idler,151,0.0331,0.5602
+Arcade,Zombies,242,0.0331,0.5593
+Action-Adventure,Arcade,1090,0.033,0.5587
+Post-apocalyptic,Zombies,576,0.033,0.558
+Flight,Sci-fi,273,0.033,0.5577
+Retro,Score Attack,607,0.0329,0.5574
+Magic,Sci-fi,152,0.0329,0.5565
+Conspiracy,Puzzle,152,0.0329,0.5565
+CRPG,JRPG,244,0.0328,0.5547
+Hidden Object,Puzzle,1831,0.0328,0.5544
+Hidden Object,Psychological Horror,642,0.0327,0.5534
+Hidden Object,Supernatural,214,0.0327,0.5534
+Arcade,Top-Down,1499,0.0327,0.553
+Dark Fantasy,Survival Horror,153,0.0327,0.5529
+Collectathon,Physics,153,0.0327,0.5529
+4 Player Local,PvP,461,0.0325,0.5505
+1980s,Futuristic,154,0.0325,0.5493
+2.5D,Physics,154,0.0325,0.5493
+Tabletop,Tactical,185,0.0324,0.5487
+3D Fighter,Third Person,278,0.0324,0.5477
+Combat,Party-Based RPG,155,0.0323,0.5457
+Board Game,Local Multiplayer,155,0.0323,0.5457
+Fantasy,Futuristic,279,0.0323,0.5457
+Investigation,Survival,155,0.0323,0.5457
+Action Roguelike,Demons,155,0.0323,0.5457
+Artificial Intelligence,First-Person,311,0.0322,0.544
+Action-Adventure,Score Attack,187,0.0321,0.5428
+Exploration,Underground,187,0.0321,0.5428
+1990's,Puzzle-Platformer,156,0.0321,0.5422
+Board Game,Top-Down,250,0.032,0.5414
+Arcade,VR,377,0.0318,0.5385
+Retro,Space,504,0.0317,0.5371
+Puzzle,Science,189,0.0317,0.5371
+Action RPG,Tactical RPG,189,0.0317,0.5371
+PvE,Top-Down Shooter,379,0.0317,0.5357
+Clicker,Interactive Fiction,158,0.0316,0.5354
+Action-Adventure,Precision Platformer,506,0.0316,0.5349
+Arcade,War,222,0.0315,0.5334
+Relaxing,Score Attack,381,0.0315,0.5328
+Logic,Retro,350,0.0314,0.5317
+Magic,Top-Down,605,0.0314,0.5313
+Combat,RTS,287,0.0314,0.5305
+Action-Adventure,Flight,160,0.0312,0.5287
+4 Player Local,Top-Down,160,0.0312,0.5287
+Arcade,Exploration,768,0.0312,0.5287
+Board Game,Tabletop,641,0.0312,0.5279
+2D Fighter,2D Platformer,321,0.0312,0.527
+2D Platformer,Puzzle-Platformer,996,0.0311,0.5266
+Action-Adventure,Artificial Intelligence,193,0.0311,0.5259
+Exploration,Tactical RPG,193,0.0311,0.5259
+Arena Shooter,Top-Down,354,0.0311,0.5257
+Action-Adventure,Looter Shooter,161,0.0311,0.5254
+Hidden Object,Horror,870,0.031,0.525
+Retro,Side Scroller,742,0.031,0.5244
+Demons,Psychological Horror,484,0.031,0.5243
+Comedy,Narration,194,0.0309,0.5232
+3D Platformer,Precision Platformer,518,0.0309,0.5226
+Mystery Dungeon,Rogue-like,162,0.0309,0.5222
+Bullet Hell,Character Customization,162,0.0309,0.5222
+Score Attack,Top-Down,486,0.0309,0.5222
+Fantasy,Immersive Sim,195,0.0308,0.5205
+Flight,Shooter,293,0.0307,0.5197
+Shoot 'Em Up,Third-Person Shooter,163,0.0307,0.5189
+Shooter,Top-Down,1080,0.0306,0.5169
+Physics,Retro,459,0.0305,0.516
+Comedy,Score Attack,164,0.0305,0.5158
+Medieval,Real Time Tactics,164,0.0305,0.5158
+Pixel Graphics,PvE,919,0.0305,0.5154
+Card Game,Solitaire,230,0.0304,0.5149
+Arcade,Sci-fi,1184,0.0304,0.5144
+3D Fighter,Combat,329,0.0304,0.5142
+Logic,Puzzle,2503,0.0304,0.5137
+Clicker,Top-Down,165,0.0303,0.5127
+Arcade,Building,165,0.0303,0.5127
+2D Platformer,Logic,297,0.0303,0.5127
+2D Platformer,Puzzle,994,0.0302,0.5106
+3D Platformer,Survival,199,0.0302,0.5101
+PvP,Score Attack,199,0.0302,0.5101
+3D Platformer,Score Attack,166,0.0301,0.5096
+Abstract,Physics,166,0.0301,0.5096
+Demons,Hack and Slash,166,0.0301,0.5096
+Hidden Object,Physics,166,0.0301,0.5096
+Retro,Shoot 'Em Up,598,0.0301,0.5092
+Arcade,Combat,1496,0.0301,0.5089
+Arcade,Post-apocalyptic,233,0.03,0.5083
+Arcade,Side Scroller,932,0.03,0.5083
+1980s,Pixel Graphics,799,0.03,0.5082
+Pixel Graphics,Space,633,0.03,0.5078
+Post-apocalyptic,Top-Down Shooter,167,0.0299,0.5065
+Card Game,Puzzle,234,0.0299,0.5061
+Fantasy,Top-Down Shooter,234,0.0299,0.5061
+PvE,Top-Down,937,0.0299,0.5055
+Retro,Top-Down,1071,0.0299,0.5055
+1990's,Relaxing,201,0.0299,0.505
+Demons,Puzzle,336,0.0298,0.5035
+2D Platformer,Robots,169,0.0296,0.5005
+Drama,Top-Down,169,0.0296,0.5005
+Action-Adventure,Walking Simulator,440,0.0295,0.4998
+Demons,Thriller,237,0.0295,0.4997
+Relaxing,Side Scroller,271,0.0295,0.4994
+Combat,Survival,917,0.0294,0.4981
+Nature,Point & Click,273,0.0293,0.4958
+Arcade,Management,205,0.0293,0.4952
+Combat,Top-Down Shooter,615,0.0293,0.4952
+Action-Adventure,Arena Shooter,206,0.0291,0.4927
+Fantasy,Shooter,584,0.0291,0.4925
+Local Multiplayer,Relaxing,172,0.0291,0.4918
+Shoot 'Em Up,Third Person,207,0.029,0.4904
+Arcade,Clicker,276,0.029,0.4904
+Choices Matter,Clicker,207,0.029,0.4904
+Arcade,Immersive Sim,242,0.0289,0.4894
+Fantasy,Grid-Based Movement,242,0.0289,0.4894
+PvE,Score Attack,277,0.0289,0.4886
+Abstract,Psychedelic,312,0.0288,0.488
+Futuristic,Logic,208,0.0288,0.488
+Physics,Top-Down,312,0.0288,0.488
+4 Player Local,Arcade,382,0.0288,0.4872
+Relaxing,Retro,591,0.0288,0.4866
+Arcade,Demons,174,0.0287,0.4861
+Survival,Walking Simulator,209,0.0287,0.4857
+PvE,Tower Defense,314,0.0287,0.4849
+Precision Platformer,Side Scroller,489,0.0286,0.4844
+2D Platformer,Medieval,280,0.0286,0.4834
+Physics,Puzzle-Platformer,595,0.0286,0.4834
+RPGMaker,Turn-Based Combat,210,0.0286,0.4834
+Arcade,Platformer,1367,0.0285,0.4827
+Arcade,Perma Death,316,0.0285,0.4818
+Logic,Pixel Graphics,597,0.0285,0.4817
+3D Fighter,Arcade,176,0.0284,0.4806
+Abstract,Puzzle,669,0.0284,0.4805
+Space,Top-Down,564,0.0284,0.4799
+Retro,Top-Down Shooter,388,0.0284,0.4796
+Puzzle,Time Management,283,0.0283,0.4782
+Arcade,Physics,1276,0.0282,0.4773
+Pixel Graphics,Precision Platformer,748,0.0281,0.475
+Futuristic,Survival,214,0.028,0.4743
+Space,War,179,0.0279,0.4726
+Horror,Magic,179,0.0279,0.4726
+Action-Adventure,Choose Your Own Adventure,394,0.0279,0.4723
+Time Management,Top-Down,215,0.0279,0.4721
+Platformer,Survival,215,0.0279,0.4721
+Puzzle,PvE,359,0.0279,0.4712
+Third Person,Top-Down,360,0.0278,0.4699
+Action-Adventure,Shoot 'Em Up,396,0.0278,0.4699
+Puzzle,Top-Down,1010,0.0277,0.469
+3D Platformer,Arcade,614,0.0277,0.4684
+6DOF,VR,326,0.0276,0.4671
+Flight,Third Person,254,0.0276,0.4662
+Magic,Multiple Endings,255,0.0275,0.4644
+Grid-Based Movement,Turn-Based Strategy,219,0.0274,0.4635
+Logic,Magic,183,0.0273,0.4622
+Logic,Relaxing,1210,0.0273,0.4614
+Combat,Score Attack,367,0.0272,0.461
+Arcade,PvE,993,0.0272,0.46
+Arcade,Split Screen,184,0.0272,0.4597
+Psychological,Supernatural,258,0.0271,0.459
+1990's,Side Scroller,259,0.027,0.4572
+Sci-fi,Shoot 'Em Up,666,0.027,0.4572
+Pixel Graphics,Puzzle-Platformer,705,0.027,0.4559
+Arcade,Fantasy,895,0.0268,0.4537
+Medieval,PvE,449,0.0267,0.4521
+Hack and Slash,Survival,263,0.0266,0.4503
+Futuristic,VR,188,0.0266,0.4499
+Abstract,Fantasy,151,0.0265,0.4482
+Space,VR,151,0.0265,0.4482
+Action RPG,Strategy RPG,189,0.0265,0.4476
+First-Person,Precision Platformer,152,0.0263,0.4452
+Comedy,Magic,228,0.0263,0.4452
+Abstract,Point & Click,190,0.0263,0.4452
+1980s,Platformer,305,0.0262,0.4437
+Physics,Platformer,1068,0.0262,0.4435
+Local Multiplayer,Shooter,229,0.0262,0.4433
+2D Platformer,Surreal,191,0.0262,0.4429
+Precision Platformer,Psychological Horror,191,0.0262,0.4429
+Shoot 'Em Up,War,153,0.0261,0.4423
+Combat,Flight,230,0.0261,0.4413
+Arcade,Robots,307,0.0261,0.4409
+Aliens,Third Person,192,0.026,0.4406
+Logic,PvE,154,0.026,0.4394
+Perma Death,Retro,193,0.0259,0.4383
+Aliens,Retro,232,0.0259,0.4375
+3D Fighter,First-Person,155,0.0258,0.4366
+Combat,Zombies,543,0.0258,0.4362
+Magic,Nature,233,0.0258,0.4356
+Precision Platformer,Retro,505,0.0257,0.4355
+Level Editor,Puzzle,272,0.0257,0.4354
+Platformer,PvE,311,0.0257,0.4352
+Futuristic,Top-Down Shooter,234,0.0256,0.4338
+Isometric,Logic,195,0.0256,0.4338
+Aliens,Platformer,156,0.0256,0.4338
+2D Platformer,Comic Book,196,0.0255,0.4316
+Futuristic,Side Scroller,196,0.0255,0.4316
+Medieval,Side Scroller,157,0.0255,0.431
+Medieval,Nature,157,0.0255,0.431
+1980s,Sci-fi,275,0.0255,0.4306
+Modern,Relaxing,198,0.0253,0.4272
+First-Person,Hidden Object,1109,0.0252,0.4271
+Fantasy,RPGMaker,238,0.0252,0.4265
+Retro,Survival,320,0.025,0.4229
+Arcade,Tactical,281,0.0249,0.4214
+Comedy,Logic,201,0.0249,0.4208
+2D Platformer,Relaxing,563,0.0249,0.4207
+Female Protagonist,Hidden Object,322,0.0248,0.4203
+Abstract,Logic,322,0.0248,0.4203
+1990's,Futuristic,161,0.0248,0.4203
+Choices Matter,Modern,161,0.0248,0.4203
+Character Customization,Precision Platformer,161,0.0248,0.4203
+Aliens,Bullet Hell,202,0.0248,0.4188
+Board Game,Tactical,243,0.0247,0.4177
+PvP,Relaxing,285,0.0246,0.4155
+3D Vision,Action-Adventure,163,0.0245,0.4152
+Combat Racing,Third Person,163,0.0245,0.4152
+Futuristic,PvE,367,0.0245,0.4149
+Arcade,Medieval,245,0.0245,0.4143
+1980s,Arcade,776,0.0245,0.4142
+Point & Click,Top-Down,205,0.0244,0.4126
+Logic,Puzzle-Platformer,579,0.0242,0.4091
+Logic,Survival,166,0.0241,0.4077
+Hidden Object,Mystery,832,0.024,0.4067
+Sci-fi,Zombies,208,0.024,0.4067
+Precision Platformer,Puzzle-Platformer,542,0.024,0.4058
+Solitaire,Tabletop,209,0.0239,0.4047
+Action-Adventure,Logic,252,0.0238,0.4028
+Platformer,Precision Platformer,1597,0.0238,0.4025
+First-Person,Runner,212,0.0236,0.399
+Local Multiplayer,Sci-fi,170,0.0235,0.3981
+Hidden Object,Nature,299,0.0234,0.3961
+Multiple Endings,Puzzle-Platformer,171,0.0234,0.3957
+Modern,Visual Novel,171,0.0234,0.3957
+Interactive Fiction,Surreal,214,0.0234,0.3953
+PvE,VR,214,0.0234,0.3953
+Fantasy,Logic,343,0.0233,0.3946
+Abstract,Platformer,172,0.0233,0.3934
+Board Game,Relaxing,430,0.0233,0.3934
+1990's,Physics,173,0.0231,0.3912
+Aliens,Top-Down,303,0.0231,0.3908
+2D Platformer,Top-Down,261,0.023,0.3889
+Physics,Pixel Graphics,481,0.0229,0.3869
+Fantasy,Zombies,175,0.0229,0.3867
+Platformer,Score Attack,350,0.0229,0.3867
+1980s,Score Attack,219,0.0228,0.3862
+2D Platformer,Survival,220,0.0227,0.3845
+Shoot 'Em Up,Zombies,176,0.0227,0.3845
+Bullet Hell,Space,398,0.0226,0.3826
+Aliens,Futuristic,398,0.0226,0.3826
+Immersive Sim,Psychological,177,0.0226,0.3823
+Arcade,Parkour,266,0.0226,0.3816
+Parkour,Runner,267,0.0225,0.3802
+2D Platformer,Choices Matter,223,0.0224,0.3793
+Magic,Mystery,358,0.0223,0.378
+1980s,2D Platformer,403,0.0223,0.3778
+Hidden Object,Thriller,270,0.0222,0.3759
+Abstract,Sci-fi,183,0.0219,0.3698
+Action-Adventure,Perma Death,184,0.0217,0.3678
+1980s,Side Scroller,230,0.0217,0.3678
+1990's,Top-Down,323,0.0217,0.3666
+2D Platformer,Futuristic,278,0.0216,0.3651
+Match 3,Relaxing,232,0.0216,0.3646
+Medieval,Puzzle,325,0.0215,0.3644
+2D Platformer,Precision Platformer,1074,0.0214,0.3623
+Drama,Hidden Object,187,0.0214,0.3619
+Arcade,Cyberpunk,330,0.0212,0.3589
+Arena Shooter,Survival,236,0.0212,0.3584
+Arcade,Space,806,0.0211,0.3568
+Platformer,Runner,572,0.021,0.3549
+Abstract,Relaxing,477,0.021,0.3547
+Arcade,Relaxing,954,0.021,0.3547
+Hidden Object,Walking Simulator,478,0.0209,0.3539
+Hidden Object,Survival,240,0.0208,0.3525
+Abstract,Top-Down,194,0.0206,0.3488
+Logic,Platformer,340,0.0206,0.3483
+Hidden Object,Psychological,244,0.0205,0.3467
+Puzzle,Score Attack,444,0.0203,0.3429
+Board Game,Puzzle,545,0.0202,0.3415
+Aliens,Arcade,398,0.0201,0.3401
+Combat,Nature,249,0.0201,0.3397
+Dungeon Crawler,Mystery Dungeon,249,0.0201,0.3397
+Arcade,Futuristic,699,0.02,0.3388
+Retro,Twin Stick Shooter,150,0.02,0.3384
+Abstract,Action-Adventure,151,0.0199,0.3361
+Arcade,Puzzle,1159,0.0198,0.3357
+Robots,Shoot 'Em Up,152,0.0197,0.3339
+Logic,Third Person,203,0.0197,0.3334
+Magic,Survival,254,0.0197,0.333
+1990's,Space,153,0.0196,0.3317
+Artificial Intelligence,Puzzle,204,0.0196,0.3317
+Arena Shooter,Third Person,204,0.0196,0.3317
+Abstract,Pixel Graphics,255,0.0196,0.3317
+2D Platformer,Arcade,1292,0.0193,0.3274
+Hidden Object,Survival Horror,311,0.0193,0.3264
+Aliens,Pixel Graphics,365,0.0192,0.3244
+Choices Matter,Logic,313,0.0192,0.3243
+Sci-fi,Score Attack,366,0.0191,0.3236
+Robots,Space,263,0.019,0.3216
+3D Fighter,Shooter,158,0.019,0.3212
+Arcade,Point & Click,264,0.0189,0.3204
+FPS,Hidden Object,159,0.0189,0.3192
+1990's,2D Platformer,477,0.0189,0.3192
+Dark Humor,Top-Down,160,0.0188,0.3172
+Grid-Based Movement,Pixel Graphics,320,0.0188,0.3172
+Precision Platformer,Puzzle,374,0.0187,0.3166
+Local Multiplayer,Top-Down,321,0.0187,0.3162
+Demons,Psychological,161,0.0186,0.3152
+Horror,Mystery Dungeon,162,0.0185,0.3133
+Runner,Side Scroller,216,0.0185,0.3133
+Hidden Object,Pixel Graphics,271,0.0185,0.3121
+2D Platformer,Score Attack,328,0.0183,0.3095
+CRPG,Top-Down,164,0.0183,0.3095
+Beat 'em up,PvE,165,0.0182,0.3076
+Arcade,Flight,385,0.0182,0.3076
+Logic,Turn-Based Strategy,166,0.0181,0.3057
+Futuristic,PvP,223,0.0179,0.3035
+Clicker,Logic,280,0.0179,0.3021
+Futuristic,Score Attack,225,0.0178,0.3008
+1980s,Fantasy,169,0.0178,0.3003
+Logic,Nature,227,0.0176,0.2981
+Physics,Side Scroller,286,0.0175,0.2958
+Puzzle,Tabletop,573,0.0175,0.2952
+Logic,Top-Down,516,0.0174,0.2951
+Bullet Hell,Robots,172,0.0174,0.2951
+Detective,Hidden Object,460,0.0174,0.2942
+3D Platformer,Logic,173,0.0173,0.2934
+Comedy,Hidden Object,173,0.0173,0.2934
+1980s,Top-Down,289,0.0173,0.2927
+Collectathon,Top-Down,174,0.0172,0.2917
+Platformer,Space,290,0.0172,0.2917
+Arcade,Hidden Object,234,0.0171,0.2892
+Side Scroller,Survival,176,0.017,0.2884
+3D Platformer,PvE,236,0.0169,0.2867
+Arcade,Collectathon,295,0.0169,0.2867
+1980s,Shoot 'Em Up,236,0.0169,0.2867
+Logic,Tabletop,298,0.0168,0.2839
+First-Person,Mystery Dungeon,179,0.0168,0.2835
+Logic,Turn-Based Tactics,239,0.0167,0.2831
+Futuristic,Top-Down,478,0.0167,0.2831
+2D Platformer,Bullet Hell,241,0.0166,0.2808
+Relaxing,Solitaire,244,0.0164,0.2773
+Arcade,Runner,551,0.0163,0.2763
+Board Game,Logic,307,0.0163,0.2755
+Pixel Graphics,Sokoban,185,0.0162,0.2743
+Futuristic,Tactical,187,0.016,0.2714
+Logic,Sokoban,312,0.016,0.2711
+Demons,Hidden Object,188,0.016,0.27
+Futuristic,Shoot 'Em Up,314,0.0159,0.2694
+Relaxing,Tactical,315,0.0159,0.2685
+Grid-Based Movement,Retro,191,0.0157,0.2657
+Hidden Object,Magic,191,0.0157,0.2657
+2D Platformer,Collectathon,192,0.0156,0.2643
+Exploration,Runner,193,0.0155,0.263
+Abstract,Arcade,330,0.0152,0.2563
+Runner,Score Attack,201,0.0149,0.2525
+Sokoban,Top-Down,201,0.0149,0.2525
+2D Platformer,Physics,605,0.0149,0.2517
+Sci-fi,Twin Stick Shooter,202,0.0149,0.2513
+Shoot 'Em Up,Space,477,0.0147,0.2483
+Puzzle,Sokoban,478,0.0146,0.2477
+Action-Adventure,Hero Shooter,205,0.0146,0.2476
+Score Attack,Survival,214,0.014,0.2372
+Arcade,Survival,572,0.014,0.2366
+Grid-Based Movement,Top-Down,362,0.0138,0.2337
+Relaxing,Tabletop,507,0.0138,0.2336
+Relaxing,Sokoban,220,0.0136,0.2307
+Fantasy,Mystery Dungeon,226,0.0133,0.2246
+Bullet Hell,Futuristic,303,0.0132,0.2233
+Action RPG,Choose Your Own Adventure,153,0.0131,0.2211
+Abstract,Retro,232,0.0129,0.2188
+Nature,Shooter,155,0.0129,0.2183
+Board Game,Solitaire,155,0.0129,0.2183
+Physics,Precision Platformer,544,0.0129,0.2177
+Puzzle,Solitaire,311,0.0129,0.2176
+3D Platformer,3D Vision,156,0.0128,0.2169
+Choices Matter,Hidden Object,235,0.0128,0.216
+Level Editor,Logic,157,0.0127,0.2155
+Logic,Space,158,0.0127,0.2141
+Arcade,Hero Shooter,158,0.0127,0.2141
+3D Platformer,Top-Down,159,0.0126,0.2128
+Puzzle-Platformer,Top-Down,162,0.0123,0.2089
+Physics,Runner,243,0.0123,0.2089
+Arcade,Nature,325,0.0123,0.2082
+Artificial Intelligence,Combat,163,0.0123,0.2076
+Parkour,Puzzle-Platformer,163,0.0123,0.2076
+Physics,Score Attack,327,0.0122,0.2069
+Mystery Dungeon,Pixel Graphics,166,0.012,0.2038
+Relaxing,Runner,167,0.012,0.2026
+Artificial Intelligence,PvE,168,0.0119,0.2014
+Hidden Object,Third Person,252,0.0119,0.2014
+Arcade,Precision Platformer,589,0.0119,0.2011
+Logic,Solitaire,169,0.0118,0.2002
+Fantasy,Hidden Object,424,0.0118,0.1995
+Precision Platformer,Score Attack,173,0.0116,0.1956
+Bullet Hell,Third Person,174,0.0115,0.1945
+Hidden Object,Sci-fi,175,0.0114,0.1933
+Precision Platformer,Sci-fi,175,0.0114,0.1933
+Score Attack,Space,265,0.0113,0.1915
+3D Platformer,Runner,360,0.0111,0.188
+Precision Platformer,Relaxing,183,0.0109,0.1849
+Match 3,Puzzle,459,0.0109,0.1843
+Hidden Object,Investigation,558,0.0108,0.1819
+Logic,Score Attack,186,0.0108,0.1819
+Side Scroller,Space,187,0.0107,0.1809
+3D Vision,First-Person,188,0.0106,0.18
+Parkour,Precision Platformer,378,0.0106,0.179
+Combat,Twin Stick Shooter,194,0.0103,0.1744
+2D Platformer,Runner,292,0.0103,0.1738
+Cyberpunk,Top-Down,195,0.0103,0.1735
+Grid-Based Movement,Puzzle,591,0.0102,0.1718
+Arcade,Logic,407,0.0098,0.1663
+Score Attack,Third Person,204,0.0098,0.1659
+2D Platformer,Parkour,207,0.0097,0.1635
+Action-Adventure,Hidden Object,518,0.0097,0.1633
+Arcade,Time Management,208,0.0096,0.1627
+Hidden Object,Visual Novel,209,0.0096,0.1619
+Robots,Top-Down,210,0.0095,0.1611
+Hidden Object,Puzzle-Platformer,213,0.0094,0.1589
+Logic,Tactical,322,0.0093,0.1576
+3D Platformer,Hidden Object,221,0.009,0.1531
+2D Platformer,PvE,336,0.0089,0.1511
+Score Attack,Side Scroller,225,0.0089,0.1504
+Action-Adventure,Runner,352,0.0085,0.1442
+Hidden Object,Interactive Fiction,247,0.0081,0.137
+Pixel Graphics,Runner,253,0.0079,0.1337
+Arcade,Puzzle-Platformer,524,0.0076,0.1291
+Grid-Based Movement,Logic,395,0.0076,0.1285
+Exploration,Mystery Dungeon,268,0.0075,0.1263
+2D Platformer,Space,271,0.0074,0.1249
+Demons,Walking Simulator,157,0.0064,0.1078
+Runner,Third Person,316,0.0063,0.1071
+Fantasy,Runner,160,0.0062,0.1057
+3D Fighter,3D Platformer,164,0.0061,0.1032
+Grid-Based Movement,Relaxing,328,0.0061,0.1032
+Arcade,Mystery,171,0.0058,0.0989
+1980s,Space,180,0.0056,0.094
+Artificial Intelligence,Shooter,181,0.0055,0.0935
+Retro,Runner,188,0.0053,0.09
+Hidden Object,Platformer,196,0.0051,0.0863
+Mystery Dungeon,Puzzle,200,0.005,0.0846
+Grid-Based Movement,Sokoban,226,0.0044,0.0749
+Precision Platformer,Runner,261,0.0038,0.0648
+Action-Adventure,Mystery Dungeon,201,0.0,0.0
+Point & Click,Tabletop,204,0.0,0.0
+Puzzle,Runner,170,0.0,0.0
+2D Platformer,Hidden Object,153,0.0,0.0
+Board Game,Point & Click,164,0.0,0.0

@@ -1,0 +1,81 @@
+{
+  "games_clean": 143534,
+  "cohort": "2018–2025",
+  "cohort_n": 96379,
+  "cohort_success_rate": 0.04454289834922545,
+  "cohort_zero_review_share": 0.3187831374054514,
+  "cohort_under10_review_share": 0.5700204401373743,
+  "releases_by_year": {
+    "2012": 314,
+    "2013": 453,
+    "2014": 1481,
+    "2015": 2433,
+    "2016": 4000,
+    "2017": 5707,
+    "2018": 7269,
+    "2019": 7035,
+    "2020": 8566,
+    "2021": 10171,
+    "2022": 11146,
+    "2023": 13079,
+    "2024": 17779,
+    "2025": 21334,
+    "2026": 31608
+  },
+  "top1pct_review_share": 0.7990419902918195,
+  "top5pct_review_share": 0.9480886788533076,
+  "top10pct_review_share": 0.9769217253421393,
+  "median_reviews": 6.0,
+  "market_growth_19_25": 2.032551528073916,
+  "tag_universe": "reviewed games released 2021–2025",
+  "tag_universe_n": 44392,
+  "tag_universe_success_rate": 0.05910974950441521,
+  "n_tags_analyzed": 233,
+  "tag_supply_median": 1280.0,
+  "ai_share_by_year": {
+    "2021": 0.0058,
+    "2022": 0.0095,
+    "2023": 0.0156,
+    "2024": 0.1254,
+    "2025": 0.2258,
+    "2026": 0.4365
+  },
+  "ai_2024_25": {
+    "no_ai": {
+      "n": 31959,
+      "success_rate": 0.0276,
+      "median_reviews": 0.0,
+      "zero_review_share": 0.5095,
+      "median_pos": 0.9091
+    },
+    "ai": {
+      "n": 7018,
+      "success_rate": 0.0094,
+      "median_reviews": 0.0,
+      "zero_review_share": 0.6713,
+      "median_pos": 0.875
+    }
+  },
+  "logit_odds_ratios": {
+    "free": 3.06,
+    "Steam Cloud": 2.99,
+    "10+ languages": 2.95,
+    "Steam Workshop": 2.89,
+    "log_initial_price": 1.8,
+    "Steam Achievements": 1.76,
+    "Online Co-op": 1.65,
+    "Full controller support": 1.54,
+    "genre_Simulation": 1.53,
+    "Online PvP": 1.43,
+    "genre_RPG": 1.28,
+    "Mac or Linux build": 1.27,
+    "genre_Adventure": 1.16,
+    "genre_Strategy": 0.8,
+    "genre_Action": 0.77,
+    "year": 0.76,
+    "genre_Racing": 0.76,
+    "genre_Casual": 0.67,
+    "genre_Sports": 0.57,
+    "Self-published": 0.51
+  }
+}
