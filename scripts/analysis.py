@@ -37,13 +37,15 @@ def save(fig, name, note=None):
 
 df = pd.read_parquet(SRC)
 S = {"games_clean": len(df)}
-SUCCESS_NOTE = "Success = ≥500 reviews and ≥80% positive."
+SUCCESS_NOTE = "Commercial success (hit) = ≥500 reviews. Well received = ≥80% positive."
 
 # 成功分析世代：2018–2025 上架（快照 2026-12-06，每款至少約 11 個月累積評論）
 co = df[df.year.between(2018, 2025)].copy()
 S["cohort"] = "2018–2025"
 S["cohort_n"] = len(co)
 S["cohort_success_rate"] = co.success.mean()
+S["cohort_acclaimed_rate"] = co.acclaimed.mean()
+S["hits_well_received_share"] = co.acclaimed.sum() / co.success.sum()
 S["cohort_zero_review_share"] = (co.reviews == 0).mean()
 S["cohort_under10_review_share"] = (co.reviews < 10).mean()
 AVG = S["cohort_success_rate"]
@@ -83,7 +85,8 @@ GENRES = ["Action", "Adventure", "Casual", "Simulation", "Strategy", "RPG", "Spo
           "Massively Multiplayer"]
 g = co.explode("genres"); g = g[g.genres.isin(GENRES)]
 gstat = g.groupby("genres").agg(n=("appid", "size"), success_rate=("success", "mean"),
-                                median_reviews=("reviews", "median"))
+                                acclaimed_rate=("acclaimed", "mean"), median_reviews=("reviews", "median"))
+gstat["hits_well_received"] = gstat.acclaimed_rate / gstat.success_rate
 ge = df[df.year.isin([2019, 2025])].explode("genres")
 growth = ge.groupby(["genres", "year"]).size().unstack()
 gstat["growth_19_25"] = growth[2025] / growth[2019] - 1
@@ -98,8 +101,8 @@ for name, row in gstat.iterrows():
     ax.annotate(name, (row.growth_19_25 * 100, row.success_rate * 100), xytext=(7, 4),
                 textcoords="offset points", fontsize=9, color=TXT)
 ax.axhline(AVG * 100, color=GRAY, ls="--", lw=1); ax.axvline(mkt_growth * 100, color=GRAY, ls="--", lw=1)
-ax.set_xlabel("Supply growth, releases 2025 vs 2019 (%)"); ax.set_ylabel("Success rate, 2018–2025 releases (%)")
-ax.set_title("Genre map: competition growth vs. chance of success")
+ax.set_xlabel("Supply growth, releases 2025 vs 2019 (%)"); ax.set_ylabel("Hit rate (≥500 reviews), 2018–2025 releases (%)")
+ax.set_title("Genre map: competition growth vs. chance of a hit")
 save(fig, "03_genre_map.png", SUCCESS_NOTE + " Dashed lines = market average. Bubble size = # games.")
 
 # ---------- 4. 定價（首發原價） ----------
@@ -108,9 +111,9 @@ bins = [0, 4.99, 9.99, 14.99, 19.99, 29.99, 1e9]
 labels = ["<$5", "$5–9.99", "$10–14.99", "$15–19.99", "$20–29.99", "$30+"]
 paid = paid.assign(band=pd.cut(paid.initial_price, bins=bins, labels=labels, include_lowest=True))
 pstat = paid.groupby("band", observed=True).agg(n=("appid", "size"), success_rate=("success", "mean"),
-                                                median_reviews=("reviews", "median"))
+                                                median_reviews=("reviews", "median"), acclaimed_rate=("acclaimed", "mean"))
 free = co[co.free]
-pstat.loc["Free"] = [len(free), free.success.mean(), free.reviews.median()]
+pstat.loc["Free"] = [len(free), free.success.mean(), free.reviews.median(), free.acclaimed.mean()]
 pstat = pstat.reindex(["Free"] + labels)
 pstat.to_csv(RES / "price_stats.csv")
 fig, ax = plt.subplots(figsize=(8, 4))
@@ -118,9 +121,9 @@ bars = ax.bar(pstat.index, pstat.success_rate * 100, color=[GRAY] + [BLUE] * len
 for b, (_, row) in zip(bars, pstat.iterrows()):
     ax.annotate(f"{row.success_rate*100:.1f}%\n(n={int(row.n):,})", (b.get_x() + b.get_width() / 2, b.get_height()),
                 ha="center", va="bottom", fontsize=8, color=TXT, xytext=(0, 2), textcoords="offset points")
-ax.set_ylabel("Success rate (%)"); ax.grid(axis="x", visible=False)
+ax.set_ylabel("Hit rate (%)"); ax.grid(axis="x", visible=False)
 ax.set_ylim(0, pstat.success_rate.max() * 130)
-ax.set_title("Success rate by launch price, 2018–2025 releases")
+ax.set_title("Hit rate (≥500 reviews) by launch price, 2018–2025 releases")
 save(fig, "04_price_success.png", SUCCESS_NOTE + " Price = initial (launch) price, not current discounted price.")
 
 # ---------- 5. 功能 lift + 語言 ----------
@@ -140,11 +143,11 @@ ax.barh(fstats.feature, fstats.lift_x, color=[BLUE if v >= 1 else ORANGE for v i
 ax.axvline(1, color=TXT2, lw=1)
 for i, v in enumerate(fstats.lift_x):
     ax.text(v + 0.05, i, f"{v:.1f}×", va="center", fontsize=8.5, color=TXT)
-ax.set_xlabel("Success rate with feature ÷ without"); ax.grid(axis="y", visible=False)
-ax.set_title("Store features vs. success (correlation, not causation)")
+ax.set_xlabel("Hit rate with feature ÷ without"); ax.grid(axis="y", visible=False)
+ax.set_title("Store features vs. hit rate (correlation, not causation)")
 save(fig, "05_feature_lift.png", SUCCESS_NOTE + " 2018–2025 releases.")
 co["lang_band"] = pd.cut(co.n_lang, [-1, 1, 3, 6, 10, 1000], labels=["1", "2–3", "4–6", "7–10", "11+"])
-co.groupby("lang_band", observed=True).agg(n=("appid", "size"), success_rate=("success", "mean")).to_csv(RES / "language_stats.csv")
+co.groupby("lang_band", observed=True).agg(n=("appid", "size"), success_rate=("success", "mean"), acclaimed_rate=("acclaimed", "mean")).to_csv(RES / "language_stats.csv")
 
 # ---------- 6. 使用者標籤：利基分析 ----------
 # 注意 1：標籤只存在於「至少有 1 則評論」的遊戲，所以這一節的母體是有評論的遊戲。
@@ -165,13 +168,14 @@ EXCLUDE = {"Indie", "Singleplayer", "Casual", "Action", "Adventure", "Simulation
            "Moddable", "Experimental", "Old School", "Hand-drawn", "Emotional", "Fast-Paced",
            "Difficult", "Dark", "Memes", "Soundtrack", "Tutorial", "Mouse only",
            "Hentai", "NSFW", "Sexual Content", "Nudity", "Mature", "Gore", "Violent"}
-t = rv[["appid", "tags", "success", "reviews", "pos_ratio", "initial_price"]].explode("tags").dropna(subset=["tags"])
+t = rv[["appid", "tags", "success", "acclaimed", "reviews", "pos_ratio", "initial_price"]].explode("tags").dropna(subset=["tags"])
 t = t[~t.tags.isin(EXCLUDE)]
 tstat = t.groupby("tags").agg(n=("appid", "size"), success_rate=("success", "mean"),
-                              median_reviews=("reviews", "median"), median_pos=("pos_ratio", "median"),
+                              acclaimed_rate=("acclaimed", "mean"), median_reviews=("reviews", "median"), median_pos=("pos_ratio", "median"),
                               median_price=("initial_price", "median"))
 tstat = tstat[tstat.n >= 300].copy()
 tstat["success_index"] = tstat.success_rate / TAVG
+tstat["hits_well_received"] = tstat.acclaimed_rate / tstat.success_rate
 tstat = tstat.sort_values("success_rate", ascending=False)
 tstat.round(4).to_csv(RES / "tag_niche_stats.csv")
 S["n_tags_analyzed"] = len(tstat)
@@ -195,10 +199,10 @@ ax.axhline(TAVG * 100, color=TXT2, ls="--", lw=1)
 ax.text(ax.get_xlim()[1] if False else tstat.n.max(), TAVG * 100, "average ", ha="right", va="bottom", fontsize=8, color=TXT2)
 ax.set_xscale("log")
 ax.set_xlabel("Supply: # reviewed games with this tag, released 2021–2025 (log scale)")
-ax.set_ylabel("Success rate (%)")
+ax.set_ylabel("Hit rate (%)")
 ax.set_title("Niche map: Steam user tags")
 save(fig, "06_tag_niche_map.png",
-     f"Tags on ≥300 games; adult tags excluded. Blue = top success among smaller niches; orange = crowded tags with low success.\n{SUCCESS_NOTE}")
+     f"Tags on ≥300 games; adult tags excluded. Blue = highest hit rate among smaller niches; orange = crowded tags with low hit rate.\n{SUCCESS_NOTE}")
 
 # 標籤組合
 pairs = {}
@@ -216,7 +220,7 @@ pstat2.round(4).to_csv(RES / "tag_pair_stats.csv", index=False)
 ai_share = df[df.year.between(2021, 2026)].groupby("year").uses_ai.mean()
 S["ai_share_by_year"] = ai_share.round(4).to_dict()
 ai = df[df.year.isin([2024, 2025]) & df.uses_ai.notna()]
-aistat = ai.groupby("uses_ai").agg(n=("appid", "size"), success_rate=("success", "mean"),
+aistat = ai.groupby("uses_ai").agg(n=("appid", "size"), success_rate=("success", "mean"), acclaimed_rate=("acclaimed", "mean"),
                                    median_reviews=("reviews", "median"), zero_review_share=("reviews", lambda s: (s == 0).mean()),
                                    median_pos=("pos_ratio", "median"))
 aistat.to_csv(RES / "ai_stats.csv")
@@ -236,7 +240,7 @@ for bb, v, n in zip(b, vals, [aistat.loc[False, "n"], aistat.loc[True, "n"]]):
     ax.annotate(f"{v:.1f}%\n(n={int(n):,})", (bb.get_x() + bb.get_width() / 2, v), ha="center", va="bottom",
                 fontsize=9, color=TXT, xytext=(0, 2), textcoords="offset points")
 ax.set_ylim(0, max(vals) * 1.35)
-ax.set_title("Success rate, 2024–2025 releases"); ax.set_ylabel("Success rate (%)"); ax.grid(axis="x", visible=False)
+ax.set_title("Hit rate (≥500 reviews), 2024–2025 releases"); ax.set_ylabel("Hit rate (%)"); ax.grid(axis="x", visible=False)
 save(fig, "07_ai_use.png", "AI = developer disclosed generative-AI content (Steam disclosure rule began Jan 2024, so earlier years are not comparable). 2026 = through Dec 6.\n" + SUCCESS_NOTE)
 
 # ---------- 8. Logistic regression ----------
@@ -254,6 +258,43 @@ try:
 except ImportError:
     pass
 
+# ---------- 9. 叫好 vs 叫座 ----------
+hits = co[co.success]
+S["n_hits"] = len(hits)
+hq = hits.assign(quadrant=np.where(hits.well_received, "Hit & well received", "Hit but divisive (<80%)"))
+top_div = hits[~hits.well_received].sort_values("reviews", ascending=False).head(25)
+top_div[["name", "year", "reviews", "pos_ratio", "initial_price", "free"]].round(3).to_csv(RES / "hits_divisive_top25.csv", index=False)
+# 用付費 vs 免費、價格帶、AI 看口碑差異
+S["hits_well_received_free"] = hits[hits.free].well_received.mean()
+S["hits_well_received_paid"] = hits[~hits.free].well_received.mean()
+big = hits[hits.reviews >= 10000]
+S["bighits_n"] = len(big); S["bighits_well_received"] = big.well_received.mean()
+S["bighits_well_received_free"] = big[big.free].well_received.mean()
+S["bighits_well_received_paid"] = big[~big.free].well_received.mean()
+# 標籤四象限：命中率 vs 命中作品的好評比例
+tq = tstat.copy()
+fig, ax = plt.subplots(figsize=(9, 6))
+ax.scatter(tq.success_rate * 100, tq.hits_well_received * 100, s=28, color=GRAY, alpha=0.6, edgecolor="white", linewidth=0.8)
+xm, ym = TAVG * 100, (rv.acclaimed.sum() / rv.success.sum()) * 100
+S["tag_universe_hits_well_received"] = ym / 100
+star = tq[(tq.success_rate * 100 > xm) & (tq.hits_well_received * 100 > ym)].sort_values("acclaimed_rate", ascending=False).head(8)
+div = tq[(tq.success_rate * 100 > xm)].sort_values("hits_well_received").head(6)
+ax.scatter(star.success_rate * 100, star.hits_well_received * 100, s=50, color=BLUE, edgecolor="white", linewidth=1.5)
+ax.scatter(div.success_rate * 100, div.hits_well_received * 100, s=50, color=ORANGE, edgecolor="white", linewidth=1.5)
+texts = [ax.text(r.success_rate * 100, r.hits_well_received * 100, n, fontsize=8.5, color=TXT) for n, r in pd.concat([star, div]).iterrows()]
+try:
+    from adjustText import adjust_text
+    adjust_text(texts, ax=ax, arrowprops=dict(arrowstyle="-", color=GRAY, lw=0.6))
+except ImportError:
+    pass
+ax.axvline(xm, color=TXT2, ls="--", lw=1); ax.axhline(ym, color=TXT2, ls="--", lw=1)
+ax.set_xlabel("Hit rate: % of games reaching ≥500 reviews"); ax.set_ylabel("Of those hits, % well received (≥80% positive)")
+ax.set_title("Sells vs. loved: Steam user tags")
+ax.text(0.98, 0.97, "Sells AND loved", transform=ax.transAxes, ha="right", va="top", fontsize=9, color=BLUE)
+ax.text(0.98, 0.03, "Sells but divisive", transform=ax.transAxes, ha="right", fontsize=9, color=ORANGE)
+save(fig, "08_sells_vs_loved.png", "Reviewed games released 2021–2025; tags on ≥300 games; adult tags excluded. Dashed lines = averages.")
+tq.sort_values("acclaimed_rate", ascending=False).round(4).to_csv(RES / "tag_niche_stats.csv")
+
 (RES / "stats.json").write_text(json.dumps(S, indent=2, default=float, ensure_ascii=False))
 print(json.dumps(S, indent=1, default=float, ensure_ascii=False))
 for name, tb in [("genre", gstat), ("price", pstat), ("feature", fstats)]:
@@ -261,3 +302,5 @@ for name, tb in [("genre", gstat), ("price", pstat), ("feature", fstats)]:
 print("\n== tags top 25"); print(tstat.head(25).round(3).to_string()); print(niche.index.tolist(), crowd.index.tolist())
 print("\n== tags bottom 12"); print(tstat.tail(12).round(3).to_string())
 print("\n== pairs top 15"); print(pstat2.head(15).round(3).to_string())
+print("\n== star", star.index.tolist(), "\n== divisive", div.round(3).to_string())
+print(top_div.head(15).to_string())

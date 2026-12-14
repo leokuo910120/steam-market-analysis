@@ -1,21 +1,21 @@
 ,odds_ratio
-free,3.065
-Steam Cloud,2.985
-10+ languages,2.955
-Steam Workshop,2.895
-log_initial_price,1.799
-Steam Achievements,1.758
-Online Co-op,1.646
-Full controller support,1.538
-genre_Simulation,1.526
-Online PvP,1.433
-genre_RPG,1.282
-Mac or Linux build,1.267
-genre_Adventure,1.16
-genre_Strategy,0.799
-genre_Action,0.772
-year,0.763
-genre_Racing,0.762
-genre_Casual,0.669
-genre_Sports,0.566
-Self-published,0.511
+10+ languages,3.968
+free,3.453
+Steam Workshop,3.032
+Steam Cloud,2.775
+Online Co-op,2.453
+Online PvP,2.044
+Steam Achievements,1.911
+log_initial_price,1.878
+genre_Simulation,1.793
+genre_RPG,1.53
+Full controller support,1.49
+genre_Adventure,1.139
+Mac or Linux build,1.039
+genre_Strategy,0.935
+genre_Action,0.874
+genre_Racing,0.824
+year,0.728
+genre_Casual,0.538
+genre_Sports,0.534
+Self-published,0.43

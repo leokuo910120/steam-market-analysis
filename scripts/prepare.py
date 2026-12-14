@@ -63,7 +63,10 @@ df["year"] = df.release.dt.year.astype(int)
 df["reviews"] = df.positive + df.negative
 df["pos_ratio"] = (df.positive / df.reviews.replace(0, np.nan)).astype(float)
 df["free"] = df.initial_price.eq(0) | df.genres.map(lambda g: "Free To Play" in g)
-df["success"] = (df.reviews >= 500) & (df.pos_ratio >= 0.80)
+# 商業成功：評論 ≥ 500（銷量代理，約 1.5–3 萬套以上）；口碑：好評率 ≥ 80%
+df["success"] = df.reviews >= 500
+df["well_received"] = df.pos_ratio >= 0.80
+df["acclaimed"] = df.success & df.well_received  # 叫好又叫座
 own = df.owners.str.split(" - ", expand=True).astype(float)
 df["owners_mid"] = (own[0] + own[1]) / 2
 has = lambda c: df.categories.map(lambda cs: c in cs)
